@@ -1,0 +1,6 @@
+/vendor
+/node_modules
+/database/database.sqlite
+/storage/app/public/blog
+/storage/app/public/products
+/graphify-out
