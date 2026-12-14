@@ -33,13 +33,18 @@
                     Aarav Enterprises handles RO water purifier repair and general servicing enquiries in Rahatani, Pune. Share your purifier symptom or servicing requirement directly to discuss arrangements.
                 </p>
 
-                <div class="contact-actions">
+                <div class="contact-actions services-hero__actions">
                     <x-contact-action
                         channel="whatsapp"
                         label="Request Service Information"
                         message="Hello Aarav Enterprises, I would like to request information regarding RO water purifier repair or servicing."
                     />
-                    <x-contact-action channel="phone" label="Call Now" />
+                    <x-contact-action
+                        channel="phone"
+                        label="Call Now"
+                        aria-label="Call Aarav Enterprises"
+                        title="Call Now"
+                    />
                 </div>
 
                 <dl class="services-hero__scope">
@@ -132,23 +137,23 @@
         <ol class="step-grid">
             <li class="step-card">
                 <span class="step-card__num">Step 01</span>
-                <h3>Contact the Business</h3>
-                <p class="text-body">
-                    Call {{ config('business.contact.phone_display') }} or message Aarav Enterprises on WhatsApp.
+                <h3>Contact Us</h3>
+                <p class="text-small">
+                    Call {{ config('business.contact.phone_display') }} or message on WhatsApp.
                 </p>
             </li>
             <li class="step-card">
                 <span class="step-card__num">Step 02</span>
-                <h3>Explain the Purifier Issue</h3>
-                <p class="text-body">
-                    Describe what is happening with your RO purifier or let us know you need general servicing.
+                <h3>Share the Issue</h3>
+                <p class="text-small">
+                    Describe your RO purifier repair or servicing need.
                 </p>
             </li>
             <li class="step-card">
                 <span class="step-card__num">Step 03</span>
-                <h3>Discuss Service Arrangements</h3>
-                <p class="text-body">
-                    Review available arrangements and next steps directly with the business before confirming.
+                <h3>Confirm Service</h3>
+                <p class="text-small">
+                    Review and confirm service arrangements directly.
                 </p>
             </li>
         </ol>

@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Facades\Storage;
 
 class Blog extends Model
 {
@@ -95,24 +96,41 @@ class Blog extends Model
             && $this->published_at->lessThanOrEqualTo(now());
     }
 
-    public function featuredImageUrl(): ?string
+    public static function resolvePublicPath(?string $path): ?string
     {
-        if (! $this->featured_image_path) {
-            return null;
-        }
-
-        return asset('storage/' . ltrim($this->featured_image_path, '/'));
-    }
-
-    public function ogImageUrl(): ?string
-    {
-        $path = $this->og_image_path ?: $this->featured_image_path;
-
         if (! $path) {
             return null;
         }
 
-        return asset('storage/' . ltrim($path, '/'));
+        $trimmed = ltrim($path, '/');
+        if (str_starts_with($trimmed, 'assets/')) {
+            return $trimmed;
+        }
+
+        if (Storage::disk('public')->exists($trimmed) || is_file(public_path('storage/' . $trimmed))) {
+            return 'storage/' . $trimmed;
+        }
+
+        $staticBlogPath = 'assets/images/blogs/' . basename($trimmed);
+        if (is_file(public_path($staticBlogPath))) {
+            return $staticBlogPath;
+        }
+
+        return 'storage/' . $trimmed;
+    }
+
+    public function featuredImageUrl(): ?string
+    {
+        $resolved = self::resolvePublicPath($this->featured_image_path);
+
+        return $resolved ? asset($resolved) : null;
+    }
+
+    public function ogImageUrl(): ?string
+    {
+        $resolved = self::resolvePublicPath($this->og_image_path ?: $this->featured_image_path);
+
+        return $resolved ? asset($resolved) : null;
     }
 
     public function resolvedAuthorName(): string
@@ -147,7 +165,7 @@ class Blog extends Model
             'slug' => $this->slug,
             'excerpt' => $this->excerpt,
             'body' => $this->body_html,
-            'featured_image' => $this->featured_image_path ? 'storage/' . $this->featured_image_path : null,
+            'featured_image' => self::resolvePublicPath($this->featured_image_path),
             'image_alt' => $this->featured_image_alt ?: $this->title,
             'category' => $this->category?->name,
             'author' => $this->resolvedAuthorName(),

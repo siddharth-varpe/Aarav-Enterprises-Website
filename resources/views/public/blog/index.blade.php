@@ -9,7 +9,6 @@
         <div class="container blog-editorial-hero__inner">
             <div class="blog-editorial-hero__header">
                 <div class="stack stack--sm">
-                    <span class="eyebrow blog-editorial-hero__kicker">RO Water Purifier Guides &amp; Maintenance Tips &bull; Aarav Enterprises</span>
                     <h1 class="blog-editorial-hero__title">RO Water Purification, Explained.</h1>
                     <p class="text-lead blog-editorial-hero__lead">
                         Practical guides on RO water purifier maintenance, common troubleshooting topics, and choosing a suitable domestic purifier.

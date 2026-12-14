@@ -4229,7 +4229,7 @@
       "file_type": "code",
       "norm_label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L168"
+      "source_location": "L170"
     },
     {
       "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist",
@@ -4253,7 +4253,7 @@
       "file_type": "code",
       "norm_label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L138"
+      "source_location": "L140"
     },
     {
       "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default",
@@ -11338,7 +11338,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L172",
+      "source_location": "L174",
       "weight": 1.0
     },
     {
@@ -11350,7 +11350,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L200",
+      "source_location": "L202",
       "weight": 1.0
     },
     {
@@ -11374,7 +11374,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L142",
+      "source_location": "L144",
       "weight": 1.0
     },
     {
@@ -11386,7 +11386,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L143",
+      "source_location": "L145",
       "weight": 1.0
     },
     {
@@ -11410,7 +11410,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L120",
+      "source_location": "L122",
       "weight": 1.0
     },
     {
@@ -24320,7 +24320,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L138",
+      "source_location": "L140",
       "weight": 1.0
     },
     {
@@ -24331,7 +24331,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L168",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -25556,5 +25556,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "18283d2fed8288c82ca70d5e48597eadb30f3a26"
+  "built_at_commit": "05c9a72fc90026235db7173d18d6950050c6ce33"
 }

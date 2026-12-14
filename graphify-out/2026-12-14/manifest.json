@@ -468,9 +468,9 @@
     "semantic_hash": ""
   },
   "resources/js/app.js": {
-    "mtime": 1797223485.5360944,
-    "seen": 1797223501.873815,
-    "ast_hash": "0bee56b9d00add1f8d0fac8260530850",
+    "mtime": 1797223634.1453967,
+    "seen": 1797223649.7554054,
+    "ast_hash": "0408776cc1fe32a1c65a65b8a5e55d2e",
     "semantic_hash": ""
   },
   "resources/views/admin/auth/login.blade.php": {
@@ -690,9 +690,9 @@
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
-    "mtime": 1797088076.3295002,
-    "seen": 1797088879.243978,
-    "ast_hash": "63a5e7ca83a61a28e7882c28a1995bce",
+    "mtime": 1797230237.8413653,
+    "seen": 1797230258.6620486,
+    "ast_hash": "489bb1847e2af422653698e0bcb60988",
     "semantic_hash": ""
   },
   "resources/views/public/blog/show.blade.php": {
@@ -708,15 +708,15 @@
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797223485.418095,
-    "seen": 1797223501.8738663,
-    "ast_hash": "1fb3487ddcf8eb053f3027f01a2d0fa7",
+    "mtime": 1797229146.047224,
+    "seen": 1797229167.886584,
+    "ast_hash": "e7c2188a4c33906501c0c7c17ff79304",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
-    "mtime": 1797057755.2574136,
-    "seen": 1797057802.414389,
-    "ast_hash": "a9746c7d31645d0b0025569edef285f4",
+    "mtime": 1797230045.7641811,
+    "seen": 1797230065.6541402,
+    "ast_hash": "a689c7f2c23bbeaae878a4590eed2fa9",
     "semantic_hash": ""
   },
   "routes/console.php": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "tests/Feature/DemoProductCatalogueTest.php": {
-    "mtime": 1797223362.2078571,
-    "seen": 1797223501.873874,
-    "ast_hash": "ff317e0d0a1a9966a2c2c3163d743f22",
+    "mtime": 1797229146.1532242,
+    "seen": 1797229167.8865914,
+    "ast_hash": "79f489b8eca3c01144b2012d1bf0b498",
     "semantic_hash": ""
   },
   "DEMO_PRODUCT_ASSETS.md": {

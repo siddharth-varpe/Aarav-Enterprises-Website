@@ -168,9 +168,9 @@
     "semantic_hash": ""
   },
   "app/Models/Blog.php": {
-    "mtime": 1797015110.4458044,
-    "seen": 1797019437.039386,
-    "ast_hash": "7b5ca18372c1f387b27632d5aaa37cf3",
+    "mtime": 1797245010.900439,
+    "seen": 1797245036.1096387,
+    "ast_hash": "7593e29f2f05a36664d6b0131b898e97",
     "semantic_hash": ""
   },
   "app/Models/BlogCategory.php": {
@@ -690,9 +690,9 @@
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
-    "mtime": 1797088076.3295002,
-    "seen": 1797088879.243978,
-    "ast_hash": "63a5e7ca83a61a28e7882c28a1995bce",
+    "mtime": 1797230237.8413653,
+    "seen": 1797230258.6620486,
+    "ast_hash": "489bb1847e2af422653698e0bcb60988",
     "semantic_hash": ""
   },
   "resources/views/public/blog/show.blade.php": {
@@ -708,15 +708,15 @@
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797224181.9838276,
-    "seen": 1797224221.3796098,
-    "ast_hash": "ad279e4e7801d9ab09cab1ad4607cfe4",
+    "mtime": 1797229146.047224,
+    "seen": 1797229167.886584,
+    "ast_hash": "e7c2188a4c33906501c0c7c17ff79304",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
-    "mtime": 1797057755.2574136,
-    "seen": 1797057802.414389,
-    "ast_hash": "a9746c7d31645d0b0025569edef285f4",
+    "mtime": 1797230045.7641811,
+    "seen": 1797230065.6541402,
+    "ast_hash": "a689c7f2c23bbeaae878a4590eed2fa9",
     "semantic_hash": ""
   },
   "routes/console.php": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "tests/Feature/DemoProductCatalogueTest.php": {
-    "mtime": 1797223572.0045595,
-    "seen": 1797223591.1803918,
-    "ast_hash": "43a887dbbc7ddec56bb22c39c01cb76e",
+    "mtime": 1797229146.1532242,
+    "seen": 1797229167.8865914,
+    "ast_hash": "79f489b8eca3c01144b2012d1bf0b498",
     "semantic_hash": ""
   },
   "DEMO_PRODUCT_ASSETS.md": {
@@ -1263,6 +1263,42 @@
     "mtime": 1797221170.2238538,
     "seen": 1797221266.2303748,
     "ast_hash": "96eb7df6cfbf953df1507cf388eb34b9",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-clean-drinking-water-tap.webp": {
+    "mtime": 1797244987.4001045,
+    "seen": 1797245036.1098685,
+    "ast_hash": "b67d69f4e5dffce3c867bbe190fd7dff",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-filtration-cartridges-membrane.webp": {
+    "mtime": 1797244987.4001787,
+    "seen": 1797245036.109871,
+    "ast_hash": "5b2dcf35773bd74fa3a5dec5dd20bcb2",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-kitchen-purifier-placement.webp": {
+    "mtime": 1797244987.4002612,
+    "seen": 1797245036.109873,
+    "ast_hash": "9d4d24ed4c20d5437e85328ad7aaed35",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-servicing-inspection.webp": {
+    "mtime": 1797244987.4003174,
+    "seen": 1797245036.1098762,
+    "ast_hash": "a9770b147ca78fa0518f839f38791033",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-troubleshooting-check.webp": {
+    "mtime": 1797244987.400393,
+    "seen": 1797245036.1098788,
+    "ast_hash": "1e0c6474f3d98d4368525444f17c161c",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/undersink-ro-kitchen-cabinet.webp": {
+    "mtime": 1797244987.40046,
+    "seen": 1797245036.1098812,
+    "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
     "semantic_hash": ""
   }
 }

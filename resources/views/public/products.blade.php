@@ -175,9 +175,6 @@
                                     <details class="product-card__nojs-details">
                                         <summary class="text-small">Full Details &amp; Specifications</summary>
                                         <div class="stack stack--sm" style="margin-top: var(--space-3);">
-                                            @if ($product->is_demo)
-                                                <p class="product-demo-note">{{ \App\Models\Product::DEMO_CATALOGUE_DISCLAIMER }}</p>
-                                            @endif
                                             <span class="product-availability product-availability--{{ $product->availability_status }}">
                                                 {{ $product->availabilityLabel() }}
                                             </span>
@@ -239,9 +236,6 @@
                                                     <span class="eyebrow">{{ $product->category->name }}</span>
                                                 @endif
                                                 <div class="cluster">
-                                                    @if ($product->is_demo)
-                                                        <span class="product-tag product-tag--demo">Sample</span>
-                                                    @endif
                                                     @if ($product->is_featured)
                                                         <span class="product-tag product-tag--featured">Featured</span>
                                                     @endif
@@ -249,10 +243,6 @@
                                             </div>
 
                                             <h2 id="product-dialog-title" class="h3">{{ $product->name }}</h2>
-
-                                            @if ($product->is_demo)
-                                                <p class="product-demo-note">{{ \App\Models\Product::DEMO_CATALOGUE_DISCLAIMER }}</p>
-                                            @endif
 
                                             @if ($product->brand || $product->model_number)
                                                 <p class="text-small product-card__meta">

@@ -279,17 +279,22 @@
     list-style: none;
     display: grid;
     grid-template-columns: 1fr;
-    gap: var(--space-5);
+    gap: var(--space-3);
 }
 
 .step-card {
     display: flex;
     flex-direction: column;
-    gap: var(--space-3);
-    padding: var(--space-6);
+    gap: var(--space-1);
+    padding: var(--space-4);
     background-color: var(--color-navy-primary);
     border: 1px solid var(--color-border-on-dark);
     border-radius: var(--radius-md);
+}
+
+.step-card h3 {
+    font-size: var(--text-lg);
+    line-height: 1.25;
 }
 
 .step-card__num {
@@ -304,6 +309,11 @@
 @media (min-width: 48rem) {
     .step-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-4);
+    }
+
+    .step-card {
+        padding: var(--space-5);
     }
 }
 
@@ -2806,6 +2816,55 @@ a.review-card__author-name:hover {
     max-width: 50ch;
 }
 
+.services-hero__actions {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: var(--space-2);
+}
+
+.services-hero__actions .contact-action--whatsapp {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0.5rem 0.875rem;
+    font-size: clamp(0.8rem, 3.3vw, 0.9rem);
+    white-space: nowrap;
+}
+
+.services-hero__actions .contact-action--phone {
+    position: relative;
+    flex: 0 0 3rem;
+    width: 3rem;
+    min-height: 2.75rem;
+    padding: 0;
+    justify-content: center;
+}
+
+.services-hero__actions .contact-action--phone .contact-action__icon {
+    width: 1.2rem;
+    height: 1.2rem;
+}
+
+.services-hero__actions .contact-action--phone span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (min-width: 48rem) {
+    .services-hero__actions .contact-action--whatsapp {
+        flex: 0 0 auto;
+        padding: 0.625rem 1.25rem;
+        font-size: var(--text-sm);
+    }
+}
+
 .services-hero__scope {
     display: grid;
     grid-template-columns: 1fr;
@@ -2965,6 +3024,7 @@ a.review-card__author-name:hover {
     line-height: 1.1;
     letter-spacing: -0.025em;
     color: var(--color-navy-primary);
+    max-width: 16ch;
 }
 
 .blog-editorial-hero__lead {
@@ -3632,6 +3692,12 @@ a.review-card__author-name:hover {
 
     .blog-editorial-hero {
         padding-block: var(--space-5);
+    }
+
+    .blog-editorial-hero__title {
+        font-size: clamp(1.38rem, 6vw, 1.9rem);
+        line-height: 1.15;
+        max-width: 16ch;
     }
 
     /* Responsive Google Maps & Reviews Mobile Fitting */

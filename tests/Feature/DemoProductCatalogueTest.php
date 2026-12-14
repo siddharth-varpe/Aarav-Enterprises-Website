@@ -107,7 +107,8 @@ class DemoProductCatalogueTest extends TestCase
         $this->assertStringContainsString('Wall-Mounted RO Purifier - Classic White', $html);
         $this->assertStringContainsString('Countertop RO Water Purifier', $html);
         $this->assertStringContainsString('Under-Sink RO Purification System', $html);
-        $this->assertStringContainsString(Product::DEMO_CATALOGUE_DISCLAIMER, $html);
+        $this->assertStringNotContainsString(Product::DEMO_CATALOGUE_DISCLAIMER, $html);
+        $this->assertStringNotContainsString('product-tag--demo', $html);
         $this->assertStringContainsString('assets/images/products/demo/ro-purifier-white-480.webp', $html);
         $this->assertStringContainsString('assets/images/products/demo/ro-purifier-white.webp', $html);
         $this->assertStringNotContainsString('Sample Product', $html);
