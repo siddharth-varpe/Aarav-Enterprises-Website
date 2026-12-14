@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\Blog;
 use App\Models\PageSeo;
+use App\Support\SafeDb;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Cache;
 
@@ -188,79 +189,81 @@ class SeoService
         }
 
         return Cache::remember(self::SITEMAP_CACHE_KEY, now()->addHours(6), function (): array {
-            $entries = [];
-            $pageSeos = PageSeo::query()->get()->keyBy('page_key');
+            return SafeDb::run(function (): array {
+                $entries = [];
+                $pageSeos = PageSeo::query()->get()->keyBy('page_key');
 
-            $primaryRoutes = [
-                'home' => '/',
-                'about' => '/about',
-                'products' => '/products',
-                'services' => '/services',
-                'blog' => '/blog',
-            ];
+                $primaryRoutes = [
+                    'home' => '/',
+                    'about' => '/about',
+                    'products' => '/products',
+                    'services' => '/services',
+                    'blog' => '/blog',
+                ];
 
-            $latestPublishedBlogUpdate = Blog::query()
-                ->published()
-                ->where('is_indexable', true)
-                ->max('updated_at');
+                $latestPublishedBlogUpdate = Blog::query()
+                    ->published()
+                    ->where('is_indexable', true)
+                    ->max('updated_at');
 
-            foreach ($primaryRoutes as $key => $path) {
-                /** @var PageSeo|null $pageSeo */
-                $pageSeo = $pageSeos->get($key);
+                foreach ($primaryRoutes as $key => $path) {
+                    /** @var PageSeo|null $pageSeo */
+                    $pageSeo = $pageSeos->get($key);
 
-                if ($pageSeo && $pageSeo->is_indexable === false) {
-                    continue;
-                }
-
-                $expectedCanonical = $this->canonicalForPath($path);
-                if (! $expectedCanonical) {
-                    continue;
-                }
-
-                // Exclude URLs overridden to point elsewhere
-                if ($pageSeo && ! empty($pageSeo->canonical_url) && rtrim($pageSeo->canonical_url, '/') !== rtrim($expectedCanonical, '/')) {
-                    continue;
-                }
-
-                $lastmod = $pageSeo?->updated_at?->tz('Asia/Kolkata')->toAtomString();
-                if ($key === 'blog' && $latestPublishedBlogUpdate) {
-                    $blogMax = \Illuminate\Support\Carbon::parse($latestPublishedBlogUpdate)->tz('Asia/Kolkata');
-                    if (! $pageSeo?->updated_at || $blogMax->greaterThan($pageSeo->updated_at)) {
-                        $lastmod = $blogMax->toAtomString();
+                    if ($pageSeo && $pageSeo->is_indexable === false) {
+                        continue;
                     }
+
+                    $expectedCanonical = $this->canonicalForPath($path);
+                    if (! $expectedCanonical) {
+                        continue;
+                    }
+
+                    // Exclude URLs overridden to point elsewhere
+                    if ($pageSeo && ! empty($pageSeo->canonical_url) && rtrim($pageSeo->canonical_url, '/') !== rtrim($expectedCanonical, '/')) {
+                        continue;
+                    }
+
+                    $lastmod = $pageSeo?->updated_at?->tz('Asia/Kolkata')->toAtomString();
+                    if ($key === 'blog' && $latestPublishedBlogUpdate) {
+                        $blogMax = \Illuminate\Support\Carbon::parse($latestPublishedBlogUpdate)->tz('Asia/Kolkata');
+                        if (! $pageSeo?->updated_at || $blogMax->greaterThan($pageSeo->updated_at)) {
+                            $lastmod = $blogMax->toAtomString();
+                        }
+                    }
+
+                    $entries[] = [
+                        'loc' => $expectedCanonical,
+                        'lastmod' => $lastmod,
+                    ];
                 }
 
-                $entries[] = [
-                    'loc' => $expectedCanonical,
-                    'lastmod' => $lastmod,
-                ];
-            }
+                $blogs = Blog::query()
+                    ->published()
+                    ->where('is_indexable', true)
+                    ->orderByDesc('published_at')
+                    ->get(['id', 'slug', 'canonical_url', 'updated_at', 'published_at']);
 
-            $blogs = Blog::query()
-                ->published()
-                ->where('is_indexable', true)
-                ->orderByDesc('published_at')
-                ->get(['id', 'slug', 'canonical_url', 'updated_at', 'published_at']);
+                foreach ($blogs as $blog) {
+                    $expectedCanonical = $this->canonicalForPath('/blog/' . $blog->slug);
+                    if (! $expectedCanonical) {
+                        continue;
+                    }
 
-            foreach ($blogs as $blog) {
-                $expectedCanonical = $this->canonicalForPath('/blog/' . $blog->slug);
-                if (! $expectedCanonical) {
-                    continue;
+                    if (! empty($blog->canonical_url) && rtrim($blog->canonical_url, '/') !== rtrim($expectedCanonical, '/')) {
+                        continue;
+                    }
+
+                    $modified = $blog->updated_at ?? $blog->published_at;
+
+                    $entries[] = [
+                        'loc' => $expectedCanonical,
+                        'lastmod' => $modified?->tz('Asia/Kolkata')->toAtomString(),
+                    ];
                 }
 
-                if (! empty($blog->canonical_url) && rtrim($blog->canonical_url, '/') !== rtrim($expectedCanonical, '/')) {
-                    continue;
-                }
-
-                $modified = $blog->updated_at ?? $blog->published_at;
-
-                $entries[] = [
-                    'loc' => $expectedCanonical,
-                    'lastmod' => $modified?->tz('Asia/Kolkata')->toAtomString(),
-                ];
-            }
-
-            return $entries;
+                return $entries;
+            }, []);
         });
     }
 

@@ -8,6 +8,7 @@ use App\Models\Product;
 use App\Services\GooglePlaceReviewsService;
 use App\Services\SeoService;
 use App\Services\StructuredDataService;
+use App\Support\SafeDb;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -19,14 +20,17 @@ class HomeController extends Controller
         StructuredDataService $structuredDataService,
         GooglePlaceReviewsService $googlePlaceReviewsService,
     ): View {
-        $featuredProducts = Product::query()
-            ->publiclyVisible()
-            ->with(['category'])
-            ->orderByDesc('is_featured')
-            ->orderBy('display_order')
-            ->orderByDesc('published_at')
-            ->limit(4)
-            ->get();
+        $featuredProducts = SafeDb::run(
+            fn () => Product::query()
+                ->publiclyVisible()
+                ->with(['category'])
+                ->orderByDesc('is_featured')
+                ->orderBy('display_order')
+                ->orderByDesc('published_at')
+                ->limit(4)
+                ->get(),
+            collect(),
+        );
 
         $testimonials = config('business.pending.testimonials', []);
 

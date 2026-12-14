@@ -149,4 +149,44 @@ class ProductionHardeningTest extends TestCase
         $response->assertDontSee('Stack trace', false);
         $response->assertDontSee(base_path(), false);
     }
+
+    public function test_trusted_proxy_https_headers_generate_https_asset_urls(): void
+    {
+        $response = $this->withServerVariables([
+            'REMOTE_ADDR' => '10.0.0.1',
+            'HTTP_X_FORWARDED_PROTO' => 'https',
+            'HTTP_X_FORWARDED_HOST' => 'aarav-enterprises.vercel.app',
+            'HTTP_HOST' => 'aarav-enterprises.vercel.app',
+        ])->get('/');
+
+        $response->assertStatus(200);
+        $html = $response->getContent();
+        $this->assertStringContainsString('https://aarav-enterprises.vercel.app/build/assets/', $html);
+        $this->assertStringNotContainsString('http://aarav-enterprises.vercel.app/build/', $html);
+    }
+
+    public function test_public_pages_render_gracefully_when_database_is_unavailable(): void
+    {
+        $originalDefault = config('database.default');
+
+        try {
+            config([
+                'database.connections.empty_sqlite' => [
+                    'driver' => 'sqlite',
+                    'database' => ':memory:',
+                    'prefix' => '',
+                ],
+                'database.default' => 'empty_sqlite',
+            ]);
+
+            foreach (['/', '/about', '/products', '/services', '/blog', '/sitemap.xml'] as $path) {
+                $this->get($path)->assertStatus(200);
+            }
+
+            $this->get('/blog/non-existent-article')->assertStatus(404);
+        } finally {
+            config(['database.default' => $originalDefault]);
+            DB::purge('empty_sqlite');
+        }
+    }
 }

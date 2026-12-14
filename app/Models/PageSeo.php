@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Services\SeoService;
+use App\Support\SafeDb;
 use Illuminate\Database\Eloquent\Model;
 
 class PageSeo extends Model
@@ -77,7 +78,7 @@ class PageSeo extends Model
 
     public static function forPage(string $pageKey): ?self
     {
-        return self::where('page_key', $pageKey)->first();
+        return SafeDb::run(fn () => self::where('page_key', $pageKey)->first());
     }
 
     public function ogImageUrl(): ?string

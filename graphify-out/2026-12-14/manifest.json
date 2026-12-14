@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "bootstrap/app.php": {
-    "mtime": 1797009900.0937207,
-    "seen": 1797019437.039497,
-    "ast_hash": "972f80618dcfc1584b966a66bc8305fa",
+    "mtime": 1797219523.9441338,
+    "seen": 1797219571.165869,
+    "ast_hash": "793beaf212b0e0c19fea9fe5abaa8eaa",
     "semantic_hash": ""
   },
   "bootstrap/providers.php": {
@@ -1245,6 +1245,18 @@
     "mtime": 1797087019.113279,
     "seen": 1797087340.6763191,
     "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
+    "semantic_hash": ""
+  },
+  "api/index.php": {
+    "mtime": 1797219523.5391407,
+    "seen": 1797219571.1657512,
+    "ast_hash": "676e321b545008aafb0c6c425c9ea90a",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1797219523.6491387,
+    "seen": 1797219571.1659865,
+    "ast_hash": "0d0310c2eb454db85e011b50d25c7602",
     "semantic_hash": ""
   }
 }

@@ -8,7 +8,9 @@ use App\Models\Product;
 use App\Models\ProductCategory;
 use App\Services\SeoService;
 use App\Services\StructuredDataService;
+use App\Support\SafeDb;
 use Illuminate\Http\Request;
+use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\View\View;
 
 class ProductController extends Controller
@@ -23,73 +25,102 @@ class ProductController extends Controller
 
         $categorySlug = trim((string) $request->query('category', ''));
 
-        $comparablePriceCount = Product::query()
-            ->publiclyVisible()
-            ->where('price_display_mode', Product::PRICE_SHOW)
-            ->whereNotNull('price')
-            ->count();
-        $hasComparablePrices = $comparablePriceCount >= 2;
+        $catalogueState = SafeDb::run(function () use ($request, $search, $categorySlug) {
+            $comparablePriceCount = Product::query()
+                ->publiclyVisible()
+                ->where('price_display_mode', Product::PRICE_SHOW)
+                ->whereNotNull('price')
+                ->count();
+            $hasComparablePrices = $comparablePriceCount >= 2;
 
-        $allowedSorts = ['featured', 'newest', 'name_asc'];
-        if ($hasComparablePrices) {
-            $allowedSorts[] = 'price_asc';
-            $allowedSorts[] = 'price_desc';
-        }
-
-        $sort = (string) $request->query('sort', 'featured');
-        if (! in_array($sort, $allowedSorts, true)) {
-            $sort = 'featured';
-        }
-
-        $categories = ProductCategory::query()
-            ->active()
-            ->withCount(['products as published_products_count' => fn ($q) => $q->publiclyVisible()])
-            ->orderBy('display_order')
-            ->orderBy('name')
-            ->get()
-            ->filter(fn ($cat) => $cat->published_products_count > 0 || $cat->slug === $categorySlug)
-            ->values();
-
-        $activeCategory = $categorySlug !== ''
-            ? $categories->firstWhere('slug', $categorySlug)
-            : null;
-
-        $hasPublishedProducts = Product::query()->publiclyVisible()->exists();
-
-        $query = Product::query()
-            ->publiclyVisible()
-            ->with(['category', 'images', 'specifications']);
-
-        if ($categorySlug !== '') {
-            if ($activeCategory) {
-                $query->where('category_id', $activeCategory->id);
-            } else {
-                // Unknown or inactive category filter must match zero items without exposing inactive groupings.
-                $query->whereRaw('1 = 0');
+            $allowedSorts = ['featured', 'newest', 'name_asc'];
+            if ($hasComparablePrices) {
+                $allowedSorts[] = 'price_asc';
+                $allowedSorts[] = 'price_desc';
             }
-        }
 
-        if ($search !== '') {
-            $query->where(function ($sub) use ($search) {
-                $sub->where('name', 'like', "%{$search}%")
-                    ->orWhere('brand', 'like', "%{$search}%")
-                    ->orWhere('model_number', 'like', "%{$search}%")
-                    ->orWhere('short_description', 'like', "%{$search}%")
-                    ->orWhereHas('category', function ($catQ) use ($search) {
-                        $catQ->where('is_active', true)->where('name', 'like', "%{$search}%");
-                    });
-            });
-        }
+            $sort = (string) $request->query('sort', 'featured');
+            if (! in_array($sort, $allowedSorts, true)) {
+                $sort = 'featured';
+            }
 
-        match ($sort) {
-            'newest' => $query->orderByDesc('published_at')->orderByDesc('id'),
-            'name_asc' => $query->orderBy('name')->orderBy('display_order'),
-            'price_asc' => $query->orderByRaw('CASE WHEN offer_price IS NOT NULL AND offer_price > 0 AND offer_price < price THEN offer_price ELSE price END ASC'),
-            'price_desc' => $query->orderByRaw('CASE WHEN offer_price IS NOT NULL AND offer_price > 0 AND offer_price < price THEN offer_price ELSE price END DESC'),
-            default => $query->orderByDesc('is_featured')->orderBy('display_order')->orderByDesc('published_at')->orderByDesc('id'),
-        };
+            $categories = ProductCategory::query()
+                ->active()
+                ->withCount(['products as published_products_count' => fn ($q) => $q->publiclyVisible()])
+                ->orderBy('display_order')
+                ->orderBy('name')
+                ->get()
+                ->filter(fn ($cat) => $cat->published_products_count > 0 || $cat->slug === $categorySlug)
+                ->values();
 
-        $products = $query->paginate(9)->withQueryString();
+            $activeCategory = $categorySlug !== ''
+                ? $categories->firstWhere('slug', $categorySlug)
+                : null;
+
+            $hasPublishedProducts = Product::query()->publiclyVisible()->exists();
+
+            $query = Product::query()
+                ->publiclyVisible()
+                ->with(['category', 'images', 'specifications']);
+
+            if ($categorySlug !== '') {
+                if ($activeCategory) {
+                    $query->where('category_id', $activeCategory->id);
+                } else {
+                    // Unknown or inactive category filter must match zero items without exposing inactive groupings.
+                    $query->whereRaw('1 = 0');
+                }
+            }
+
+            if ($search !== '') {
+                $query->where(function ($sub) use ($search) {
+                    $sub->where('name', 'like', "%{$search}%")
+                        ->orWhere('brand', 'like', "%{$search}%")
+                        ->orWhere('model_number', 'like', "%{$search}%")
+                        ->orWhere('short_description', 'like', "%{$search}%")
+                        ->orWhereHas('category', function ($catQ) use ($search) {
+                            $catQ->where('is_active', true)->where('name', 'like', "%{$search}%");
+                        });
+                });
+            }
+
+            match ($sort) {
+                'newest' => $query->orderByDesc('published_at')->orderByDesc('id'),
+                'name_asc' => $query->orderBy('name')->orderBy('display_order'),
+                'price_asc' => $query->orderByRaw('CASE WHEN offer_price IS NOT NULL AND offer_price > 0 AND offer_price < price THEN offer_price ELSE price END ASC'),
+                'price_desc' => $query->orderByRaw('CASE WHEN offer_price IS NOT NULL AND offer_price > 0 AND offer_price < price THEN offer_price ELSE price END DESC'),
+                default => $query->orderByDesc('is_featured')->orderBy('display_order')->orderByDesc('published_at')->orderByDesc('id'),
+            };
+
+            $products = $query->paginate(9)->withQueryString();
+
+            return [
+                'hasComparablePrices' => $hasComparablePrices,
+                'sort' => $sort,
+                'categories' => $categories,
+                'activeCategory' => $activeCategory,
+                'hasPublishedProducts' => $hasPublishedProducts,
+                'products' => $products,
+            ];
+        }, [
+            'hasComparablePrices' => false,
+            'sort' => 'featured',
+            'categories' => collect(),
+            'activeCategory' => null,
+            'hasPublishedProducts' => false,
+            'products' => (new LengthAwarePaginator([], 0, 9, 1, [
+                'path' => $request->url(),
+            ]))->withQueryString(),
+        ]);
+
+        [
+            'hasComparablePrices' => $hasComparablePrices,
+            'sort' => $sort,
+            'categories' => $categories,
+            'activeCategory' => $activeCategory,
+            'hasPublishedProducts' => $hasPublishedProducts,
+            'products' => $products,
+        ] = $catalogueState;
 
         $faqs = [
             [
