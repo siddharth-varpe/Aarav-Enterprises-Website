@@ -1,9 +1,9 @@
 # Graph Report - Aarav-Enterprises_website  (2026-12-14)
 
 ## Corpus Check
-- 164 files · ~274,476 words
+- 164 files · ~274,122 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 34 file(s) not represented in the graph (top: (none) 18, .css 7, .woff2 5)
+- Unclassified: 30 file(s) not represented in the graph (top: (none) 18, .css 7, .ico 2)
 
 ## Summary
 - 791 nodes · 1409 edges · 97 communities (35 shown, 62 thin omitted)
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0260af23`
+- Built from commit: `18283d2f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

@@ -468,9 +468,9 @@
     "semantic_hash": ""
   },
   "resources/js/app.js": {
-    "mtime": 1797188134.3385932,
-    "seen": 1797188161.794927,
-    "ast_hash": "fd7e3b5790a6b2b326457a498552899e",
+    "mtime": 1797223634.1453967,
+    "seen": 1797223649.7554054,
+    "ast_hash": "0408776cc1fe32a1c65a65b8a5e55d2e",
     "semantic_hash": ""
   },
   "resources/views/admin/auth/login.blade.php": {
@@ -678,15 +678,15 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/app.blade.php": {
-    "mtime": 1797015852.0514557,
-    "seen": 1797019437.0399508,
-    "ast_hash": "0064a8c08ffdfa68aaf788adadd4ec6b",
+    "mtime": 1797222975.0280662,
+    "seen": 1797222995.1717703,
+    "ast_hash": "26d60b63efef19c81f784fa430e7bd19",
     "semantic_hash": ""
   },
   "resources/views/public/about.blade.php": {
-    "mtime": 1797192415.3502069,
-    "seen": 1797192541.4685335,
-    "ast_hash": "c0aef14d658f878ba06e277c263ca679",
+    "mtime": 1797223053.7397652,
+    "seen": 1797223088.6978998,
+    "ast_hash": "297ef6616085de3ca8c5f6aa080d2b28",
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
@@ -708,9 +708,9 @@
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797188801.6187909,
-    "seen": 1797188819.8434346,
-    "ast_hash": "3cc7897a80f274ee14d35611549e4dbc",
+    "mtime": 1797224181.9838276,
+    "seen": 1797224221.3796098,
+    "ast_hash": "ad279e4e7801d9ab09cab1ad4607cfe4",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
@@ -768,9 +768,9 @@
     "semantic_hash": ""
   },
   "tests/Feature/PublicWebsiteTest.php": {
-    "mtime": 1797086135.9333959,
-    "seen": 1797086198.4842725,
-    "ast_hash": "717a644909fa7fb8608c2f5fd24dddab",
+    "mtime": 1797222975.1232514,
+    "seen": 1797222995.1717906,
+    "ast_hash": "ff92e9ebd0138c968167de5f44b42fd3",
     "semantic_hash": ""
   },
   "tests/Feature/SeoTest.php": {
@@ -1056,9 +1056,9 @@
     "semantic_hash": ""
   },
   "tests/Feature/DemoProductCatalogueTest.php": {
-    "mtime": 1797192457.032201,
-    "seen": 1797192541.468564,
-    "ast_hash": "ff317e0d0a1a9966a2c2c3163d743f22",
+    "mtime": 1797223572.0045595,
+    "seen": 1797223591.1803918,
+    "ast_hash": "43a887dbbc7ddec56bb22c39c01cb76e",
     "semantic_hash": ""
   },
   "DEMO_PRODUCT_ASSETS.md": {

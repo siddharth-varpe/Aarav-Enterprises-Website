@@ -118,22 +118,37 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Catalogue Sorting Auto-Submit & Mobile Filter Drawer Toggle
-    const sortSelect = document.querySelector('[data-catalogue-sort]');
-    if (sortSelect && sortSelect.form) {
-        sortSelect.addEventListener('change', () => {
-            sortSelect.form.submit();
-        });
-    }
+    // Catalogue Category Filter Dropdown (Opens Below Trigger, Outside-Click & Escape Close)
+    document.querySelectorAll('[data-catalogue-filter-menu]').forEach((menu) => {
+        const trigger = menu.querySelector('[data-catalogue-filter-trigger]');
+        const list = menu.querySelector('[data-catalogue-filter-list]');
+        if (!trigger || !list) return;
 
-    const filterToggle = document.querySelector('[data-catalogue-filter-toggle]');
-    const filterPanel = document.querySelector('[data-catalogue-filter-panel]');
-    if (filterToggle && filterPanel) {
-        filterToggle.addEventListener('click', () => {
-            const isOpen = filterPanel.classList.toggle('is-open');
-            filterToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        const closeMenu = (returnFocus = false) => {
+            list.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            if (returnFocus) trigger.focus();
+        };
+
+        trigger.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+            list.hidden = isOpen;
+            trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
         });
-    }
+
+        document.addEventListener('click', (event) => {
+            if (!menu.contains(event.target)) {
+                closeMenu(false);
+            }
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && trigger.getAttribute('aria-expanded') === 'true') {
+                closeMenu(true);
+            }
+        });
+    });
 
     // Horizontal Auto-Scrolling Google Customer Reviews Track
     const initReviewsAutoScroll = (root) => {

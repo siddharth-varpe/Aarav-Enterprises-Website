@@ -4,13 +4,39 @@
   "graph": {},
   "nodes": [
     {
+      "id": "app_models_productcategory_productcategory",
+      "label": "ProductCategory",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": "productcategory",
+      "source_file": "app/Models/ProductCategory.php",
+      "source_location": "L9"
+    },
+    {
+      "id": "database_seeders_demoproductcatalogueseeder_demoproductcatalogueseeder",
+      "label": "DemoProductCatalogueSeeder",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": "demoproductcatalogueseeder",
+      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
+      "source_location": "L10"
+    },
+    {
       "id": "tests_feature_productcataloguetest_productcataloguetest",
       "label": "ProductCatalogueTest",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": "productcataloguetest",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -30,56 +56,17 @@
       "source_location": "L13"
     },
     {
-      "id": "database_seeders_blogseeder_blogseeder",
-      "label": "BlogSeeder",
+      "id": "app_http_controllers_admin_authcontroller_authcontroller",
+      "label": "AuthController",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
       "file_type": "code",
-      "norm_label": "blogseeder",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L13"
-    },
-    {
-      "id": "database_seeders_databaseseeder_databaseseeder",
-      "label": "DatabaseSeeder",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "databaseseeder",
-      "source_file": "database/seeders/DatabaseSeeder.php",
-      "source_location": "L9"
-    },
-    {
-      "id": "database_seeders_demoproductcatalogueseeder_demoproductcatalogueseeder",
-      "label": "DemoProductCatalogueSeeder",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "demoproductcatalogueseeder",
-      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
-      "source_location": "L10"
-    },
-    {
-      "id": "database_seeders_pageseoseeder_pageseoseeder",
-      "label": "PageSeoSeeder",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "pageseoseeder",
-      "source_file": "database/seeders/PageSeoSeeder.php",
-      "source_location": "L8"
+      "norm_label": "authcontroller",
+      "source_file": "app/Http/Controllers/Admin/AuthController.php",
+      "source_location": "L14"
     },
     {
       "id": "app_http_controllers_admin_productcategorycontroller_productcategorycontroller",
@@ -160,19 +147,6 @@
       "source_location": "L5"
     },
     {
-      "id": "app_models_productcategory_productcategory",
-      "label": "ProductCategory",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Illuminate\\View\\View",
-      "file_type": "code",
-      "norm_label": "productcategory",
-      "source_file": "app/Models/ProductCategory.php",
-      "source_location": "L9"
-    },
-    {
       "id": "app_services_productimageservice_productimageservice",
       "label": "ProductImageService",
       "_callable": true,
@@ -209,7 +183,7 @@
       "file_type": "code",
       "norm_label": "appserviceprovider",
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L8"
+      "source_location": "L9"
     },
     {
       "id": "app_models_product_product",
@@ -225,19 +199,6 @@
       "source_location": "L11"
     },
     {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest",
-      "label": "DemoProductCatalogueTest",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": "demoproductcataloguetest",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L15"
-    },
-    {
       "id": "tests_unit_exampletest_exampletest",
       "label": "ExampleTest",
       "_callable": true,
@@ -251,26 +212,13 @@
       "source_location": "L7"
     },
     {
-      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller",
-      "label": "PageSeoController",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": "pageseocontroller",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L12"
-    },
-    {
       "id": "app_http_requests_admin_storeblogrequest_storeblogrequest",
       "label": "StoreBlogRequest",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "storeblogrequest",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -283,7 +231,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "updateblogrequest",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -296,37 +244,11 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "updatepageseorequest",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
       "source_location": "L9"
-    },
-    {
-      "id": "app_services_blogimageservice_blogimageservice",
-      "label": "BlogImageService",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": "blogimageservice",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L12"
-    },
-    {
-      "id": "app_http_controllers_admin_authcontroller_authcontroller",
-      "label": "AuthController",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "authcontroller",
-      "source_file": "app/Http/Controllers/Admin/AuthController.php",
-      "source_location": "L14"
     },
     {
       "id": "app_http_controllers_admin_blogcategorycontroller_blogcategorycontroller",
@@ -417,7 +339,7 @@
       "file_type": "code",
       "norm_label": "blogcontroller",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L16"
+      "source_location": "L18"
     },
     {
       "id": "app_http_controllers_public_homecontroller_homecontroller",
@@ -430,7 +352,7 @@
       "file_type": "code",
       "norm_label": "homecontroller",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L14"
+      "source_location": "L15"
     },
     {
       "id": "app_http_controllers_public_productcontroller_productcontroller",
@@ -443,7 +365,7 @@
       "file_type": "code",
       "norm_label": "productcontroller",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L14"
+      "source_location": "L16"
     },
     {
       "id": "app_http_controllers_public_servicecontroller_servicecontroller",
@@ -508,7 +430,7 @@
       "file_type": "code",
       "norm_label": "pageseo",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L8"
+      "source_location": "L9"
     },
     {
       "id": "app_services_seoservice_seoservice",
@@ -521,7 +443,7 @@
       "file_type": "code",
       "norm_label": "seoservice",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L10"
+      "source_location": "L11"
     },
     {
       "id": "app_services_structureddataservice_structureddataservice",
@@ -535,6 +457,19 @@
       "norm_label": "structureddataservice",
       "source_file": "app/Services/StructuredDataService.php",
       "source_location": "L7"
+    },
+    {
+      "id": "app_support_safedb_safedb",
+      "label": "SafeDb",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": "safedb",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L10"
     },
     {
       "id": "app_http_controllers_admin_dashboardcontroller_dashboardcontroller",
@@ -621,7 +556,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "createadminuser",
       "source_file": "app/Console/Commands/CreateAdminUser.php",
@@ -634,7 +569,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "populatepageseocommand",
       "source_file": "app/Console/Commands/PopulatePageSeoCommand.php",
@@ -647,7 +582,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "seedblogscommand",
       "source_file": "app/Console/Commands/SeedBlogsCommand.php",
@@ -660,7 +595,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "seeddemoproductscommand",
       "source_file": "app/Console/Commands/SeedDemoProductsCommand.php",
@@ -673,11 +608,63 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "verifygoogleplaceid",
       "source_file": "app/Console/Commands/VerifyGooglePlaceId.php",
       "source_location": "L9"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice",
+      "label": "MarkdownSanitizerService",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "markdownsanitizerservice",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L10"
+    },
+    {
+      "id": "database_seeders_blogseeder_blogseeder",
+      "label": "BlogSeeder",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "blogseeder",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L13"
+    },
+    {
+      "id": "database_seeders_databaseseeder_databaseseeder",
+      "label": "DatabaseSeeder",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "databaseseeder",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L9"
+    },
+    {
+      "id": "database_seeders_pageseoseeder_pageseoseeder",
+      "label": "PageSeoSeeder",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "pageseoseeder",
+      "source_file": "database/seeders/PageSeoSeeder.php",
+      "source_location": "L8"
     },
     {
       "id": "app_models_blogslugredirect_blogslugredirect",
@@ -686,7 +673,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": "blogslugredirect",
       "source_file": "app/Models/BlogSlugRedirect.php",
@@ -699,10 +686,23 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": "productimage",
       "source_file": "app/Models/ProductImage.php",
+      "source_location": "L8"
+    },
+    {
+      "id": "app_models_productspecification_productspecification",
+      "label": "ProductSpecification",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": "productspecification",
+      "source_file": "app/Models/ProductSpecification.php",
       "source_location": "L8"
     },
     {
@@ -784,30 +784,43 @@
       "source_location": "L14"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice",
-      "label": "MarkdownSanitizerService",
+      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller",
+      "label": "PageSeoController",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": "markdownsanitizerservice",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L10"
+      "norm_label": "pageseocontroller",
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
+      "source_location": "L12"
     },
     {
-      "id": "app_models_productspecification_productspecification",
-      "label": "ProductSpecification",
+      "id": "app_services_blogimageservice_blogimageservice",
+      "label": "BlogImageService",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "code",
+      "norm_label": "blogimageservice",
+      "source_file": "app/Services/BlogImageService.php",
+      "source_location": "L12"
+    },
+    {
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest",
+      "label": "DemoProductCatalogueTest",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 91,
-      "community_name": "Implementation History",
+      "community_name": "DemoProductCatalogueTest",
       "file_type": "code",
-      "norm_label": "productspecification",
-      "source_file": "app/Models/ProductSpecification.php",
-      "source_location": "L8"
+      "norm_label": "demoproductcataloguetest",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L15"
     },
     {
       "id": "tests_feature_productionhardeningtest_productionhardeningtest",
@@ -823,12 +836,60 @@
       "source_location": "L15"
     },
     {
+      "id": "app_models_productcategory_productcategory_casts",
+      "label": ".casts()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": ".casts()",
+      "source_file": "app/Models/ProductCategory.php",
+      "source_location": "L21"
+    },
+    {
+      "id": "app_models_productcategory_productcategory_imageurl",
+      "label": ".imageUrl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": ".imageurl()",
+      "source_file": "app/Models/ProductCategory.php",
+      "source_location": "L42"
+    },
+    {
+      "id": "app_models_productcategory_productcategory_scopeactive",
+      "label": ".scopeActive()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": ".scopeactive()",
+      "source_file": "app/Models/ProductCategory.php",
+      "source_location": "L37"
+    },
+    {
+      "id": "database_seeders_demoproductcatalogueseeder_demoproductcatalogueseeder_run",
+      "label": ".run()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": ".run()",
+      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
+      "source_location": "L14"
+    },
+    {
       "id": "tests_feature_productcataloguetest_productcataloguetest_fakepngupload",
       "label": ".fakePngUpload()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".fakepngupload()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -840,7 +901,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".setup()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -852,7 +913,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_admin_can_manage_categories_and_deleting_category_preserves_products()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -864,7 +925,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_admin_product_dashboard_stats_and_filters_work()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -876,7 +937,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_full_admin_product_lifecycle_draft_preview_publish_edit_unpublish_delete()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -888,7 +949,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_public_filtering_search_sorting_pagination_and_hidden_price_protection()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -900,7 +961,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_security_validation_rejects_invalid_uploads_duplicate_slugs_and_invalid_categories()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -912,7 +973,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "ProductCatalogueTest",
+      "community_name": "ProductCategory",
       "file_type": "code",
       "norm_label": ".test_unauthenticated_and_non_admin_users_are_blocked_from_product_admin_routes()",
       "source_file": "tests/Feature/ProductCatalogueTest.php",
@@ -943,88 +1004,40 @@
       "source_location": "L34"
     },
     {
-      "id": "database_seeders_blogseeder_blogseeder_articledefinitions",
-      "label": ".articleDefinitions()",
+      "id": "app_http_controllers_admin_authcontroller_authcontroller_login",
+      "label": ".login()",
       "_callable": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
       "file_type": "code",
-      "norm_label": ".articledefinitions()",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L117"
+      "norm_label": ".login()",
+      "source_file": "app/Http/Controllers/Admin/AuthController.php",
+      "source_location": "L25"
     },
     {
-      "id": "database_seeders_blogseeder_blogseeder_construct",
-      "label": ".__construct()",
+      "id": "app_http_controllers_admin_authcontroller_authcontroller_logout",
+      "label": ".logout()",
       "_callable": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
       "file_type": "code",
-      "norm_label": ".__construct()",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L15"
+      "norm_label": ".logout()",
+      "source_file": "app/Http/Controllers/Admin/AuthController.php",
+      "source_location": "L70"
     },
     {
-      "id": "database_seeders_blogseeder_blogseeder_publishfeaturedimage",
-      "label": ".publishFeaturedImage()",
+      "id": "app_http_controllers_admin_authcontroller_authcontroller_showlogin",
+      "label": ".showLogin()",
       "_callable": true,
       "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
       "file_type": "code",
-      "norm_label": ".publishfeaturedimage()",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L99"
-    },
-    {
-      "id": "database_seeders_blogseeder_blogseeder_run",
-      "label": ".run()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": ".run()",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L24"
-    },
-    {
-      "id": "database_seeders_databaseseeder_databaseseeder_run",
-      "label": ".run()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": ".run()",
-      "source_file": "database/seeders/DatabaseSeeder.php",
+      "norm_label": ".showlogin()",
+      "source_file": "app/Http/Controllers/Admin/AuthController.php",
       "source_location": "L16"
-    },
-    {
-      "id": "database_seeders_demoproductcatalogueseeder_demoproductcatalogueseeder_run",
-      "label": ".run()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": ".run()",
-      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
-      "source_location": "L14"
-    },
-    {
-      "id": "database_seeders_pageseoseeder_pageseoseeder_run",
-      "label": ".run()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": ".run()",
-      "source_file": "database/seeders/PageSeoSeeder.php",
-      "source_location": "L14"
     },
     {
       "id": "app_http_controllers_admin_productcategorycontroller_productcategorycontroller_construct",
@@ -1133,6 +1146,18 @@
       "norm_label": ".create()",
       "source_file": "app/Http/Controllers/Admin/ProductController.php",
       "source_location": "L79"
+    },
+    {
+      "id": "app_http_controllers_admin_productcontroller_productcontroller_destroy",
+      "label": ".destroy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
+      "file_type": "code",
+      "norm_label": ".destroy()",
+      "source_file": "app/Http/Controllers/Admin/ProductController.php",
+      "source_location": "L413"
     },
     {
       "id": "app_http_controllers_admin_productcontroller_productcontroller_edit",
@@ -1351,30 +1376,6 @@
       "source_location": "L10"
     },
     {
-      "id": "app_models_productcategory_productcategory_casts",
-      "label": ".casts()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Illuminate\\View\\View",
-      "file_type": "code",
-      "norm_label": ".casts()",
-      "source_file": "app/Models/ProductCategory.php",
-      "source_location": "L21"
-    },
-    {
-      "id": "app_models_productcategory_productcategory_imageurl",
-      "label": ".imageUrl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Illuminate\\View\\View",
-      "file_type": "code",
-      "norm_label": ".imageurl()",
-      "source_file": "app/Models/ProductCategory.php",
-      "source_location": "L42"
-    },
-    {
       "id": "app_services_productimageservice_productimageservice_canconverttowebp",
       "label": ".canConvertToWebp()",
       "_callable": true,
@@ -1444,7 +1445,7 @@
       "file_type": "code",
       "norm_label": ".boot()",
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L21"
+      "source_location": "L22"
     },
     {
       "id": "app_providers_appserviceprovider_appserviceprovider_register",
@@ -1456,7 +1457,7 @@
       "file_type": "code",
       "norm_label": ".register()",
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L13"
+      "source_location": "L14"
     },
     {
       "id": "app_models_product_product_availabilitylabel",
@@ -1627,90 +1628,6 @@
       "source_location": "L289"
     },
     {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_fakepngupload",
-      "label": ".fakePngUpload()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".fakepngupload()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L38"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_setup",
-      "label": ".setUp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".setup()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L21"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
-      "label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L168"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist",
-      "label": ".test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L47"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products",
-      "label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L138"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default",
-      "label": ".test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L58"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy",
-      "label": ".test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "Product",
-      "file_type": "code",
-      "norm_label": ".test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy()",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L94"
-    },
-    {
       "id": "tests_unit_exampletest_exampletest_test_that_true_is_true",
       "label": ".test_that_true_is_true()",
       "_callable": true,
@@ -1723,60 +1640,12 @@
       "source_location": "L12"
     },
     {
-      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_construct",
-      "label": ".__construct()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".__construct()",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L14"
-    },
-    {
-      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_edit",
-      "label": ".edit()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".edit()",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L31"
-    },
-    {
-      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_index",
-      "label": ".index()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".index()",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L18"
-    },
-    {
-      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_resolvepublicurl",
-      "label": ".resolvePublicUrl()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".resolvepublicurl()",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L91"
-    },
-    {
       "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_update",
       "label": ".update()",
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".update()",
       "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
@@ -1788,7 +1657,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".authorize()",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -1800,7 +1669,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".parsedsupportingkeywords()",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -1812,7 +1681,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".prepareforvalidation()",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -1824,7 +1693,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".rules()",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -1836,7 +1705,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".authorize()",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -1848,7 +1717,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".parsedsupportingkeywords()",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -1860,7 +1729,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".prepareforvalidation()",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -1872,7 +1741,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".rules()",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -1884,7 +1753,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".authorize()",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
@@ -1896,7 +1765,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".messages()",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
@@ -1908,7 +1777,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".parsedsupportingkeywords()",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
@@ -1920,7 +1789,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".prepareforvalidation()",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
@@ -1932,95 +1801,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": ".rules()",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
       "source_location": "L28"
-    },
-    {
-      "id": "app_services_blogimageservice_blogimageservice_canconverttowebp",
-      "label": ".canConvertToWebp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".canconverttowebp()",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L96"
-    },
-    {
-      "id": "app_services_blogimageservice_blogimageservice_deleteifunused",
-      "label": ".deleteIfUnused()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".deleteifunused()",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L66"
-    },
-    {
-      "id": "app_services_blogimageservice_blogimageservice_storeaswebp",
-      "label": ".storeAsWebp()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".storeaswebp()",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L101"
-    },
-    {
-      "id": "app_services_blogimageservice_blogimageservice_storeuploadedimage",
-      "label": ".storeUploadedImage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": ".storeuploadedimage()",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L20"
-    },
-    {
-      "id": "app_http_controllers_admin_authcontroller_authcontroller_login",
-      "label": ".login()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": ".login()",
-      "source_file": "app/Http/Controllers/Admin/AuthController.php",
-      "source_location": "L25"
-    },
-    {
-      "id": "app_http_controllers_admin_authcontroller_authcontroller_logout",
-      "label": ".logout()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": ".logout()",
-      "source_file": "app/Http/Controllers/Admin/AuthController.php",
-      "source_location": "L70"
-    },
-    {
-      "id": "app_http_controllers_admin_authcontroller_authcontroller_showlogin",
-      "label": ".showLogin()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": ".showlogin()",
-      "source_file": "app/Http/Controllers/Admin/AuthController.php",
-      "source_location": "L16"
     },
     {
       "id": "app_http_controllers_admin_blogcategorycontroller_blogcategorycontroller_destroy",
@@ -2165,18 +1950,6 @@
       "norm_label": ".update()",
       "source_file": "app/Http/Controllers/Admin/BlogController.php",
       "source_location": "L145"
-    },
-    {
-      "id": "app_http_controllers_admin_productcontroller_productcontroller_destroy",
-      "label": ".destroy()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": ".destroy()",
-      "source_file": "app/Http/Controllers/Admin/ProductController.php",
-      "source_location": "L413"
     },
     {
       "id": "app_models_blog_blog_booted",
@@ -2824,7 +2597,19 @@
       "file_type": "code",
       "norm_label": ".index()",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18"
+      "source_location": "L20"
+    },
+    {
+      "id": "app_http_controllers_public_blogcontroller_blogcontroller_show",
+      "label": ".show()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": ".show()",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L114"
     },
     {
       "id": "app_http_controllers_public_homecontroller_homecontroller_index",
@@ -2836,7 +2621,7 @@
       "file_type": "code",
       "norm_label": ".index()",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16"
+      "source_location": "L17"
     },
     {
       "id": "app_http_controllers_public_productcontroller_productcontroller_index",
@@ -2848,7 +2633,7 @@
       "file_type": "code",
       "norm_label": ".index()",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16"
+      "source_location": "L18"
     },
     {
       "id": "app_http_controllers_public_servicecontroller_servicecontroller_index",
@@ -2920,7 +2705,7 @@
       "file_type": "code",
       "norm_label": ".booted()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L34"
+      "source_location": "L35"
     },
     {
       "id": "app_models_pageseo_pageseo_casts",
@@ -2932,7 +2717,19 @@
       "file_type": "code",
       "norm_label": ".casts()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L54"
+      "source_location": "L55"
+    },
+    {
+      "id": "app_models_pageseo_pageseo_completionchecklist",
+      "label": ".completionChecklist()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": ".completionchecklist()",
+      "source_file": "app/Models/PageSeo.php",
+      "source_location": "L110"
     },
     {
       "id": "app_models_pageseo_pageseo_ensuredefaultsexist",
@@ -2944,7 +2741,7 @@
       "file_type": "code",
       "norm_label": ".ensuredefaultsexist()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L65"
+      "source_location": "L66"
     },
     {
       "id": "app_models_pageseo_pageseo_forpage",
@@ -2956,7 +2753,7 @@
       "file_type": "code",
       "norm_label": ".forpage()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L78"
+      "source_location": "L79"
     },
     {
       "id": "app_models_pageseo_pageseo_missingessentialscount",
@@ -2968,7 +2765,7 @@
       "file_type": "code",
       "norm_label": ".missingessentialscount()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L120"
+      "source_location": "L121"
     },
     {
       "id": "app_models_pageseo_pageseo_ogimageurl",
@@ -2980,7 +2777,7 @@
       "file_type": "code",
       "norm_label": ".ogimageurl()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L83"
+      "source_location": "L84"
     },
     {
       "id": "app_models_pageseo_pageseo_routepath",
@@ -2992,7 +2789,7 @@
       "file_type": "code",
       "norm_label": ".routepath()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L92"
+      "source_location": "L93"
     },
     {
       "id": "app_models_pageseo_pageseo_searchintentlabel",
@@ -3004,7 +2801,19 @@
       "file_type": "code",
       "norm_label": ".searchintentlabel()",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L97"
+      "source_location": "L98"
+    },
+    {
+      "id": "app_models_productcategory_productcategory_products",
+      "label": ".products()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": ".products()",
+      "source_file": "app/Models/ProductCategory.php",
+      "source_location": "L32"
     },
     {
       "id": "app_services_seoservice_seoservice_baseurl",
@@ -3016,7 +2825,7 @@
       "file_type": "code",
       "norm_label": ".baseurl()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L19"
+      "source_location": "L20"
     },
     {
       "id": "app_services_seoservice_seoservice_canemitproductionsignals",
@@ -3028,7 +2837,7 @@
       "file_type": "code",
       "norm_label": ".canemitproductionsignals()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L37"
+      "source_location": "L38"
     },
     {
       "id": "app_services_seoservice_seoservice_canonicalforpath",
@@ -3040,7 +2849,7 @@
       "file_type": "code",
       "norm_label": ".canonicalforpath()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L46"
+      "source_location": "L47"
     },
     {
       "id": "app_services_seoservice_seoservice_clearsitemapcache",
@@ -3052,7 +2861,7 @@
       "file_type": "code",
       "norm_label": ".clearsitemapcache()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L267"
+      "source_location": "L270"
     },
     {
       "id": "app_services_seoservice_seoservice_getsitemapentries",
@@ -3064,7 +2873,7 @@
       "file_type": "code",
       "norm_label": ".getsitemapentries()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L184"
+      "source_location": "L185"
     },
     {
       "id": "app_services_seoservice_seoservice_isindexingenabled",
@@ -3076,7 +2885,7 @@
       "file_type": "code",
       "norm_label": ".isindexingenabled()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L14"
+      "source_location": "L15"
     },
     {
       "id": "app_services_seoservice_seoservice_islocalhost",
@@ -3088,7 +2897,7 @@
       "file_type": "code",
       "norm_label": ".islocalhost()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L24"
+      "source_location": "L25"
     },
     {
       "id": "app_services_seoservice_seoservice_resolveblogmetadata",
@@ -3100,7 +2909,7 @@
       "file_type": "code",
       "norm_label": ".resolveblogmetadata()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L134"
+      "source_location": "L135"
     },
     {
       "id": "app_services_seoservice_seoservice_resolvepagemetadata",
@@ -3112,7 +2921,7 @@
       "file_type": "code",
       "norm_label": ".resolvepagemetadata()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L78"
+      "source_location": "L79"
     },
     {
       "id": "app_services_seoservice_seoservice_resolverobotsdirective",
@@ -3124,7 +2933,7 @@
       "file_type": "code",
       "norm_label": ".resolverobotsdirective()",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L169"
+      "source_location": "L170"
     },
     {
       "id": "app_services_structureddataservice_structureddataservice_buildblogposting",
@@ -3173,6 +2982,18 @@
       "norm_label": ".__construct()",
       "source_file": "app/Services/StructuredDataService.php",
       "source_location": "L9"
+    },
+    {
+      "id": "app_support_safedb_safedb_run",
+      "label": ".run()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": ".run()",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L22"
     },
     {
       "id": "tests_feature_admincmstest_admincmstest_test_page_seo_seeder_populates_all_five_pages_idempotently_and_preserves_custom_edits",
@@ -3408,7 +3229,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".handle()",
       "source_file": "app/Console/Commands/CreateAdminUser.php",
@@ -3420,7 +3241,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".handle()",
       "source_file": "app/Console/Commands/PopulatePageSeoCommand.php",
@@ -3432,7 +3253,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".handle()",
       "source_file": "app/Console/Commands/SeedBlogsCommand.php",
@@ -3444,7 +3265,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".handle()",
       "source_file": "app/Console/Commands/SeedDemoProductsCommand.php",
@@ -3456,7 +3277,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".handle()",
       "source_file": "app/Console/Commands/VerifyGooglePlaceId.php",
@@ -3468,23 +3289,167 @@
       "_callable": true,
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": ".haversinemeters()",
       "source_file": "app/Console/Commands/VerifyGooglePlaceId.php",
       "source_location": "L98"
     },
     {
-      "id": "app_http_controllers_public_blogcontroller_blogcontroller_show",
-      "label": ".show()",
+      "id": "app_http_controllers_admin_blogcontroller_blogcontroller_construct",
+      "label": ".__construct()",
       "_callable": true,
       "_origin": "ast",
-      "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
-      "norm_label": ".show()",
-      "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89"
+      "norm_label": ".__construct()",
+      "source_file": "app/Http/Controllers/Admin/BlogController.php",
+      "source_location": "L23"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_construct",
+      "label": ".__construct()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".__construct()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L23"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_issafeurl",
+      "label": ".isSafeUrl()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".issafeurl()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L136"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizeattributes",
+      "label": ".sanitizeAttributes()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".sanitizeattributes()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L96"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizehtml",
+      "label": ".sanitizeHtml()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".sanitizehtml()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L42"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizenodechildren",
+      "label": ".sanitizeNodeChildren()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".sanitizenodechildren()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L72"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_tosafehtml",
+      "label": ".toSafeHtml()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".tosafehtml()",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L35"
+    },
+    {
+      "id": "database_seeders_blogseeder_blogseeder_articledefinitions",
+      "label": ".articleDefinitions()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".articledefinitions()",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L117"
+    },
+    {
+      "id": "database_seeders_blogseeder_blogseeder_construct",
+      "label": ".__construct()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".__construct()",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L15"
+    },
+    {
+      "id": "database_seeders_blogseeder_blogseeder_publishfeaturedimage",
+      "label": ".publishFeaturedImage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".publishfeaturedimage()",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L99"
+    },
+    {
+      "id": "database_seeders_blogseeder_blogseeder_run",
+      "label": ".run()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".run()",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L24"
+    },
+    {
+      "id": "database_seeders_databaseseeder_databaseseeder_run",
+      "label": ".run()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".run()",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L16"
+    },
+    {
+      "id": "database_seeders_pageseoseeder_pageseoseeder_run",
+      "label": ".run()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": ".run()",
+      "source_file": "database/seeders/PageSeoSeeder.php",
+      "source_location": "L14"
     },
     {
       "id": "app_models_blog_blog_author",
@@ -3492,7 +3457,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".author()",
       "source_file": "app/Models/Blog.php",
@@ -3504,7 +3469,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".category()",
       "source_file": "app/Models/Blog.php",
@@ -3516,7 +3481,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".blog()",
       "source_file": "app/Models/BlogSlugRedirect.php",
@@ -3528,7 +3493,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".category()",
       "source_file": "app/Models/Product.php",
@@ -3540,7 +3505,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".casts()",
       "source_file": "app/Models/ProductImage.php",
@@ -3552,7 +3517,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".imageurl()",
       "source_file": "app/Models/ProductImage.php",
@@ -3564,7 +3529,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".product()",
       "source_file": "app/Models/ProductImage.php",
@@ -3576,11 +3541,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".thumburl()",
       "source_file": "app/Models/ProductImage.php",
       "source_location": "L38"
+    },
+    {
+      "id": "app_models_productspecification_productspecification_casts",
+      "label": ".casts()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": ".casts()",
+      "source_file": "app/Models/ProductSpecification.php",
+      "source_location": "L17"
+    },
+    {
+      "id": "app_models_productspecification_productspecification_product",
+      "label": ".product()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": ".product()",
+      "source_file": "app/Models/ProductSpecification.php",
+      "source_location": "L27"
     },
     {
       "id": "app_services_productimageservice_productimageservice_deleteifunused",
@@ -3588,7 +3577,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": ".deleteifunused()",
       "source_file": "app/Services/ProductImageService.php",
@@ -3664,7 +3653,7 @@
       "file_type": "code",
       "norm_label": ".test_homepage_showcases_published_products_dynamically_when_available()",
       "source_file": "tests/Feature/PublicWebsiteTest.php",
-      "source_location": "L202"
+      "source_location": "L201"
     },
     {
       "id": "tests_feature_publicwebsitetest_publicwebsitetest_test_integrated_product_and_service_photography_assets_render_with_performance_attributes",
@@ -3787,12 +3776,24 @@
       "source_location": "L14"
     },
     {
+      "id": "app_models_blog_blog_scopepublished",
+      "label": ".scopePublished()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "norm_label": ".scopepublished()",
+      "source_file": "app/Models/Blog.php",
+      "source_location": "L83"
+    },
+    {
       "id": "app_models_blog_blog_slugredirects",
       "label": ".slugRedirects()",
       "_callable": true,
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": ".slugredirects()",
       "source_file": "app/Models/Blog.php",
@@ -3804,7 +3805,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": ".blogs()",
       "source_file": "app/Models/BlogCategory.php",
@@ -3816,11 +3817,59 @@
       "_callable": true,
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": ".images()",
       "source_file": "app/Models/Product.php",
       "source_location": "L77"
+    },
+    {
+      "id": "app_models_product_product_scopedemo",
+      "label": ".scopeDemo()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "norm_label": ".scopedemo()",
+      "source_file": "app/Models/Product.php",
+      "source_location": "L108"
+    },
+    {
+      "id": "app_models_product_product_scopefeatured",
+      "label": ".scopeFeatured()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "norm_label": ".scopefeatured()",
+      "source_file": "app/Models/Product.php",
+      "source_location": "L171"
+    },
+    {
+      "id": "app_models_product_product_scopepubliclyvisible",
+      "label": ".scopePubliclyVisible()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "norm_label": ".scopepubliclyvisible()",
+      "source_file": "app/Models/Product.php",
+      "source_location": "L99"
+    },
+    {
+      "id": "app_models_product_product_scopepublished",
+      "label": ".scopePublished()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 86,
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
+      "file_type": "code",
+      "norm_label": ".scopepublished()",
+      "source_file": "app/Models/Product.php",
+      "source_location": "L90"
     },
     {
       "id": "app_models_product_product_specifications",
@@ -3828,7 +3877,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": ".specifications()",
       "source_file": "app/Models/Product.php",
@@ -3840,7 +3889,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": ".blogs()",
       "source_file": "app/Models/User.php",
@@ -4051,208 +4100,184 @@
       "source_location": "L30"
     },
     {
-      "id": "app_http_controllers_admin_blogcontroller_blogcontroller_construct",
+      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_construct",
       "label": ".__construct()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
       "norm_label": ".__construct()",
-      "source_file": "app/Http/Controllers/Admin/BlogController.php",
-      "source_location": "L23"
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
+      "source_location": "L14"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_construct",
-      "label": ".__construct()",
+      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_edit",
+      "label": ".edit()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".__construct()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L23"
+      "norm_label": ".edit()",
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
+      "source_location": "L31"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_issafeurl",
-      "label": ".isSafeUrl()",
+      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_index",
+      "label": ".index()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".issafeurl()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L136"
+      "norm_label": ".index()",
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
+      "source_location": "L18"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizeattributes",
-      "label": ".sanitizeAttributes()",
+      "id": "app_http_controllers_admin_pageseocontroller_pageseocontroller_resolvepublicurl",
+      "label": ".resolvePublicUrl()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".sanitizeattributes()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "norm_label": ".resolvepublicurl()",
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
+      "source_location": "L91"
+    },
+    {
+      "id": "app_services_blogimageservice_blogimageservice_canconverttowebp",
+      "label": ".canConvertToWebp()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "code",
+      "norm_label": ".canconverttowebp()",
+      "source_file": "app/Services/BlogImageService.php",
       "source_location": "L96"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizehtml",
-      "label": ".sanitizeHtml()",
+      "id": "app_services_blogimageservice_blogimageservice_deleteifunused",
+      "label": ".deleteIfUnused()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".sanitizehtml()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L42"
+      "norm_label": ".deleteifunused()",
+      "source_file": "app/Services/BlogImageService.php",
+      "source_location": "L66"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_sanitizenodechildren",
-      "label": ".sanitizeNodeChildren()",
+      "id": "app_services_blogimageservice_blogimageservice_storeaswebp",
+      "label": ".storeAsWebp()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".sanitizenodechildren()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L72"
+      "norm_label": ".storeaswebp()",
+      "source_file": "app/Services/BlogImageService.php",
+      "source_location": "L101"
     },
     {
-      "id": "app_services_markdownsanitizerservice_markdownsanitizerservice_tosafehtml",
-      "label": ".toSafeHtml()",
+      "id": "app_services_blogimageservice_blogimageservice_storeuploadedimage",
+      "label": ".storeUploadedImage()",
       "_callable": true,
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": ".tosafehtml()",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
-      "source_location": "L35"
+      "norm_label": ".storeuploadedimage()",
+      "source_file": "app/Services/BlogImageService.php",
+      "source_location": "L20"
     },
     {
-      "id": "app_models_blog_blog_scopepublished",
-      "label": ".scopePublished()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopepublished()",
-      "source_file": "app/Models/Blog.php",
-      "source_location": "L83"
-    },
-    {
-      "id": "app_models_product_product_scopedemo",
-      "label": ".scopeDemo()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopedemo()",
-      "source_file": "app/Models/Product.php",
-      "source_location": "L108"
-    },
-    {
-      "id": "app_models_product_product_scopefeatured",
-      "label": ".scopeFeatured()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopefeatured()",
-      "source_file": "app/Models/Product.php",
-      "source_location": "L171"
-    },
-    {
-      "id": "app_models_product_product_scopepubliclyvisible",
-      "label": ".scopePubliclyVisible()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopepubliclyvisible()",
-      "source_file": "app/Models/Product.php",
-      "source_location": "L99"
-    },
-    {
-      "id": "app_models_product_product_scopepublished",
-      "label": ".scopePublished()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopepublished()",
-      "source_file": "app/Models/Product.php",
-      "source_location": "L90"
-    },
-    {
-      "id": "app_models_productcategory_productcategory_scopeactive",
-      "label": ".scopeActive()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": ".scopeactive()",
-      "source_file": "app/Models/ProductCategory.php",
-      "source_location": "L37"
-    },
-    {
-      "id": "app_models_pageseo_pageseo_completionchecklist",
-      "label": ".completionChecklist()",
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_fakepngupload",
+      "label": ".fakePngUpload()",
       "_callable": true,
       "_origin": "ast",
       "community": 91,
-      "community_name": "Implementation History",
+      "community_name": "DemoProductCatalogueTest",
       "file_type": "code",
-      "norm_label": ".completionchecklist()",
-      "source_file": "app/Models/PageSeo.php",
-      "source_location": "L109"
+      "norm_label": ".fakepngupload()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L38"
     },
     {
-      "id": "app_models_productcategory_productcategory_products",
-      "label": ".products()",
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_setup",
+      "label": ".setUp()",
       "_callable": true,
       "_origin": "ast",
       "community": 91,
-      "community_name": "Implementation History",
+      "community_name": "DemoProductCatalogueTest",
       "file_type": "code",
-      "norm_label": ".products()",
-      "source_file": "app/Models/ProductCategory.php",
-      "source_location": "L32"
+      "norm_label": ".setup()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L21"
     },
     {
-      "id": "app_models_productspecification_productspecification_casts",
-      "label": ".casts()",
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
+      "label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
       "_callable": true,
       "_origin": "ast",
       "community": 91,
-      "community_name": "Implementation History",
+      "community_name": "DemoProductCatalogueTest",
       "file_type": "code",
-      "norm_label": ".casts()",
-      "source_file": "app/Models/ProductSpecification.php",
-      "source_location": "L17"
+      "norm_label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L168"
     },
     {
-      "id": "app_models_productspecification_productspecification_product",
-      "label": ".product()",
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist",
+      "label": ".test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist()",
       "_callable": true,
       "_origin": "ast",
       "community": 91,
-      "community_name": "Implementation History",
+      "community_name": "DemoProductCatalogueTest",
       "file_type": "code",
-      "norm_label": ".product()",
-      "source_file": "app/Models/ProductSpecification.php",
-      "source_location": "L27"
+      "norm_label": ".test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L47"
+    },
+    {
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products",
+      "label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 91,
+      "community_name": "DemoProductCatalogueTest",
+      "file_type": "code",
+      "norm_label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L138"
+    },
+    {
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default",
+      "label": ".test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 91,
+      "community_name": "DemoProductCatalogueTest",
+      "file_type": "code",
+      "norm_label": ".test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L58"
+    },
+    {
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy",
+      "label": ".test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 91,
+      "community_name": "DemoProductCatalogueTest",
+      "file_type": "code",
+      "norm_label": ".test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy()",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L94"
     },
     {
       "id": "tests_feature_productionhardeningtest_productionhardeningtest_createadmin",
@@ -4303,6 +4328,18 @@
       "source_location": "L58"
     },
     {
+      "id": "tests_feature_productionhardeningtest_productionhardeningtest_test_public_pages_render_gracefully_when_database_is_unavailable",
+      "label": ".test_public_pages_render_gracefully_when_database_is_unavailable()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 92,
+      "community_name": "ProductionHardeningTest",
+      "file_type": "code",
+      "norm_label": ".test_public_pages_render_gracefully_when_database_is_unavailable()",
+      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "source_location": "L168"
+    },
+    {
       "id": "tests_feature_productionhardeningtest_productionhardeningtest_test_security_headers_csp_and_admin_no_store_cache_control",
       "label": ".test_security_headers_csp_and_admin_no_store_cache_control()",
       "_callable": true,
@@ -4315,6 +4352,29 @@
       "source_location": "L28"
     },
     {
+      "id": "tests_feature_productionhardeningtest_productionhardeningtest_test_trusted_proxy_https_headers_generate_https_asset_urls",
+      "label": ".test_trusted_proxy_https_headers_generate_https_asset_urls()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 92,
+      "community_name": "ProductionHardeningTest",
+      "file_type": "code",
+      "norm_label": ".test_trusted_proxy_https_headers_generate_https_asset_urls()",
+      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "source_location": "L153"
+    },
+    {
+      "id": "database_seeders_demoproductcatalogueseeder",
+      "label": "DemoProductCatalogueSeeder.php",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "ProductCategory",
+      "file_type": "code",
+      "norm_label": "demoproductcatalogueseeder.php",
+      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
+      "source_location": "L1"
+    },
+    {
       "id": "app_models_user",
       "label": "User.php",
       "_origin": "ast",
@@ -4323,28 +4383,6 @@
       "file_type": "code",
       "norm_label": "user.php",
       "source_file": "app/Models/User.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_services_blogimageservice",
-      "label": "BlogImageService.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "blogimageservice.php",
-      "source_file": "app/Services/BlogImageService.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_services_productimageservice",
-      "label": "ProductImageService.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "productimageservice.php",
-      "source_file": "app/Services/ProductImageService.php",
       "source_location": "L1"
     },
     {
@@ -4359,57 +4397,13 @@
       "source_location": "L1"
     },
     {
-      "id": "database_seeders_blogseeder",
-      "label": "BlogSeeder.php",
+      "id": "illuminate_contracts_http_kernel",
+      "label": "Illuminate\\Contracts\\Http\\Kernel",
       "_origin": "ast",
       "community": 1,
       "community_name": "User",
       "file_type": "code",
-      "norm_label": "blogseeder.php",
-      "source_file": "database/seeders/BlogSeeder.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "database_seeders_databaseseeder",
-      "label": "DatabaseSeeder.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "databaseseeder.php",
-      "source_file": "database/seeders/DatabaseSeeder.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "database_seeders_demoproductcatalogueseeder",
-      "label": "DemoProductCatalogueSeeder.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "demoproductcatalogueseeder.php",
-      "source_file": "database/seeders/DemoProductCatalogueSeeder.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "database_seeders_pageseoseeder",
-      "label": "PageSeoSeeder.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "pageseoseeder.php",
-      "source_file": "database/seeders/PageSeoSeeder.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "illuminate_database_console_seeds_withoutmodelevents",
-      "label": "Illuminate\\Database\\Console\\Seeds\\WithoutModelEvents",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\database\\console\\seeds\\withoutmodelevents",
+      "norm_label": "illuminate\\contracts\\http\\kernel",
       "source_file": "",
       "source_location": ""
     },
@@ -4447,17 +4441,6 @@
       "source_location": ""
     },
     {
-      "id": "illuminate_database_seeder",
-      "label": "Illuminate\\Database\\Seeder",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\database\\seeder",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "illuminate_foundation_auth_user",
       "label": "Illuminate\\Foundation\\Auth\\User",
       "_origin": "ast",
@@ -4465,28 +4448,6 @@
       "community_name": "User",
       "file_type": "code",
       "norm_label": "illuminate\\foundation\\auth\\user",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_foundation_inspiring",
-      "label": "Illuminate\\Foundation\\Inspiring",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\foundation\\inspiring",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_http_uploadedfile",
-      "label": "Illuminate\\Http\\UploadedFile",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\http\\uploadedfile",
       "source_file": "",
       "source_location": ""
     },
@@ -4502,102 +4463,25 @@
       "source_location": ""
     },
     {
-      "id": "illuminate_support_facades_artisan",
-      "label": "Illuminate\\Support\\Facades\\Artisan",
+      "id": "tests_feature_seotest",
+      "label": "SeoTest.php",
       "_origin": "ast",
       "community": 1,
       "community_name": "User",
       "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\artisan",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_support_facades_db",
-      "label": "Illuminate\\Support\\Facades\\DB",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\db",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_support_facades_storage",
-      "label": "Illuminate\\Support\\Facades\\Storage",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\storage",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "invalidargumentexception",
-      "label": "InvalidArgumentException",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "invalidargumentexception",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "routes_console",
-      "label": "console.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "console.php",
-      "source_file": "routes/console.php",
+      "norm_label": "seotest.php",
+      "source_file": "tests/Feature/SeoTest.php",
       "source_location": "L1"
     },
     {
-      "id": "tests_feature_admincmstest",
-      "label": "AdminCmsTest.php",
+      "id": "app_http_controllers_admin_authcontroller",
+      "label": "AuthController.php",
       "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
       "file_type": "code",
-      "norm_label": "admincmstest.php",
-      "source_file": "tests/Feature/AdminCmsTest.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_feature_demoproductcataloguetest",
-      "label": "DemoProductCatalogueTest.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "demoproductcataloguetest.php",
-      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_feature_productcataloguetest",
-      "label": "ProductCatalogueTest.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "productcataloguetest.php",
-      "source_file": "tests/Feature/ProductCatalogueTest.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "tests_feature_productionhardeningtest",
-      "label": "ProductionHardeningTest.php",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "User",
-      "file_type": "code",
-      "norm_label": "productionhardeningtest.php",
-      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "norm_label": "authcontroller.php",
+      "source_file": "app/Http/Controllers/Admin/AuthController.php",
       "source_location": "L1"
     },
     {
@@ -4643,6 +4527,50 @@
       "norm_label": "updateproductrequest.php",
       "source_file": "app/Http/Requests/Admin/UpdateProductRequest.php",
       "source_location": "L1"
+    },
+    {
+      "id": "illuminate_http_redirectresponse",
+      "label": "Illuminate\\Http\\RedirectResponse",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
+      "file_type": "code",
+      "norm_label": "illuminate\\http\\redirectresponse",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_auth",
+      "label": "Illuminate\\Support\\Facades\\Auth",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\auth",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_ratelimiter",
+      "label": "Illuminate\\Support\\Facades\\RateLimiter",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\ratelimiter",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_validation_validationexception",
+      "label": "Illuminate\\Validation\\ValidationException",
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "Illuminate\\View\\View",
+      "file_type": "code",
+      "norm_label": "illuminate\\validation\\validationexception",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "illuminate_view_view",
@@ -5520,6 +5448,17 @@
       "community_name": "AppServiceProvider",
       "file_type": "code",
       "norm_label": "illuminate\\support\\facades\\blade",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_url",
+      "label": "Illuminate\\Support\\Facades\\URL",
+      "_origin": "ast",
+      "community": 18,
+      "community_name": "AppServiceProvider",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\url",
       "source_file": "",
       "source_location": ""
     },
@@ -7078,22 +7017,11 @@
       "source_location": "L1"
     },
     {
-      "id": "app_http_controllers_admin_pageseocontroller",
-      "label": "PageSeoController.php",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "code",
-      "norm_label": "pageseocontroller.php",
-      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
-      "source_location": "L1"
-    },
-    {
       "id": "app_http_requests_admin_storeblogrequest",
       "label": "StoreBlogRequest.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "storeblogrequest.php",
       "source_file": "app/Http/Requests/Admin/StoreBlogRequest.php",
@@ -7104,7 +7032,7 @@
       "label": "StoreProductCategoryRequest.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "storeproductcategoryrequest.php",
       "source_file": "app/Http/Requests/Admin/StoreProductCategoryRequest.php",
@@ -7115,7 +7043,7 @@
       "label": "StoreProductRequest.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "storeproductrequest.php",
       "source_file": "app/Http/Requests/Admin/StoreProductRequest.php",
@@ -7126,7 +7054,7 @@
       "label": "UpdateBlogRequest.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "updateblogrequest.php",
       "source_file": "app/Http/Requests/Admin/UpdateBlogRequest.php",
@@ -7137,7 +7065,7 @@
       "label": "UpdatePageSeoRequest.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "updatepageseorequest.php",
       "source_file": "app/Http/Requests/Admin/UpdatePageSeoRequest.php",
@@ -7148,7 +7076,7 @@
       "label": "cache.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "cache.php",
       "source_file": "config/cache.php",
@@ -7159,7 +7087,7 @@
       "label": "database.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "database.php",
       "source_file": "config/database.php",
@@ -7170,7 +7098,7 @@
       "label": "session.php",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "session.php",
       "source_file": "config/session.php",
@@ -7181,7 +7109,7 @@
       "label": "Illuminate\\Foundation\\Http\\FormRequest",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "illuminate\\foundation\\http\\formrequest",
       "source_file": "",
@@ -7192,7 +7120,7 @@
       "label": "Illuminate\\Support\\Str",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "illuminate\\support\\str",
       "source_file": "",
@@ -7203,7 +7131,7 @@
       "label": "Illuminate\\Validation\\Rule",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "illuminate\\validation\\rule",
       "source_file": "",
@@ -7214,167 +7142,23 @@
       "label": "Pdo\\Mysql",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "code",
       "norm_label": "pdo\\mysql",
       "source_file": "",
       "source_location": ""
     },
     {
-      "id": "performance_report",
-      "label": "PERFORMANCE_REPORT.md",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "performance_report.md",
-      "source_file": "PERFORMANCE_REPORT.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "performance_report_1_compiled_asset_sizes_vite_6_4_6_production_build",
-      "label": "1. Compiled Asset Sizes (Vite `6.4.6` Production Build)",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. compiled asset sizes (vite `6.4.6` production build)",
-      "source_file": "PERFORMANCE_REPORT.md",
-      "source_location": "L8"
-    },
-    {
-      "id": "performance_report_2_optimization_decisions_implemented",
-      "label": "2. Optimization Decisions Implemented",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. optimization decisions implemented",
-      "source_file": "PERFORMANCE_REPORT.md",
-      "source_location": "L22"
-    },
-    {
-      "id": "performance_report_3_pending_field_lab_measurements_post_deployment",
-      "label": "3. Pending Field & Lab Measurements (Post-Deployment)",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. pending field & lab measurements (post-deployment)",
-      "source_file": "PERFORMANCE_REPORT.md",
-      "source_location": "L37"
-    },
-    {
-      "id": "performance_report_performance_engineering_report_aarav_enterprises",
-      "label": "Performance Engineering Report \u2014 Aarav Enterprises",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "performance engineering report \u2014 aarav enterprises",
-      "source_file": "PERFORMANCE_REPORT.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "security_checklist",
-      "label": "SECURITY_CHECKLIST.md",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "security_checklist.md",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "security_checklist_1_authentication_provisioning",
-      "label": "1. Authentication & Provisioning",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. authentication & provisioning",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L7"
-    },
-    {
       "id": "security_checklist_2_authorization_private_content_protection",
       "label": "2. Authorization & Private Content Protection",
       "_origin": "ast",
       "community": 4,
-      "community_name": "BlogImageService",
+      "community_name": "Illuminate\\Support\\Str",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "2. authorization & private content protection",
       "source_file": "SECURITY_CHECKLIST.md",
       "source_location": "L13"
-    },
-    {
-      "id": "security_checklist_3_input_validation_xss_sql_injection",
-      "label": "3. Input Validation, XSS & SQL Injection",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. input validation, xss & sql injection",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L18"
-    },
-    {
-      "id": "security_checklist_4_file_upload_security",
-      "label": "4. File Upload Security",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "4. file upload security",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L24"
-    },
-    {
-      "id": "security_checklist_5_http_security_headers_cookies_environment",
-      "label": "5. HTTP Security Headers, Cookies & Environment",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "5. http security headers, cookies & environment",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L29"
-    },
-    {
-      "id": "security_checklist_6_dependency_audit_results_observed_2026_12_11",
-      "label": "6. Dependency Audit Results (Observed 2026-12-11)",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "6. dependency audit results (observed 2026-12-11)",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L41"
-    },
-    {
-      "id": "security_checklist_security_audit_checklist_aarav_enterprises",
-      "label": "Security Audit & Checklist \u2014 Aarav Enterprises",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "BlogImageService",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "security audit & checklist \u2014 aarav enterprises",
-      "source_file": "SECURITY_CHECKLIST.md",
-      "source_location": "L1"
     },
     {
       "id": "config_services",
@@ -7487,17 +7271,6 @@
       "source_location": null
     },
     {
-      "id": "app_http_controllers_admin_authcontroller",
-      "label": "AuthController.php",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "authcontroller.php",
-      "source_file": "app/Http/Controllers/Admin/AuthController.php",
-      "source_location": "L1"
-    },
-    {
       "id": "app_http_controllers_admin_blogcategorycontroller",
       "label": "BlogCategoryController.php",
       "_origin": "ast",
@@ -7529,134 +7302,6 @@
       "norm_label": "illuminate\\http\\jsonresponse",
       "source_file": "",
       "source_location": ""
-    },
-    {
-      "id": "illuminate_http_redirectresponse",
-      "label": "Illuminate\\Http\\RedirectResponse",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "illuminate\\http\\redirectresponse",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_support_facades_auth",
-      "label": "Illuminate\\Support\\Facades\\Auth",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\auth",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_support_facades_ratelimiter",
-      "label": "Illuminate\\Support\\Facades\\RateLimiter",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "illuminate\\support\\facades\\ratelimiter",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_validation_validationexception",
-      "label": "Illuminate\\Validation\\ValidationException",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "code",
-      "norm_label": "illuminate\\validation\\validationexception",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "seo_maintenance_guide",
-      "label": "SEO_MAINTENANCE_GUIDE.md",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "page",
-      "norm_label": "seo_maintenance_guide.md",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L1"
-    },
-    {
-      "id": "seo_maintenance_guide_1_managing_page_seo_admin_page_seo",
-      "label": "1. Managing Page SEO (`/admin/page-seo`)",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "1. managing page seo (`/admin/page-seo`)",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L7"
-    },
-    {
-      "id": "seo_maintenance_guide_2_writing_useful_blog_content_image_alt_text",
-      "label": "2. Writing Useful Blog Content & Image Alt Text",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "2. writing useful blog content & image alt text",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L19"
-    },
-    {
-      "id": "seo_maintenance_guide_3_how_slug_redirects_work",
-      "label": "3. How Slug Redirects Work",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "3. how slug redirects work",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L31"
-    },
-    {
-      "id": "seo_maintenance_guide_4_monitoring_indexing_performance_realistic_expectations",
-      "label": "4. Monitoring Indexing & Performance (Realistic Expectations)",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "4. monitoring indexing & performance (realistic expectations)",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L39"
-    },
-    {
-      "id": "seo_maintenance_guide_5_monthly_seo_local_accuracy_checklist",
-      "label": "5. Monthly SEO & Local Accuracy Checklist",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "5. monthly seo & local accuracy checklist",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L46"
-    },
-    {
-      "id": "seo_maintenance_guide_seo_maintenance_guide_aarav_enterprises",
-      "label": "SEO Maintenance Guide \u2014 Aarav Enterprises",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Blog",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "seo maintenance guide \u2014 aarav enterprises",
-      "source_file": "SEO_MAINTENANCE_GUIDE.md",
-      "source_location": "L1"
     },
     {
       "id": "resources_views_admin_products_index_blade",
@@ -8154,6 +7799,17 @@
       "source_location": "L1"
     },
     {
+      "id": "app_models_pageseo",
+      "label": "PageSeo.php",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": "pageseo.php",
+      "source_file": "app/Models/PageSeo.php",
+      "source_location": "L1"
+    },
+    {
       "id": "app_services_seoservice",
       "label": "SeoService.php",
       "_origin": "ast",
@@ -8242,6 +7898,17 @@
       "source_location": ""
     },
     {
+      "id": "illuminate_pagination_lengthawarepaginator",
+      "label": "Illuminate\\Pagination\\LengthAwarePaginator",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "code",
+      "norm_label": "illuminate\\pagination\\lengthawarepaginator",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "illuminate_support_facades_cache",
       "label": "Illuminate\\Support\\Facades\\Cache",
       "_origin": "ast",
@@ -8296,6 +7963,18 @@
       "norm_label": "b. architecture, cms, seo & security summary",
       "source_file": "PROJECT_CONTEXT.md",
       "source_location": "L34"
+    },
+    {
+      "id": "project_context_implementation_history",
+      "label": "Implementation History",
+      "_origin": "ast",
+      "community": 7,
+      "community_name": "PageSeo",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "implementation history",
+      "source_file": "PROJECT_CONTEXT.md",
+      "source_location": "L94"
     },
     {
       "id": "resources_views_components_navigation_blade",
@@ -8522,7 +8201,7 @@
       "label": "CreateAdminUser.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "createadminuser.php",
       "source_file": "app/Console/Commands/CreateAdminUser.php",
@@ -8533,7 +8212,7 @@
       "label": "PopulatePageSeoCommand.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "populatepageseocommand.php",
       "source_file": "app/Console/Commands/PopulatePageSeoCommand.php",
@@ -8544,7 +8223,7 @@
       "label": "SeedBlogsCommand.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "seedblogscommand.php",
       "source_file": "app/Console/Commands/SeedBlogsCommand.php",
@@ -8555,7 +8234,7 @@
       "label": "SeedDemoProductsCommand.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "seeddemoproductscommand.php",
       "source_file": "app/Console/Commands/SeedDemoProductsCommand.php",
@@ -8566,7 +8245,7 @@
       "label": "VerifyGooglePlaceId.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "verifygoogleplaceid.php",
       "source_file": "app/Console/Commands/VerifyGooglePlaceId.php",
@@ -8577,10 +8256,32 @@
       "label": "GooglePlaceReviewsService.php",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "googleplacereviewsservice.php",
       "source_file": "app/Services/GooglePlaceReviewsService.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_services_markdownsanitizerservice",
+      "label": "MarkdownSanitizerService.php",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "markdownsanitizerservice.php",
+      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_support_safedb",
+      "label": "SafeDb.php",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "safedb.php",
+      "source_file": "app/Support/SafeDb.php",
       "source_location": "L1"
     },
     {
@@ -8588,9 +8289,64 @@
       "label": "Carbon\\CarbonImmutable",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "carbon\\carbonimmutable",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "database_seeders_databaseseeder",
+      "label": "DatabaseSeeder.php",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "databaseseeder.php",
+      "source_file": "database/seeders/DatabaseSeeder.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "database_seeders_pageseoseeder",
+      "label": "PageSeoSeeder.php",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "pageseoseeder.php",
+      "source_file": "database/seeders/PageSeoSeeder.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "domdocument",
+      "label": "DOMDocument",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "domdocument",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "domelement",
+      "label": "DOMElement",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "domelement",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "domnode",
+      "label": "DOMNode",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "domnode",
       "source_file": "",
       "source_location": ""
     },
@@ -8599,9 +8355,53 @@
       "label": "Illuminate\\Console\\Command",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "illuminate\\console\\command",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_database_console_seeds_withoutmodelevents",
+      "label": "Illuminate\\Database\\Console\\Seeds\\WithoutModelEvents",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "illuminate\\database\\console\\seeds\\withoutmodelevents",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_database_queryexception",
+      "label": "Illuminate\\Database\\QueryException",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "illuminate\\database\\queryexception",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_database_seeder",
+      "label": "Illuminate\\Database\\Seeder",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "illuminate\\database\\seeder",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_database_sqlitedatabasedoesnotexistexception",
+      "label": "Illuminate\\Database\\SQLiteDatabaseDoesNotExistException",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "illuminate\\database\\sqlitedatabasedoesnotexistexception",
       "source_file": "",
       "source_location": ""
     },
@@ -8610,7 +8410,7 @@
       "label": "Illuminate\\Http\\Client\\ConnectionException",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "illuminate\\http\\client\\connectionexception",
       "source_file": "",
@@ -8621,7 +8421,7 @@
       "label": "Illuminate\\Support\\Facades\\Http",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "illuminate\\support\\facades\\http",
       "source_file": "",
@@ -8632,7 +8432,7 @@
       "label": "Illuminate\\Support\\Facades\\Log",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "illuminate\\support\\facades\\log",
       "source_file": "",
@@ -8643,9 +8443,31 @@
       "label": "Illuminate\\Support\\Facades\\Validator",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "illuminate\\support\\facades\\validator",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "league_commonmark_commonmarkconverter",
+      "label": "League\\CommonMark\\CommonMarkConverter",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "league\\commonmark\\commonmarkconverter",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "pdoexception",
+      "label": "PDOException",
+      "_origin": "ast",
+      "community": 82,
+      "community_name": "MarkdownSanitizerService",
+      "file_type": "code",
+      "norm_label": "pdoexception",
       "source_file": "",
       "source_location": ""
     },
@@ -8654,7 +8476,7 @@
       "label": "Throwable",
       "_origin": "ast",
       "community": 82,
-      "community_name": "Illuminate\\Console\\Command",
+      "community_name": "MarkdownSanitizerService",
       "file_type": "code",
       "norm_label": "throwable",
       "source_file": "",
@@ -8665,10 +8487,21 @@
       "label": "BlogSlugRedirect.php",
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": "blogslugredirect.php",
       "source_file": "app/Models/BlogSlugRedirect.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_models_product",
+      "label": "Product.php",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": "product.php",
+      "source_file": "app/Models/Product.php",
       "source_location": "L1"
     },
     {
@@ -8676,42 +8509,53 @@
       "label": "ProductImage.php",
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": "productimage.php",
       "source_file": "app/Models/ProductImage.php",
       "source_location": "L1"
     },
     {
+      "id": "app_models_productspecification",
+      "label": "ProductSpecification.php",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": "productspecification.php",
+      "source_file": "app/Models/ProductSpecification.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "database_seeders_blogseeder",
+      "label": "BlogSeeder.php",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": "blogseeder.php",
+      "source_file": "database/seeders/BlogSeeder.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "illuminate_database_eloquent_model",
+      "label": "Illuminate\\Database\\Eloquent\\Model",
+      "_origin": "ast",
+      "community": 83,
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "file_type": "code",
+      "norm_label": "illuminate\\database\\eloquent\\model",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "illuminate_database_eloquent_relations_belongsto",
       "label": "Illuminate\\Database\\Eloquent\\Relations\\BelongsTo",
       "_origin": "ast",
       "community": 83,
-      "community_name": "BlogSlugRedirect",
+      "community_name": "Illuminate\\Database\\Eloquent\\Model",
       "file_type": "code",
       "norm_label": "illuminate\\database\\eloquent\\relations\\belongsto",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_contracts_http_kernel",
-      "label": "Illuminate\\Contracts\\Http\\Kernel",
-      "_origin": "ast",
-      "community": 85,
-      "community_name": "TestCase",
-      "file_type": "code",
-      "norm_label": "illuminate\\contracts\\http\\kernel",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_foundation_testing_refreshdatabase",
-      "label": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
-      "_origin": "ast",
-      "community": 85,
-      "community_name": "TestCase",
-      "file_type": "code",
-      "norm_label": "illuminate\\foundation\\testing\\refreshdatabase",
       "source_file": "",
       "source_location": ""
     },
@@ -8760,17 +8604,6 @@
       "source_location": "L1"
     },
     {
-      "id": "tests_feature_seotest",
-      "label": "SeoTest.php",
-      "_origin": "ast",
-      "community": 85,
-      "community_name": "TestCase",
-      "file_type": "code",
-      "norm_label": "seotest.php",
-      "source_file": "tests/Feature/SeoTest.php",
-      "source_location": "L1"
-    },
-    {
       "id": "tests_testcase",
       "label": "TestCase.php",
       "_origin": "ast",
@@ -8786,7 +8619,7 @@
       "label": "Blog.php",
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": "blog.php",
       "source_file": "app/Models/Blog.php",
@@ -8797,32 +8630,10 @@
       "label": "BlogCategory.php",
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": "blogcategory.php",
       "source_file": "app/Models/BlogCategory.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_models_pageseo",
-      "label": "PageSeo.php",
-      "_origin": "ast",
-      "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
-      "file_type": "code",
-      "norm_label": "pageseo.php",
-      "source_file": "app/Models/PageSeo.php",
-      "source_location": "L1"
-    },
-    {
-      "id": "app_models_product",
-      "label": "Product.php",
-      "_origin": "ast",
-      "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
-      "file_type": "code",
-      "norm_label": "product.php",
-      "source_file": "app/Models/Product.php",
       "source_location": "L1"
     },
     {
@@ -8830,20 +8641,20 @@
       "label": "ProductCategory.php",
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": "productcategory.php",
       "source_file": "app/Models/ProductCategory.php",
       "source_location": "L1"
     },
     {
-      "id": "illuminate_database_eloquent_model",
-      "label": "Illuminate\\Database\\Eloquent\\Model",
+      "id": "illuminate_database_eloquent_builder",
+      "label": "Illuminate\\Database\\Eloquent\\Builder",
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
-      "norm_label": "illuminate\\database\\eloquent\\model",
+      "norm_label": "illuminate\\database\\eloquent\\builder",
       "source_file": "",
       "source_location": ""
     },
@@ -8852,7 +8663,7 @@
       "label": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "_origin": "ast",
       "community": 86,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community_name": "Illuminate\\Database\\Eloquent\\Relations\\HasMany",
       "file_type": "code",
       "norm_label": "illuminate\\database\\eloquent\\relations\\hasmany",
       "source_file": "",
@@ -8977,93 +8788,280 @@
       "source_location": "L1"
     },
     {
-      "id": "app_services_markdownsanitizerservice",
-      "label": "MarkdownSanitizerService.php",
+      "id": "app_http_controllers_admin_pageseocontroller",
+      "label": "PageSeoController.php",
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
+      "community_name": "BlogImageService",
       "file_type": "code",
-      "norm_label": "markdownsanitizerservice.php",
-      "source_file": "app/Services/MarkdownSanitizerService.php",
+      "norm_label": "pageseocontroller.php",
+      "source_file": "app/Http/Controllers/Admin/PageSeoController.php",
       "source_location": "L1"
     },
     {
-      "id": "domdocument",
-      "label": "DOMDocument",
+      "id": "performance_report",
+      "label": "PERFORMANCE_REPORT.md",
       "_origin": "ast",
       "community": 9,
-      "community_name": "MarkdownSanitizerService",
-      "file_type": "code",
-      "norm_label": "domdocument",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "domelement",
-      "label": "DOMElement",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "MarkdownSanitizerService",
-      "file_type": "code",
-      "norm_label": "domelement",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "domnode",
-      "label": "DOMNode",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "MarkdownSanitizerService",
-      "file_type": "code",
-      "norm_label": "domnode",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "league_commonmark_commonmarkconverter",
-      "label": "League\\CommonMark\\CommonMarkConverter",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "MarkdownSanitizerService",
-      "file_type": "code",
-      "norm_label": "league\\commonmark\\commonmarkconverter",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "illuminate_database_eloquent_builder",
-      "label": "Illuminate\\Database\\Eloquent\\Builder",
-      "_origin": "ast",
-      "community": 90,
-      "community_name": "Illuminate\\Database\\Eloquent\\Builder",
-      "file_type": "code",
-      "norm_label": "illuminate\\database\\eloquent\\builder",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "app_models_productspecification",
-      "label": "ProductSpecification.php",
-      "_origin": "ast",
-      "community": 91,
-      "community_name": "Implementation History",
-      "file_type": "code",
-      "norm_label": "productspecification.php",
-      "source_file": "app/Models/ProductSpecification.php",
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "performance_report.md",
+      "source_file": "PERFORMANCE_REPORT.md",
       "source_location": "L1"
     },
     {
-      "id": "project_context_implementation_history",
-      "label": "Implementation History",
+      "id": "performance_report_1_compiled_asset_sizes_vite_6_4_6_production_build",
+      "label": "1. Compiled Asset Sizes (Vite `6.4.6` Production Build)",
       "_origin": "ast",
-      "community": 91,
-      "community_name": "Implementation History",
+      "community": 9,
+      "community_name": "BlogImageService",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "implementation history",
-      "source_file": "PROJECT_CONTEXT.md",
-      "source_location": "L94"
+      "norm_label": "1. compiled asset sizes (vite `6.4.6` production build)",
+      "source_file": "PERFORMANCE_REPORT.md",
+      "source_location": "L8"
+    },
+    {
+      "id": "performance_report_2_optimization_decisions_implemented",
+      "label": "2. Optimization Decisions Implemented",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. optimization decisions implemented",
+      "source_file": "PERFORMANCE_REPORT.md",
+      "source_location": "L22"
+    },
+    {
+      "id": "performance_report_3_pending_field_lab_measurements_post_deployment",
+      "label": "3. Pending Field & Lab Measurements (Post-Deployment)",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. pending field & lab measurements (post-deployment)",
+      "source_file": "PERFORMANCE_REPORT.md",
+      "source_location": "L37"
+    },
+    {
+      "id": "performance_report_performance_engineering_report_aarav_enterprises",
+      "label": "Performance Engineering Report \u2014 Aarav Enterprises",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "performance engineering report \u2014 aarav enterprises",
+      "source_file": "PERFORMANCE_REPORT.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "security_checklist",
+      "label": "SECURITY_CHECKLIST.md",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "security_checklist.md",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "security_checklist_1_authentication_provisioning",
+      "label": "1. Authentication & Provisioning",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. authentication & provisioning",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L7"
+    },
+    {
+      "id": "security_checklist_3_input_validation_xss_sql_injection",
+      "label": "3. Input Validation, XSS & SQL Injection",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. input validation, xss & sql injection",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L18"
+    },
+    {
+      "id": "security_checklist_4_file_upload_security",
+      "label": "4. File Upload Security",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "4. file upload security",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L24"
+    },
+    {
+      "id": "security_checklist_5_http_security_headers_cookies_environment",
+      "label": "5. HTTP Security Headers, Cookies & Environment",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. http security headers, cookies & environment",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L29"
+    },
+    {
+      "id": "security_checklist_6_dependency_audit_results_observed_2026_12_11",
+      "label": "6. Dependency Audit Results (Observed 2026-12-11)",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "6. dependency audit results (observed 2026-12-11)",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L41"
+    },
+    {
+      "id": "security_checklist_security_audit_checklist_aarav_enterprises",
+      "label": "Security Audit & Checklist \u2014 Aarav Enterprises",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "BlogImageService",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "security audit & checklist \u2014 aarav enterprises",
+      "source_file": "SECURITY_CHECKLIST.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_services_blogimageservice",
+      "label": "BlogImageService.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "blogimageservice.php",
+      "source_file": "app/Services/BlogImageService.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "app_services_productimageservice",
+      "label": "ProductImageService.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "productimageservice.php",
+      "source_file": "app/Services/ProductImageService.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "illuminate_foundation_testing_refreshdatabase",
+      "label": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "illuminate\\foundation\\testing\\refreshdatabase",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_http_uploadedfile",
+      "label": "Illuminate\\Http\\UploadedFile",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "illuminate\\http\\uploadedfile",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_db",
+      "label": "Illuminate\\Support\\Facades\\DB",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\db",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_storage",
+      "label": "Illuminate\\Support\\Facades\\Storage",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\storage",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "invalidargumentexception",
+      "label": "InvalidArgumentException",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "invalidargumentexception",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "tests_feature_admincmstest",
+      "label": "AdminCmsTest.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "admincmstest.php",
+      "source_file": "tests/Feature/AdminCmsTest.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_feature_demoproductcataloguetest",
+      "label": "DemoProductCatalogueTest.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "demoproductcataloguetest.php",
+      "source_file": "tests/Feature/DemoProductCatalogueTest.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_feature_productcataloguetest",
+      "label": "ProductCatalogueTest.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "productcataloguetest.php",
+      "source_file": "tests/Feature/ProductCatalogueTest.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "tests_feature_productionhardeningtest",
+      "label": "ProductionHardeningTest.php",
+      "_origin": "ast",
+      "community": 90,
+      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "file_type": "code",
+      "norm_label": "productionhardeningtest.php",
+      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "source_location": "L1"
     },
     {
       "id": "demo_product_assets",
@@ -9122,6 +9120,123 @@
       "file_type": "code",
       "norm_label": "api/index.php",
       "source_file": "api/index.php",
+      "source_location": "L1"
+    },
+    {
+      "id": "seo_maintenance_guide",
+      "label": "SEO_MAINTENANCE_GUIDE.md",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "page",
+      "norm_label": "seo_maintenance_guide.md",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "seo_maintenance_guide_1_managing_page_seo_admin_page_seo",
+      "label": "1. Managing Page SEO (`/admin/page-seo`)",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "1. managing page seo (`/admin/page-seo`)",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L7"
+    },
+    {
+      "id": "seo_maintenance_guide_2_writing_useful_blog_content_image_alt_text",
+      "label": "2. Writing Useful Blog Content & Image Alt Text",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "2. writing useful blog content & image alt text",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L19"
+    },
+    {
+      "id": "seo_maintenance_guide_3_how_slug_redirects_work",
+      "label": "3. How Slug Redirects Work",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "3. how slug redirects work",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L31"
+    },
+    {
+      "id": "seo_maintenance_guide_4_monitoring_indexing_performance_realistic_expectations",
+      "label": "4. Monitoring Indexing & Performance (Realistic Expectations)",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "4. monitoring indexing & performance (realistic expectations)",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L39"
+    },
+    {
+      "id": "seo_maintenance_guide_5_monthly_seo_local_accuracy_checklist",
+      "label": "5. Monthly SEO & Local Accuracy Checklist",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "5. monthly seo & local accuracy checklist",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L46"
+    },
+    {
+      "id": "seo_maintenance_guide_seo_maintenance_guide_aarav_enterprises",
+      "label": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "_origin": "ast",
+      "community": 95,
+      "community_name": "SEO Maintenance Guide \u2014 Aarav Enterprises",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "seo maintenance guide \u2014 aarav enterprises",
+      "source_file": "SEO_MAINTENANCE_GUIDE.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "illuminate_foundation_inspiring",
+      "label": "Illuminate\\Foundation\\Inspiring",
+      "_origin": "ast",
+      "community": 96,
+      "community_name": "Illuminate\\Support\\Facades\\Artisan",
+      "file_type": "code",
+      "norm_label": "illuminate\\foundation\\inspiring",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "illuminate_support_facades_artisan",
+      "label": "Illuminate\\Support\\Facades\\Artisan",
+      "_origin": "ast",
+      "community": 96,
+      "community_name": "Illuminate\\Support\\Facades\\Artisan",
+      "file_type": "code",
+      "norm_label": "illuminate\\support\\facades\\artisan",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "routes_console",
+      "label": "console.php",
+      "_origin": "ast",
+      "community": 96,
+      "community_name": "Illuminate\\Support\\Facades\\Artisan",
+      "file_type": "code",
+      "norm_label": "console.php",
+      "source_file": "routes/console.php",
       "source_location": "L1"
     },
     {
@@ -9812,6 +9927,18 @@
     },
     {
       "source": "app_http_controllers_public_blogcontroller_blogcontroller_index",
+      "target": "app_support_safedb_safedb",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller_blogcontroller_index",
       "target": "app_models_blogcategory_blogcategory",
       "relation": "calls",
       "_origin": "ast",
@@ -9819,7 +9946,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L27",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -9831,7 +9958,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L32",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -9843,7 +9970,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L67",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller_blogcontroller_show",
+      "target": "app_models_blog_blog",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller_blogcontroller_show",
+      "target": "app_support_safedb_safedb",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -9855,19 +10006,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L101",
+      "source_location": "L126",
       "weight": 1.0
     },
     {
-      "source": "app_http_controllers_public_blogcontroller_blogcontroller_show",
-      "target": "app_models_blog_blog",
+      "source": "app_http_controllers_public_homecontroller_homecontroller_index",
+      "target": "app_support_safedb_safedb",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
-      "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L94",
+      "source_file": "app/Http/Controllers/Public/HomeController.php",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -9879,7 +10030,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L22",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -9891,7 +10042,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L56",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -9903,7 +10054,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L118",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_productcontroller_productcontroller_index",
+      "target": "app_support_safedb_safedb",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Http/Controllers/Public/ProductController.php",
+      "source_location": "L28",
       "weight": 1.0
     },
     {
@@ -9915,7 +10078,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L26",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -9927,7 +10090,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L44",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -10047,7 +10210,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L36",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_pageseo_pageseo_forpage",
+      "target": "app_support_safedb_safedb",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Models/PageSeo.php",
+      "source_location": "L81",
       "weight": 1.0
     },
     {
@@ -10539,7 +10714,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -10551,7 +10726,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -10563,7 +10738,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -10575,7 +10750,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L52",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -10587,7 +10762,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L186",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_seoservice_seoservice_getsitemapentries",
+      "target": "app_support_safedb_safedb",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Services/SeoService.php",
+      "source_location": "L192",
       "weight": 1.0
     },
     {
@@ -10599,7 +10786,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L215",
+      "source_location": "L217",
       "weight": 1.0
     },
     {
@@ -10611,7 +10798,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -10623,7 +10810,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L144",
+      "source_location": "L145",
       "weight": 1.0
     },
     {
@@ -10635,7 +10822,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L150",
+      "source_location": "L151",
       "weight": 1.0
     },
     {
@@ -10647,7 +10834,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L153",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -10659,7 +10846,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L165",
+      "source_location": "L166",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_seoservice_seoservice_resolvepagemetadata",
+      "target": "app_services_seoservice_seoservice_canemitproductionsignals",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app/Services/SeoService.php",
+      "source_location": "L100",
       "weight": 1.0
     },
     {
@@ -10671,7 +10870,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L103",
+      "source_location": "L104",
       "weight": 1.0
     },
     {
@@ -10683,7 +10882,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L107",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -10695,19 +10894,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L125",
-      "weight": 1.0
-    },
-    {
-      "source": "app_services_seoservice_seoservice_resolvepagemetadata",
-      "target": "app_services_seoservice_seoservice_canemitproductionsignals",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "app/Services/SeoService.php",
-      "source_location": "L99",
+      "source_location": "L126",
       "weight": 1.0
     },
     {
@@ -10719,7 +10906,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L171",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
@@ -12764,7 +12951,7 @@
     },
     {
       "source": "app_http_controllers_public_blogcontroller",
-      "target": "illuminate_http_redirectresponse",
+      "target": "app_support_safedb_safedb",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12776,7 +12963,7 @@
     },
     {
       "source": "app_http_controllers_public_blogcontroller",
-      "target": "illuminate_http_request",
+      "target": "illuminate_http_redirectresponse",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12788,7 +12975,7 @@
     },
     {
       "source": "app_http_controllers_public_blogcontroller",
-      "target": "illuminate_view_view",
+      "target": "illuminate_http_request",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12796,6 +12983,30 @@
       "context": "import",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
       "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller",
+      "target": "illuminate_pagination_lengthawarepaginator",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller",
+      "target": "illuminate_view_view",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -12908,7 +13119,7 @@
     },
     {
       "source": "app_http_controllers_public_homecontroller",
-      "target": "illuminate_http_request",
+      "target": "app_support_safedb_safedb",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12920,7 +13131,7 @@
     },
     {
       "source": "app_http_controllers_public_homecontroller",
-      "target": "illuminate_view_view",
+      "target": "illuminate_http_request",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -12928,6 +13139,18 @@
       "context": "import",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_homecontroller",
+      "target": "illuminate_view_view",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Http/Controllers/Public/HomeController.php",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -13004,7 +13227,7 @@
     },
     {
       "source": "app_http_controllers_public_productcontroller",
-      "target": "illuminate_http_request",
+      "target": "app_support_safedb_safedb",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -13016,7 +13239,7 @@
     },
     {
       "source": "app_http_controllers_public_productcontroller",
-      "target": "illuminate_view_view",
+      "target": "illuminate_http_request",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -13024,6 +13247,30 @@
       "context": "import",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
       "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_productcontroller",
+      "target": "illuminate_pagination_lengthawarepaginator",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Http/Controllers/Public/ProductController.php",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_productcontroller",
+      "target": "illuminate_view_view",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Http/Controllers/Public/ProductController.php",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -13664,7 +13911,7 @@
     },
     {
       "source": "app_models_pageseo",
-      "target": "illuminate_database_eloquent_model",
+      "target": "app_support_safedb_safedb",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -13672,6 +13919,18 @@
       "context": "import",
       "source_file": "app/Models/PageSeo.php",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_models_pageseo",
+      "target": "illuminate_database_eloquent_model",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Models/PageSeo.php",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -13916,7 +14175,7 @@
     },
     {
       "source": "app_providers_appserviceprovider",
-      "target": "illuminate_support_serviceprovider",
+      "target": "illuminate_support_facades_url",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -13924,6 +14183,18 @@
       "context": "import",
       "source_file": "app/Providers/AppServiceProvider.php",
       "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_providers_appserviceprovider",
+      "target": "illuminate_support_serviceprovider",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Providers/AppServiceProvider.php",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -14228,7 +14499,7 @@
     },
     {
       "source": "app_services_seoservice",
-      "target": "illuminate_http_request",
+      "target": "app_support_safedb_safedb",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14240,7 +14511,7 @@
     },
     {
       "source": "app_services_seoservice",
-      "target": "illuminate_support_facades_cache",
+      "target": "illuminate_http_request",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14248,6 +14519,18 @@
       "context": "import",
       "source_file": "app/Services/SeoService.php",
       "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "app_services_seoservice",
+      "target": "illuminate_support_facades_cache",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Services/SeoService.php",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -14260,6 +14543,54 @@
       "context": "import",
       "source_file": "app/Services/StructuredDataService.php",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb",
+      "target": "illuminate_database_queryexception",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb",
+      "target": "illuminate_database_sqlitedatabasedoesnotexistexception",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb",
+      "target": "illuminate_support_facades_log",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb",
+      "target": "pdoexception",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -16587,7 +16918,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -16599,7 +16930,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -16611,7 +16942,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -16623,7 +16954,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -16635,7 +16966,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -16659,7 +16990,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -16671,7 +17002,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -16683,7 +17014,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -16695,7 +17026,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -16707,7 +17038,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -16719,7 +17050,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -16731,7 +17062,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -16935,7 +17266,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -16947,7 +17278,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L134",
+      "source_location": "L135",
       "weight": 1.0
     },
     {
@@ -16959,7 +17290,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -16971,7 +17302,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -17463,7 +17794,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -17475,7 +17806,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -17487,7 +17818,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89",
+      "source_location": "L114",
       "weight": 1.0
     },
     {
@@ -17511,7 +17842,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -17523,7 +17854,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -17679,7 +18010,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -18214,7 +18545,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -18236,7 +18567,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -18247,7 +18578,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -18434,7 +18765,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -18500,7 +18831,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -18555,7 +18886,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -18567,6 +18898,17 @@
       "confidence_score": 1.0,
       "source_file": "app/Services/StructuredDataService.php",
       "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb",
+      "target": "app_support_safedb_safedb",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -21195,7 +21537,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -21217,7 +21559,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -21228,7 +21570,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -21382,7 +21724,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -21448,7 +21790,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -22135,24 +22477,24 @@
     },
     {
       "source": "app_http_controllers_public_blogcontroller_blogcontroller",
-      "target": "app_http_controllers_public_blogcontroller_blogcontroller_index",
-      "relation": "method",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L18",
-      "weight": 1.0
-    },
-    {
-      "source": "app_http_controllers_public_blogcontroller_blogcontroller",
       "target": "app_http_controllers_public_blogcontroller_blogcontroller_show",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/BlogController.php",
-      "source_location": "L89",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "app_http_controllers_public_blogcontroller_blogcontroller",
+      "target": "app_http_controllers_public_blogcontroller_blogcontroller_index",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/Http/Controllers/Public/BlogController.php",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -22174,7 +22516,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/HomeController.php",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -22185,7 +22527,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Http/Controllers/Public/ProductController.php",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -22713,7 +23055,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L109",
+      "source_location": "L110",
       "weight": 1.0
     },
     {
@@ -22724,7 +23066,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L120",
+      "source_location": "L121",
       "weight": 1.0
     },
     {
@@ -22735,7 +23077,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -22746,7 +23088,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L54",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -22757,7 +23099,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L65",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -22768,7 +23110,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -22779,7 +23121,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L83",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -22790,7 +23132,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L92",
+      "source_location": "L93",
       "weight": 1.0
     },
     {
@@ -22801,7 +23143,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/PageSeo.php",
-      "source_location": "L97",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -23186,7 +23528,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -23197,7 +23539,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Providers/AppServiceProvider.php",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -23516,7 +23858,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L134",
+      "source_location": "L135",
       "weight": 1.0
     },
     {
@@ -23527,7 +23869,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -23538,7 +23880,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L169",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -23549,7 +23891,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L184",
+      "source_location": "L185",
       "weight": 1.0
     },
     {
@@ -23560,7 +23902,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0
     },
     {
@@ -23571,7 +23913,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -23582,7 +23924,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L267",
+      "source_location": "L270",
       "weight": 1.0
     },
     {
@@ -23593,7 +23935,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L37",
+      "source_location": "L38",
       "weight": 1.0
     },
     {
@@ -23604,7 +23946,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
@@ -23615,7 +23957,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Services/SeoService.php",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -23660,6 +24002,17 @@
       "confidence_score": 1.0,
       "source_file": "app/Services/StructuredDataService.php",
       "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "app_support_safedb_safedb",
+      "target": "app_support_safedb_safedb_run",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/Support/SafeDb.php",
+      "source_location": "L22",
       "weight": 1.0
     },
     {
@@ -24225,6 +24578,28 @@
     },
     {
       "source": "tests_feature_productionhardeningtest_productionhardeningtest",
+      "target": "tests_feature_productionhardeningtest_productionhardeningtest_test_trusted_proxy_https_headers_generate_https_asset_urls",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "source_location": "L153",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_feature_productionhardeningtest_productionhardeningtest",
+      "target": "tests_feature_productionhardeningtest_productionhardeningtest_test_public_pages_render_gracefully_when_database_is_unavailable",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tests/Feature/ProductionHardeningTest.php",
+      "source_location": "L168",
+      "weight": 1.0
+    },
+    {
+      "source": "tests_feature_productionhardeningtest_productionhardeningtest",
       "target": "tests_feature_productionhardeningtest_productionhardeningtest_createadmin",
       "relation": "method",
       "_origin": "ast",
@@ -24330,7 +24705,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/PublicWebsiteTest.php",
-      "source_location": "L202",
+      "source_location": "L201",
       "weight": 1.0
     },
     {
@@ -25181,5 +25556,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "fbeb5f879676e9bf615f5e7780ecc2cdccaf7d0a"
+  "built_at_commit": "18283d2fed8288c82ca70d5e48597eadb30f3a26"
 }

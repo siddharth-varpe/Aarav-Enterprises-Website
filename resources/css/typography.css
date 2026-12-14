@@ -2,43 +2,12 @@
    Local Webfonts & Typography Hierarchy
    ========================================================================== */
 @font-face {
-    font-family: 'Plus Jakarta Sans';
+    font-family: 'IBM Plex Sans';
     font-style: normal;
-    font-weight: 600;
+    font-weight: 400 700;
+    font-stretch: 100%;
     font-display: swap;
-    src: url('/assets/fonts/jakarta-600.woff2') format('woff2');
-}
-
-@font-face {
-    font-family: 'Plus Jakarta Sans';
-    font-style: normal;
-    font-weight: 700;
-    font-display: swap;
-    src: url('/assets/fonts/jakarta-700.woff2') format('woff2');
-}
-
-@font-face {
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-    src: url('/assets/fonts/inter-400.woff2') format('woff2');
-}
-
-@font-face {
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 500;
-    font-display: swap;
-    src: url('/assets/fonts/inter-500.woff2') format('woff2');
-}
-
-@font-face {
-    font-family: 'Inter';
-    font-style: normal;
-    font-weight: 600;
-    font-display: swap;
-    src: url('/assets/fonts/inter-600.woff2') format('woff2');
+    src: url('/assets/fonts/ibm-plex-sans-variable.woff2') format('woff2');
 }
 
 h1,

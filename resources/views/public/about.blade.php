@@ -9,11 +9,11 @@
         <div class="container about-editorial-hero__grid">
             <div class="about-editorial-hero__copy stack stack--lg">
                 <div class="stack stack--sm">
-                    <span class="eyebrow about-editorial-hero__kicker">About Aarav Enterprises</span>
-                    <h1 class="about-editorial-hero__title">
-                        Water Purification Solutions. Local Business.
+                    <h1 class="about-editorial-hero__heading">About Aarav Enterprises</h1>
+                    <p class="about-editorial-hero__title">
+                        Local RO Solutions.
                         <span class="about-editorial-hero__accent">Personal Service.</span>
-                    </h1>
+                    </p>
                 </div>
 
                 <p class="text-lead">
@@ -29,32 +29,7 @@
                         <dt>Locality</dt>
                         <dd>{{ $business['address']['line_2'] }}, {{ $business['address']['city'] }} {{ $business['address']['postal_code'] }}</dd>
                     </div>
-                    <div class="about-editorial-hero__datum">
-                        <dt>Telephone</dt>
-                        <dd><a href="{{ $business['contact']['phone_href'] }}" class="tabular-nums">{{ $business['contact']['phone_display'] }}</a></dd>
-                    </div>
                 </dl>
-            </div>
-
-            <div class="about-editorial-hero__visual">
-                <div class="about-editorial-hero__backdrop" aria-hidden="true"></div>
-                <figure class="about-editorial-hero__figure">
-                    <img
-                        src="{{ asset('assets/images/services/water-filtration-equipment.webp') }}"
-                        srcset="{{ asset('assets/images/services/water-filtration-equipment-640.webp') }} 640w, {{ asset('assets/images/services/water-filtration-equipment.webp') }} 1152w"
-                        sizes="(min-width: 64rem) 44vw, 92vw"
-                        alt="Internal reverse osmosis membrane cylinder, carbon filter cartridges, blue filter housing, fittings, and white tubing"
-                        width="1152"
-                        height="864"
-                        loading="eager"
-                        fetchpriority="high"
-                        decoding="sync"
-                        class="about-editorial-hero__img"
-                    >
-                    <figcaption class="about-editorial-hero__caption text-small">
-                        RO water purifier sales &amp; technical care in Rahatani, Pune
-                    </figcaption>
-                </figure>
             </div>
         </div>
     </section>
@@ -140,8 +115,7 @@
                 </div>
             </div>
 
-            <div class="stack">
-                <span class="eyebrow">Core Operations</span>
+            <div class="stack about-profile__operations">
                 <h2>What We Do</h2>
 
                 <div class="stack">
@@ -176,7 +150,7 @@
     </x-section>
 
     {{-- SECTION 4: BUSINESS APPROACH --}}
-    <x-section surface="navy">
+    <x-section surface="ice">
         <div class="editorial-split" data-reveal>
             <div class="stack stack--sm">
                 <span class="eyebrow">Our Approach</span>
@@ -187,7 +161,7 @@
                     When you contact Aarav Enterprises, our focus is on understanding your requirement clearly - whether you are enquiring about an RO water purifier or need support for an existing purifier.
                 </p>
                 <p class="text-body">
-                    Direct phone and WhatsApp communication allows you to ask questions, explain your situation, and confirm arrangements without guesswork. You can also explore customer guides in our <a href="{{ route('public.blog.index') }}" style="color: var(--color-ice-white);">RO Knowledge Centre</a>.
+                    Direct phone and WhatsApp communication allows you to ask questions, explain your situation, and confirm arrangements without guesswork. You can also explore customer guides in our <a href="{{ route('public.blog.index') }}">RO Knowledge Centre</a>.
                 </p>
             </div>
         </div>

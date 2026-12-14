@@ -8,7 +8,6 @@
     <section class="catalogue-header">
         <div class="container">
             <div class="catalogue-header__copy">
-                <span class="eyebrow">RO Water Purifier Sales &bull; Rahatani, Pune</span>
                 <h1 class="catalogue-header__title">RO Water Purifiers</h1>
                 <p class="catalogue-header__lead">
                     Explore domestic RO water purifier options from Aarav Enterprises in Rahatani, Pune, or enquire directly about available products and pricing.
@@ -22,107 +21,72 @@
         <div class="container">
         @if ($hasPublishedProducts)
             <div class="stack stack--md">
-                {{-- Category Navigation Strip --}}
+                {{-- Category Filter Dropdown (Right-Aligned, Opens Down Below) --}}
                 @if ($categories->count() > 0)
-                    <nav class="catalogue-categories" aria-label="Product Categories">
-                        <a
-                            href="{{ route('public.products', array_filter(['q' => $filters['q'] ?: null, 'sort' => $filters['sort'] !== 'featured' ? $filters['sort'] : null])) }}"
-                            class="category-pill {{ $filters['category'] === '' ? 'category-pill--active' : '' }}"
-                            @if ($filters['category'] === '') aria-current="true" @endif
-                        >
-                            All Products
-                        </a>
-
-                        @foreach ($categories as $category)
-                            @php
-                                $isSelected = $filters['category'] === $category->slug;
-                            @endphp
-                            <a
-                                href="{{ route('public.products', array_filter([
-                                    'category' => $category->slug,
-                                    'q' => $filters['q'] ?: null,
-                                    'sort' => $filters['sort'] !== 'featured' ? $filters['sort'] : null,
-                                ])) }}"
-                                class="category-pill {{ $isSelected ? 'category-pill--active' : '' }}"
-                                @if ($isSelected) aria-current="true" @endif
+                    <div class="catalogue-filter-row">
+                        <div class="catalogue-filter-menu" data-catalogue-filter-menu>
+                            <button
+                                type="button"
+                                id="catalogue-category-filter"
+                                class="catalogue-filter-menu__trigger"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                                aria-controls="catalogue-category-dropdown-list"
+                                data-catalogue-filter-trigger
                             >
-                                <span>{{ $category->name }}</span>
-                                @if ($category->published_products_count > 0)
-                                    <span class="category-pill__count tabular-nums">{{ $category->published_products_count }}</span>
-                                @endif
-                            </a>
-                        @endforeach
-                    </nav>
-                @endif
+                                <svg class="catalogue-filter-menu__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+                                </svg>
+                                <span>{{ $activeCategory ? $activeCategory->name : 'Filter' }}</span>
+                                <svg class="catalogue-filter-menu__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9" />
+                                </svg>
+                            </button>
 
-                {{-- E-Commerce Shopping Toolbar: Left Result Count | Center Search | Right Sort --}}
-                <div class="catalogue-shopbar">
-                    <div class="catalogue-shopbar__meta">
-                        <p class="catalogue-shopbar__count">
-                            Showing <strong class="tabular-nums">{{ $products->total() }}</strong> {{ $products->total() === 1 ? 'product' : 'products' }}
-                            @if ($activeCategory)
-                                in <strong>{{ $activeCategory->name }}</strong>
-                            @endif
-                            @if ($filters['q'] !== '')
-                                matching &ldquo;{{ $filters['q'] }}&rdquo;
-                            @endif
-                        </p>
-                        @if ($isFilteredView)
-                            <a href="{{ route('public.products') }}" class="catalogue-shopbar__reset">Clear filters</a>
-                        @endif
+                            <ul
+                                id="catalogue-category-dropdown-list"
+                                class="catalogue-filter-menu__list"
+                                role="menu"
+                                aria-label="Filter by Product Category"
+                                hidden
+                                data-catalogue-filter-list
+                            >
+                                <li role="none">
+                                    <a
+                                        href="{{ route('public.products', array_filter(['q' => $filters['q'] ?: null, 'sort' => $filters['sort'] !== 'featured' ? $filters['sort'] : null])) }}"
+                                        role="menuitemradio"
+                                        aria-checked="{{ $filters['category'] === '' ? 'true' : 'false' }}"
+                                        class="catalogue-filter-menu__item {{ $filters['category'] === '' ? 'is-active' : '' }}"
+                                    >
+                                        <span>All Products</span>
+                                    </a>
+                                </li>
+                                @foreach ($categories as $category)
+                                    @php
+                                        $isSelected = $filters['category'] === $category->slug;
+                                    @endphp
+                                    <li role="none">
+                                        <a
+                                            href="{{ route('public.products', array_filter([
+                                                'category' => $category->slug,
+                                                'q' => $filters['q'] ?: null,
+                                                'sort' => $filters['sort'] !== 'featured' ? $filters['sort'] : null,
+                                            ])) }}"
+                                            role="menuitemradio"
+                                            aria-checked="{{ $isSelected ? 'true' : 'false' }}"
+                                            class="catalogue-filter-menu__item {{ $isSelected ? 'is-active' : '' }}"
+                                        >
+                                            <span>{{ $category->name }}</span>
+                                            @if ($category->published_products_count > 0)
+                                                <span class="catalogue-filter-menu__count tabular-nums">{{ $category->published_products_count }}</span>
+                                            @endif
+                                        </a>
+                                    </li>
+                                @endforeach
+                            </ul>
+                        </div>
                     </div>
-
-                    <button
-                        type="button"
-                        class="btn btn--secondary btn--sm catalogue-filter-toggle"
-                        aria-expanded="{{ $filters['q'] !== '' || $filters['sort'] !== 'featured' ? 'true' : 'false' }}"
-                        aria-controls="catalogue-toolbar-controls"
-                        data-catalogue-filter-toggle
-                    >
-                        Search &amp; Sort
-                    </button>
-
-                    <form
-                        id="catalogue-toolbar-controls"
-                        method="GET"
-                        action="{{ route('public.products') }}"
-                        class="catalogue-toolbar {{ $filters['q'] !== '' || $filters['sort'] !== 'featured' ? 'is-open' : '' }}"
-                        role="search"
-                        aria-label="Search and Sort Products"
-                        data-catalogue-filter-panel
-                    >
-                        @if ($filters['category'] !== '')
-                            <input type="hidden" name="category" value="{{ $filters['category'] }}">
-                        @endif
-
-                        <div class="catalogue-toolbar__search">
-                            <label for="catalogue-search" class="sr-only">Search Products</label>
-                            <input
-                                id="catalogue-search"
-                                type="search"
-                                name="q"
-                                value="{{ $filters['q'] }}"
-                                placeholder="Search purifier name or category..."
-                                maxlength="120"
-                                class="form-control"
-                            >
-                            <button type="submit" class="btn btn--primary btn--sm">Search</button>
-                        </div>
-
-                        <div class="catalogue-toolbar__sort">
-                            <label for="catalogue-sort" class="sr-only">Sort Products</label>
-                            <select id="catalogue-sort" name="sort" class="form-control" data-catalogue-sort>
-                                <option value="featured" @selected($filters['sort'] === 'featured')>Sort: Featured</option>
-                                <option value="newest" @selected($filters['sort'] === 'newest')>Sort: Newest</option>
-                                <option value="name_asc" @selected($filters['sort'] === 'name_asc')>Sort: Name (A–Z)</option>
-                                @if (! empty($hasComparablePrices))
-                                    <option value="price_asc" @selected($filters['sort'] === 'price_asc')>Price: Low to High</option>
-                                    <option value="price_desc" @selected($filters['sort'] === 'price_desc')>Price: High to Low</option>
-                                @endif
-                            </select>
-                        </div>
-                    </form>
-                </div>
+                @endif
 
                 {{-- Product Grid --}}
                 @if ($products->count() > 0)
@@ -345,13 +309,13 @@
                                                 </div>
                                             @endif
 
-                                            <div class="contact-actions" style="padding-top: var(--space-3);">
+                                            <div class="contact-actions product-modal__actions">
                                                 <x-contact-action
                                                     channel="whatsapp"
-                                                    label="Enquire on WhatsApp"
+                                                    label="Enquire"
                                                     :message="$product->whatsappEnquiryMessage()"
                                                 />
-                                                <x-contact-action channel="phone" label="Call {{ config('business.contact.phone_display') }}" />
+                                                <x-contact-action channel="phone" label="Call" />
                                             </div>
                                         </div>
                                     </div>
@@ -442,13 +406,12 @@
                 <p class="text-body">
                     Every household or workplace has different space and usage preferences. Contact Aarav Enterprises on WhatsApp, telephone, or email ({{ config('business.contact.email') }}) to check which RO water purifier options are available and discuss what suits your setting.
                 </p>
-                <div class="cluster">
+                <div class="cluster product-enquiry__actions">
                     <x-contact-action
                         channel="whatsapp"
-                        label="Enquire About Products"
+                        label="Enquire"
                         message="Hello Aarav Enterprises, I am looking to buy an RO water purifier and would like to know available options."
                     />
-                    <x-button-secondary :href="route('public.services')">Need RO Service Instead?</x-button-secondary>
                     <x-button-secondary :href="route('public.blog.index')">Read Buying Guides</x-button-secondary>
                 </div>
             </div>

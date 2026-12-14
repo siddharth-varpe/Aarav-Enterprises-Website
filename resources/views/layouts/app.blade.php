@@ -17,8 +17,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="preload" href="{{ asset('assets/fonts/jakarta-700.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="{{ asset('assets/fonts/inter-400.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="{{ asset('assets/fonts/ibm-plex-sans-variable.woff2') }}" as="font" type="font/woff2" crossorigin="anonymous">
     <x-favicons />
 
     <x-seo-head

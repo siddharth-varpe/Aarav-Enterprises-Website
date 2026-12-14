@@ -99,7 +99,8 @@ class DemoProductCatalogueTest extends TestCase
 
         $this->assertStringContainsString('RO Water Purifiers', $html);
         $this->assertStringContainsString('catalogue-header', $html);
-        $this->assertStringContainsString('catalogue-shopbar', $html);
+        $this->assertStringNotContainsString('catalogue-shopbar', $html);
+        $this->assertStringContainsString('catalogue-category-filter', $html);
         // Price sort options are omitted cleanly when demo entries use "Contact for Price"
         $this->assertStringNotContainsString('price_asc', $html);
         $this->assertStringNotContainsString('price_desc', $html);

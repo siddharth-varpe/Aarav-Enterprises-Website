@@ -189,12 +189,11 @@ class PublicWebsiteTest extends TestCase
 
         $aboutHtml = $this->get('/about')->assertStatus(200)->getContent();
         $this->assertStringContainsString('about-editorial-hero', $aboutHtml);
-        $this->assertStringContainsString('water-filtration-equipment.webp', $aboutHtml);
+        $this->assertStringNotContainsString('water-filtration-equipment.webp', $aboutHtml);
         $this->assertStringContainsString('ro-servicing-process.webp', $aboutHtml);
 
-        $this->assertFileExists(public_path('assets/fonts/jakarta-700.woff2'));
-        $this->assertFileExists(public_path('assets/fonts/inter-400.woff2'));
-        $this->assertStringContainsString('jakarta-700.woff2', $homeHtml);
+        $this->assertFileExists(public_path('assets/fonts/ibm-plex-sans-variable.woff2'));
+        $this->assertStringContainsString('ibm-plex-sans-variable.woff2', $homeHtml);
         $this->assertStringContainsString('hero-stage', $homeHtml);
         $this->assertStringContainsString('process-track', $homeHtml);
     }
