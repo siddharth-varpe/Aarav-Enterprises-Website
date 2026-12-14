@@ -1,0 +1,530 @@
+/**
+ * Aarav Enterprises — Admin Panel Interactions
+ * Handles sidebar disclosure, slug generation, image previews,
+ * Markdown toolbar + server-sanitized preview, SEO guidance checks, and dirty-form warnings.
+ */
+
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Mobile Admin Sidebar Toggle
+    const sidebarToggle = document.querySelector('[data-admin-nav-toggle]');
+    const sidebar = document.querySelector('[data-admin-sidebar]');
+    if (sidebarToggle && sidebar) {
+        sidebarToggle.addEventListener('click', () => {
+            const open = sidebar.classList.toggle('is-open');
+            sidebarToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    }
+
+    // 2. Character Counters (SEO Title / Meta Description)
+    document.querySelectorAll('[data-char-target]').forEach((input) => {
+        const counterId = input.getAttribute('data-char-target');
+        const counterEl = counterId ? document.getElementById(counterId) : null;
+        if (!counterEl) return;
+
+        const updateCount = () => {
+            counterEl.textContent = `${input.value.length} characters`;
+        };
+        input.addEventListener('input', updateCount);
+        updateCount();
+    });
+
+    // 3. Slug Auto-Generation on Create (stops if user edits slug manually)
+    const titleInput = document.querySelector('[data-slug-source]');
+    const slugInput = document.querySelector('[data-slug-target]');
+    const slugWarning = document.querySelector('[data-slug-change-warning]');
+    const originalSlug = slugInput ? slugInput.getAttribute('data-original-slug') : null;
+
+    const toSlug = (text) =>
+        text
+            .toLowerCase()
+            .trim()
+            .replace(/[^a-z0-9\s-]/g, '')
+            .replace(/\s+/g, '-')
+            .replace(/-+/g, '-')
+            .replace(/^-|-$/g, '');
+
+    if (titleInput && slugInput) {
+        let manualSlug = slugInput.getAttribute('data-auto-slug') !== 'true';
+
+        slugInput.addEventListener('input', () => {
+            manualSlug = true;
+            if (slugWarning && originalSlug) {
+                slugWarning.hidden = slugInput.value.trim() === originalSlug;
+            }
+        });
+
+        titleInput.addEventListener('input', () => {
+            if (!manualSlug) {
+                slugInput.value = toSlug(titleInput.value);
+                slugInput.dispatchEvent(new Event('check-seo'));
+            }
+        });
+    }
+
+    // 4. Image Upload Preview
+    document.querySelectorAll('[data-image-input]').forEach((fileInput) => {
+        const previewId = fileInput.getAttribute('data-image-input');
+        const previewBox = previewId ? document.getElementById(previewId) : null;
+        if (!previewBox) return;
+
+        fileInput.addEventListener('change', () => {
+            const file = fileInput.files && fileInput.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                previewBox.innerHTML = '';
+                const img = document.createElement('img');
+                img.src = e.target.result;
+                img.alt = 'Selected image preview';
+                previewBox.appendChild(img);
+                previewBox.hidden = false;
+            };
+            reader.readAsDataURL(file);
+        });
+    });
+
+    // 4b. Demo Product Asset Gallery Synchronization
+    const mainImageFileInput = document.getElementById('field-main_image');
+    const demoRadios = document.querySelectorAll('[data-demo-asset-radio]');
+
+    const syncDemoCardState = () => {
+        demoRadios.forEach((radio) => {
+            radio.closest('.demo-asset-card')?.classList.toggle('is-selected', radio.checked);
+        });
+    };
+
+    if (demoRadios.length > 0) {
+        demoRadios.forEach((radio) => {
+            radio.addEventListener('change', syncDemoCardState);
+        });
+
+        if (mainImageFileInput) {
+            mainImageFileInput.addEventListener('change', () => {
+                if (mainImageFileInput.files && mainImageFileInput.files.length > 0) {
+                    demoRadios.forEach((radio) => {
+                        radio.checked = false;
+                    });
+                    syncDemoCardState();
+                }
+            });
+        }
+    }
+
+    // 5. Markdown Toolbar & Live Server-Sanitized Preview
+    const editorBody = document.querySelector('[data-markdown-input]');
+    const previewContainer = document.querySelector('[data-markdown-preview]');
+    const writeTabBtn = document.querySelector('[data-editor-tab="write"]');
+    const previewTabBtn = document.querySelector('[data-editor-tab="preview"]');
+    const previewUrl = editorBody ? editorBody.getAttribute('data-preview-url') : null;
+    const csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content');
+
+    if (editorBody) {
+        document.querySelectorAll('[data-md-insert]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const action = btn.getAttribute('data-md-insert');
+                const start = editorBody.selectionStart;
+                const end = editorBody.selectionEnd;
+                const selected = editorBody.value.substring(start, end);
+
+                let insertion = '';
+                switch (action) {
+                    case 'h2':
+                        insertion = `\n## ${selected || 'Section Heading'}\n`;
+                        break;
+                    case 'h3':
+                        insertion = `\n### ${selected || 'Subheading'}\n`;
+                        break;
+                    case 'bold':
+                        insertion = `**${selected || 'bold text'}**`;
+                        break;
+                    case 'italic':
+                        insertion = `*${selected || 'emphasized text'}*`;
+                        break;
+                    case 'ul':
+                        insertion = `\n- ${selected || 'List item'}\n- Second item\n`;
+                        break;
+                    case 'ol':
+                        insertion = `\n1. ${selected || 'First step'}\n2. Second step\n`;
+                        break;
+                    case 'link':
+                        insertion = `[${selected || 'Link label'}](https://example.com)`;
+                        break;
+                    default:
+                        return;
+                }
+
+                editorBody.setRangeText(insertion, start, end, 'end');
+                editorBody.focus();
+                editorBody.dispatchEvent(new Event('input'));
+            });
+        });
+    }
+
+    if (writeTabBtn && previewTabBtn && editorBody && previewContainer) {
+        writeTabBtn.addEventListener('click', () => {
+            writeTabBtn.classList.add('is-active');
+            previewTabBtn.classList.remove('is-active');
+            editorBody.hidden = false;
+            previewContainer.hidden = true;
+        });
+
+        previewTabBtn.addEventListener('click', async () => {
+            previewTabBtn.classList.add('is-active');
+            writeTabBtn.classList.remove('is-active');
+            editorBody.hidden = true;
+            previewContainer.hidden = false;
+            previewContainer.innerHTML = '<p class="text-small">Rendering preview...</p>';
+
+            if (!previewUrl || !csrfToken) {
+                previewContainer.innerHTML = '<p class="text-small">Preview unavailable.</p>';
+                return;
+            }
+
+            try {
+                const response = await fetch(previewUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json',
+                        'X-CSRF-TOKEN': csrfToken,
+                    },
+                    body: JSON.stringify({ markdown: editorBody.value }),
+                });
+                const payload = await response.json();
+                previewContainer.innerHTML = payload.html || '<p class="text-small">Nothing to preview yet.</p>';
+            } catch {
+                previewContainer.innerHTML = '<p class="text-small">Could not render preview.</p>';
+            }
+        });
+    }
+
+    // 6. Live Editorial SEO Checklist (Blog Form)
+    const seoChecklist = document.querySelector('[data-seo-checklist]');
+    if (seoChecklist) {
+        const focusEl = document.getElementById('field-focus_keyword');
+        const seoTitleEl = document.getElementById('field-seo_title');
+        const metaDescEl = document.getElementById('field-meta_description');
+        const excerptEl = document.getElementById('field-excerpt');
+        const altEl = document.getElementById('field-featured_image_alt');
+
+        const setCheck = (key, met) => {
+            const item = seoChecklist.querySelector(`[data-seo-check="${key}"]`);
+            if (item) {
+                item.classList.toggle('is-met', Boolean(met));
+            }
+        };
+
+        const evaluateSeo = () => {
+            const focus = (focusEl?.value || '').trim().toLowerCase();
+            const title = (seoTitleEl?.value || titleInput?.value || '').trim();
+            const desc = (metaDescEl?.value || excerptEl?.value || '').trim();
+            const intro = (excerptEl?.value || editorBody?.value.slice(0, 300) || '').toLowerCase();
+            const slug = (slugInput?.value || '').trim();
+            const alt = (altEl?.value || '').trim();
+
+            setCheck('focus-title', focus !== '' && title.toLowerCase().includes(focus));
+            setCheck('focus-intro', focus !== '' && intro.includes(focus));
+            setCheck('title-len', title.length >= 25 && title.length <= 65);
+            setCheck('desc-len', desc.length >= 70 && desc.length <= 165);
+            setCheck('slug-clean', /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug));
+            setCheck('alt-present', alt !== '');
+        };
+
+        [focusEl, seoTitleEl, metaDescEl, excerptEl, titleInput, slugInput, editorBody, altEl].forEach((el) => {
+            if (!el) return;
+            el.addEventListener('input', evaluateSeo);
+            el.addEventListener('check-seo', evaluateSeo);
+        });
+        evaluateSeo();
+    }
+
+    // 7. Page SEO Live SERP Preview & Noindex Safeguard Toggle
+    const serpBox = document.querySelector('[data-serp-preview]');
+    if (serpBox) {
+        const seoTitleEl = document.getElementById('field-seo_title');
+        const metaDescEl = document.getElementById('field-meta_description');
+        const canonicalEl = document.getElementById('field-canonical_url');
+        const defaultUrl = serpBox.getAttribute('data-default-url') || '';
+        const defaultTitle = serpBox.getAttribute('data-default-title') || '';
+        const defaultDesc = serpBox.getAttribute('data-default-desc') || '';
+
+        const titleTarget = serpBox.querySelector('[data-serp-title]');
+        const urlTarget = serpBox.querySelector('[data-serp-url]');
+        const descTarget = serpBox.querySelector('[data-serp-desc]');
+
+        const refreshSerp = () => {
+            if (titleTarget) titleTarget.textContent = seoTitleEl?.value.trim() || defaultTitle;
+            if (urlTarget) urlTarget.textContent = canonicalEl?.value.trim() || defaultUrl;
+            if (descTarget) descTarget.textContent = metaDescEl?.value.trim() || defaultDesc;
+        };
+
+        [seoTitleEl, metaDescEl, canonicalEl].forEach((el) => el?.addEventListener('input', refreshSerp));
+        refreshSerp();
+    }
+
+    const indexSelect = document.querySelector('[data-indexable-select]');
+    const noindexConfirmWrap = document.querySelector('[data-noindex-confirm]');
+    if (indexSelect && noindexConfirmWrap) {
+        const syncNoindexWrap = () => {
+            noindexConfirmWrap.hidden = indexSelect.value === '1';
+        };
+        indexSelect.addEventListener('change', syncNoindexWrap);
+        syncNoindexWrap();
+    }
+
+    // 8. Unsaved Changes Warning on Admin Editor Forms
+    const guardedForm = document.querySelector('[data-unsaved-guard]');
+    if (guardedForm) {
+        let isDirty = false;
+        let isSubmitting = false;
+
+        guardedForm.addEventListener('input', () => {
+            isDirty = true;
+        });
+
+        guardedForm.addEventListener('submit', () => {
+            isSubmitting = true;
+        });
+
+        window.addEventListener('beforeunload', (event) => {
+            if (isDirty && !isSubmitting) {
+                event.preventDefault();
+                event.returnValue = '';
+            }
+        });
+    }
+
+    // 9. Confirmation Prompts via data-confirm (CSP-safe replacement for inline onsubmit)
+    document.querySelectorAll('form[data-confirm]').forEach((form) => {
+        form.addEventListener('submit', (event) => {
+            const message = form.getAttribute('data-confirm') || 'Are you sure?';
+            if (! window.confirm(message)) {
+                event.preventDefault();
+            }
+        });
+    });
+
+    // 10. Dynamic Product Specification Repeater
+    document.querySelectorAll('[data-spec-repeater]').forEach((repeater) => {
+        const list = repeater.querySelector('[data-spec-list]');
+        const addBtn = repeater.querySelector('[data-spec-add]');
+        const tpl = repeater.querySelector('[data-spec-template]');
+        if (!list || !addBtn || !tpl) return;
+
+        let nextIndex = list.querySelectorAll('[data-spec-row]').length;
+
+        addBtn.addEventListener('click', () => {
+            const fragment = tpl.content.cloneNode(true);
+            const row = fragment.querySelector('[data-spec-row]');
+            if (!row) return;
+
+            row.querySelectorAll('input').forEach((input) => {
+                input.name = input.name.replace('__INDEX__', String(nextIndex));
+            });
+
+            nextIndex += 1;
+            list.appendChild(fragment);
+            const firstInput = row.querySelector('input');
+            firstInput?.focus();
+        });
+
+        list.addEventListener('click', (event) => {
+            const removeBtn = event.target.closest('[data-spec-remove]');
+            if (!removeBtn) return;
+
+            const row = removeBtn.closest('[data-spec-row]');
+            if (row) {
+                row.remove();
+            }
+        });
+    });
+
+    // 11. Multi-Image Preview for Additional Product Photographs
+    document.querySelectorAll('[data-multi-image-input]').forEach((fileInput) => {
+        const previewId = fileInput.getAttribute('data-multi-image-input');
+        const previewBox = previewId ? document.getElementById(previewId) : null;
+        if (!previewBox) return;
+
+        fileInput.addEventListener('change', () => {
+            const files = Array.from(fileInput.files || []);
+            previewBox.innerHTML = '';
+
+            if (files.length === 0) {
+                previewBox.hidden = true;
+                return;
+            }
+
+            previewBox.hidden = false;
+
+            files.forEach((file, idx) => {
+                const item = document.createElement('div');
+                item.className = 'gallery-admin-item stack stack--sm';
+
+                const img = document.createElement('img');
+                img.className = 'gallery-admin-item__img';
+                img.alt = `Selected upload preview ${idx + 1}`;
+
+                const altInput = document.createElement('input');
+                altInput.type = 'text';
+                altInput.name = `additional_image_alts[${idx}]`;
+                altInput.placeholder = 'Optional alt text';
+                altInput.className = 'form-control';
+                altInput.maxLength = 255;
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    img.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+
+                item.appendChild(img);
+                item.appendChild(altInput);
+                previewBox.appendChild(item);
+            });
+        });
+    });
+
+    // 12. Interactive Tag-Based Supporting Keywords Editor & Page SEO Checklist
+    document.querySelectorAll('[data-keyword-tags-field]').forEach((fieldWrap) => {
+        const sourceInput = fieldWrap.querySelector('[data-keyword-tags-source]');
+        const widget = fieldWrap.querySelector('[data-keyword-tags-widget]');
+        const listEl = fieldWrap.querySelector('[data-keyword-tags-list]');
+        const entryInput = fieldWrap.querySelector('[data-keyword-tags-entry]');
+        const addBtn = fieldWrap.querySelector('[data-keyword-tags-add]');
+
+        if (!sourceInput || !widget || !listEl || !entryInput || !addBtn) {
+            return;
+        }
+
+        const parseKeywords = (raw) => {
+            const seen = new Set();
+            return (raw || '')
+                .split(/[\r\n,]+/)
+                .map((part) => part.trim())
+                .filter((part) => {
+                    if (!part) return false;
+                    const lower = part.toLowerCase();
+                    if (seen.has(lower)) return false;
+                    seen.add(lower);
+                    return true;
+                });
+        };
+
+        let tags = parseKeywords(sourceInput.value);
+
+        const syncSource = () => {
+            sourceInput.value = tags.join(', ');
+            sourceInput.dispatchEvent(new Event('input', { bubbles: true }));
+        };
+
+        const renderTags = () => {
+            listEl.innerHTML = '';
+
+            if (tags.length === 0) {
+                const emptyHint = document.createElement('span');
+                emptyHint.className = 'text-small';
+                emptyHint.textContent = 'No supporting keywords added yet.';
+                listEl.appendChild(emptyHint);
+                return;
+            }
+
+            tags.forEach((tag, index) => {
+                const pill = document.createElement('span');
+                pill.className = 'keyword-tag';
+
+                const labelBtn = document.createElement('button');
+                labelBtn.type = 'button';
+                labelBtn.className = 'keyword-tag__label';
+                labelBtn.textContent = tag;
+                labelBtn.title = 'Click to edit this keyword';
+                labelBtn.addEventListener('click', () => {
+                    tags.splice(index, 1);
+                    syncSource();
+                    renderTags();
+                    entryInput.value = tag;
+                    entryInput.focus();
+                    entryInput.select();
+                });
+
+                const removeBtn = document.createElement('button');
+                removeBtn.type = 'button';
+                removeBtn.className = 'keyword-tag__remove';
+                removeBtn.setAttribute('aria-label', `Remove keyword ${tag}`);
+                removeBtn.textContent = '×';
+                removeBtn.addEventListener('click', () => {
+                    tags.splice(index, 1);
+                    syncSource();
+                    renderTags();
+                });
+
+                pill.appendChild(labelBtn);
+                pill.appendChild(removeBtn);
+                listEl.appendChild(pill);
+            });
+        };
+
+        const addFromEntry = () => {
+            const additions = parseKeywords(entryInput.value);
+            if (additions.length === 0) return;
+
+            const existingLower = new Set(tags.map((t) => t.toLowerCase()));
+            let changed = false;
+
+            additions.forEach((kw) => {
+                if (!existingLower.has(kw.toLowerCase())) {
+                    tags.push(kw);
+                    existingLower.add(kw.toLowerCase());
+                    changed = true;
+                }
+            });
+
+            entryInput.value = '';
+            if (changed) {
+                syncSource();
+                renderTags();
+            }
+        };
+
+        entryInput.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ',') {
+                event.preventDefault();
+                addFromEntry();
+            }
+        });
+
+        addBtn.addEventListener('click', addFromEntry);
+
+        sourceInput.hidden = true;
+        widget.hidden = false;
+        renderTags();
+    });
+
+    const pageSeoChecklist = document.querySelector('[data-page-seo-checklist]');
+    if (pageSeoChecklist) {
+        const titleEl = document.getElementById('field-seo_title');
+        const descEl = document.getElementById('field-meta_description');
+        const focusEl = document.getElementById('field-focus_keyword');
+        const supportingEl = document.getElementById('field-supporting_keywords_input');
+        const intentEl = document.getElementById('field-search_intent');
+
+        const toggleCheck = (key, met) => {
+            const row = pageSeoChecklist.querySelector(`[data-page-seo-check="${key}"]`);
+            if (row) {
+                row.classList.toggle('is-met', Boolean(met));
+            }
+        };
+
+        const refreshPageChecklist = () => {
+            toggleCheck('title', (titleEl?.value || '').trim().length > 0);
+            toggleCheck('description', (descEl?.value || '').trim().length > 0);
+            toggleCheck('focus', (focusEl?.value || '').trim().length > 0);
+            toggleCheck('supporting', (supportingEl?.value || '').trim().length > 0);
+            toggleCheck('intent', (intentEl?.value || '').trim().length > 0);
+        };
+
+        [titleEl, descEl, focusEl, supportingEl].forEach((el) => el?.addEventListener('input', refreshPageChecklist));
+        intentEl?.addEventListener('change', refreshPageChecklist);
+        refreshPageChecklist();
+    }
+});

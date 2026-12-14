@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Local Webfonts & Typography Hierarchy
+   ========================================================================== */
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('/assets/fonts/jakarta-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('/assets/fonts/jakarta-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('/assets/fonts/inter-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('/assets/fonts/inter-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('/assets/fonts/inter-600.woff2') format('woff2');
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    font-weight: var(--weight-bold);
+    letter-spacing: var(--tracking-tight);
+}
+
+h1,
+.h1 {
+    font-size: var(--text-4xl);
+    line-height: var(--leading-tight);
+}
+
+h2,
+.h2 {
+    font-size: var(--text-3xl);
+    line-height: var(--leading-tight);
+}
+
+h3,
+.h3 {
+    font-size: var(--text-2xl);
+    line-height: var(--leading-snug);
+    font-weight: var(--weight-semibold);
+}
+
+h4,
+.h4 {
+    font-size: var(--text-xl);
+    line-height: var(--leading-snug);
+    font-weight: var(--weight-semibold);
+}
+
+.display-title {
+    font-size: var(--text-display);
+    line-height: var(--leading-display);
+    letter-spacing: -0.025em;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-bold);
+    letter-spacing: var(--tracking-wider);
+    text-transform: uppercase;
+    color: var(--color-water-blue);
+    line-height: var(--leading-snug);
+}
+
+.eyebrow--pill {
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-ice-white);
+    border: 1px solid var(--color-border-subtle);
+}
+
+.surface-dark .eyebrow--pill {
+    background-color: var(--color-navy-secondary);
+    border-color: var(--color-border-on-dark);
+    color: var(--color-ice-white);
+}
+
+.text-lead {
+    font-size: var(--text-lg);
+    line-height: var(--leading-relaxed);
+    color: var(--color-text-body);
+    max-width: var(--measure-copy);
+}
+
+.text-body {
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    color: var(--color-text-body);
+    max-width: var(--measure-copy);
+}
+
+.text-small {
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+    color: var(--color-text-muted);
+}
+
+.text-mono {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Dark surface typography overrides */
+.surface-dark h1,
+.surface-dark .h1,
+.surface-dark h2,
+.surface-dark .h2,
+.surface-dark h3,
+.surface-dark .h3,
+.surface-dark h4,
+.surface-dark .h4 {
+    color: var(--color-text-inverse);
+}
+
+.surface-dark .text-lead,
+.surface-dark .text-body {
+    color: var(--color-text-inverse-muted);
+}
+
+.surface-dark .text-small {
+    color: var(--color-text-inverse-muted);
+}
+
+.surface-dark .eyebrow {
+    color: var(--color-ice-white);
+}
+
+.surface-dark a {
+    color: var(--color-pure-white);
+}
+
+.surface-dark a:hover {
+    color: var(--color-ice-white);
+}
+
+.surface-dark :focus-visible {
+    outline-color: var(--color-ice-white);
+}
+
+@media (max-width: 47.99rem) {
+    .text-lead {
+        font-size: var(--text-base);
+        line-height: var(--leading-normal);
+    }
+}

@@ -1,0 +1,181 @@
+/* ==========================================================================
+   Mobile-First Layout & Section System
+   ========================================================================== */
+
+.site-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-main {
+    flex: 1 0 auto;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter-inline);
+}
+
+.container .container {
+    width: 100%;
+    max-width: none;
+    padding-inline: 0;
+}
+
+.container--narrow {
+    max-width: var(--container-narrow);
+}
+
+.container--wide {
+    max-width: var(--container-wide);
+}
+
+@media (min-width: 64rem) {
+    .container {
+        width: min(94%, var(--container-max));
+        padding-inline: var(--space-4);
+    }
+
+    .container--narrow {
+        width: min(92%, var(--container-narrow));
+    }
+
+    .container--wide {
+        width: min(94%, var(--container-wide));
+    }
+}
+
+/* Sections & Surface Contrasts */
+.section {
+    padding-block: var(--space-8);
+    background-color: var(--color-pure-white);
+    border-top: 1px solid transparent;
+}
+
+.section--compact {
+    padding-block: var(--space-5);
+}
+
+.section--spacious {
+    padding-block: var(--space-10);
+}
+
+.section--white {
+    background-color: var(--color-pure-white);
+}
+
+.section--ice {
+    background-color: var(--color-ice-white);
+    border-top: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.section--ice-tint {
+    background-color: var(--color-ice-tint);
+    border-top: 1px solid var(--color-border-subtle);
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.section--navy {
+    background-color: var(--color-navy-primary);
+    color: var(--color-text-inverse);
+}
+
+.section--navy-deep {
+    background-color: var(--color-navy-deep);
+    background-image: linear-gradient(155deg, #061D30 0%, #0B2942 62%, #114C73 100%);
+    color: var(--color-text-inverse);
+}
+
+.section--navy-secondary {
+    background-color: var(--color-navy-secondary);
+    color: var(--color-text-inverse);
+}
+
+.section__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+    max-width: var(--measure-copy);
+}
+
+@media (min-width: 48rem) {
+    .section {
+        padding-block: var(--space-12);
+    }
+
+    .section--compact {
+        padding-block: var(--space-8);
+    }
+
+    .section--spacious {
+        padding-block: var(--space-16);
+    }
+
+    .section__header {
+        margin-bottom: var(--space-6);
+    }
+}
+
+/* Vertical Stack & Horizontal Cluster Helpers */
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.stack--sm {
+    gap: var(--space-2);
+}
+
+.stack--lg {
+    gap: var(--space-6);
+}
+
+.cluster {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+/* Mobile-First Responsive Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+}
+
+@media (min-width: 30rem) {
+    .grid--2-sm {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 48rem) {
+    .grid {
+        gap: var(--space-6);
+    }
+
+    .grid--2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid--3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 64rem) {
+    .grid--3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid--4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
