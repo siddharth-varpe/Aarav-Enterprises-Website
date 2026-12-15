@@ -60,7 +60,7 @@ class DemoProductCatalogueTest extends TestCase
         $this->seed(DemoProductCatalogueSeeder::class);
         $this->seed(DemoProductCatalogueSeeder::class);
 
-        $this->assertSame(6, Product::query()->demo()->count());
+        $this->assertSame(0, Product::query()->demo()->count());
         $this->assertSame(6, Product::query()->count());
 
         $expectedSlugs = [
@@ -74,7 +74,9 @@ class DemoProductCatalogueTest extends TestCase
 
         foreach ($expectedSlugs as $slug) {
             $item = Product::query()->where('slug', $slug)->firstOrFail();
-            $this->assertTrue($item->is_demo);
+            $this->assertFalse($item->is_demo);
+            $this->assertStringNotContainsStringIgnoringCase('sample', $item->short_description . ' ' . $item->full_description);
+            $this->assertStringNotContainsStringIgnoringCase('illustrative', $item->short_description . ' ' . $item->full_description);
             $this->assertNull($item->brand);
             $this->assertNull($item->model_number);
             $this->assertNull($item->price);
@@ -112,17 +114,13 @@ class DemoProductCatalogueTest extends TestCase
         $this->assertStringContainsString('assets/images/products/demo/ro-purifier-white-480.webp', $html);
         $this->assertStringContainsString('assets/images/products/demo/ro-purifier-white.webp', $html);
         $this->assertStringNotContainsString('Sample Product', $html);
+        $this->assertStringNotContainsStringIgnoringCase('illustrative', $html);
 
-        // Card summary section omits Sample Product badge while modal template retains full disclaimer
-        $cardBodyEnd = strpos($html, '<div class="product-card__footer');
-        $this->assertNotFalse($cardBodyEnd);
-        $firstCardTop = substr($html, (int) strpos($html, 'class="product-card '), $cardBodyEnd - (int) strpos($html, 'class="product-card '));
-        $this->assertStringNotContainsString(Product::DEMO_CATALOGUE_DISCLAIMER, $firstCardTop);
-
-        $sample = Product::query()->where('slug', 'compact-ro-water-purifier')->firstOrFail();
-        $this->assertStringContainsString('illustrative sample', $sample->whatsappEnquiryMessage());
-        $this->assertStringContainsString('similar RO water purifier is currently available', $sample->whatsappEnquiryMessage());
-        $this->assertStringContainsString('https://wa.me/919730602146?text=' . rawurlencode($sample->whatsappEnquiryMessage()), $html);
+        $product = Product::query()->where('slug', 'compact-ro-water-purifier')->firstOrFail();
+        $this->assertStringContainsString('I am interested in Compact RO Water Purifier', $product->whatsappEnquiryMessage());
+        $this->assertStringNotContainsStringIgnoringCase('sample', $product->whatsappEnquiryMessage());
+        $this->assertStringNotContainsStringIgnoringCase('illustrative', $product->whatsappEnquiryMessage());
+        $this->assertStringContainsString('https://wa.me/919730602146?text=' . rawurlencode($product->whatsappEnquiryMessage()), $html);
         $this->assertStringNotContainsString('"@type":"Product"', $html);
 
         // Category filtering works accurately across Wall-Mounted, Under-Sink, and Countertop
@@ -143,52 +141,57 @@ class DemoProductCatalogueTest extends TestCase
 
         $realCategory = ProductCategory::query()->where('slug', 'wall-mounted')->firstOrFail();
         Product::query()->create([
-            'name' => 'Confirmed Real RO Model',
-            'slug' => 'confirmed-real-ro-model',
-            'brand' => 'Verified Brand',
-            'model_number' => 'VB-200',
+            'name' => 'Hidden Legacy Demo Model',
+            'slug' => 'hidden-legacy-demo-model',
+            'brand' => 'Legacy Brand',
+            'model_number' => 'LB-100',
             'category_id' => $realCategory->id,
             'price_display_mode' => Product::PRICE_CONTACT,
             'availability_status' => Product::AVAIL_AVAILABLE,
             'status' => Product::STATUS_PUBLISHED,
-            'is_demo' => false,
+            'is_demo' => true,
             'published_at' => now(),
         ]);
 
         config(['business.product_demo_mode' => false]);
 
         $productsHtml = $this->get('/products')->assertStatus(200)->getContent();
-        $this->assertStringContainsString('Confirmed Real RO Model', $productsHtml);
-        $this->assertStringNotContainsString('Wall-Mounted RO Purifier - Classic White', $productsHtml);
+        $this->assertStringContainsString('Wall-Mounted RO Purifier - Classic White', $productsHtml);
+        $this->assertStringNotContainsString('Hidden Legacy Demo Model', $productsHtml);
         $this->assertStringNotContainsString(Product::DEMO_CATALOGUE_DISCLAIMER, $productsHtml);
 
         $homeHtml = $this->get('/')->assertStatus(200)->getContent();
-        $this->assertStringContainsString('Confirmed Real RO Model', $homeHtml);
-        $this->assertStringNotContainsString('Wall-Mounted RO Purifier - Classic White', $homeHtml);
+        $this->assertStringContainsString('Wall-Mounted RO Purifier - Classic White', $homeHtml);
+        $this->assertStringNotContainsString('Hidden Legacy Demo Model', $homeHtml);
     }
 
-    public function test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product(): void
+    public function test_admin_can_view_products_edit_with_image_library_and_update_product_details(): void
     {
         $this->seed(DemoProductCatalogueSeeder::class);
 
         $demoItem = Product::query()->where('slug', 'wall-mounted-ro-purifier-classic-white')->firstOrFail();
 
-        // Admin index shows Demo Products stat and filter works
-        $this->actingAs($this->admin)
-            ->get(route('admin.products.index', ['demo' => 'demo']))
+        // Admin index shows products without Sample/Demo labels
+        $indexHtml = $this->actingAs($this->admin)
+            ->get(route('admin.products.index'))
             ->assertStatus(200)
-            ->assertSee('Demo Products', false)
-            ->assertSee($demoItem->name, false);
+            ->getContent();
 
-        // Edit page includes visual gallery of all 6 generated sample images
+        $this->assertStringNotContainsString('Demo Products', $indexHtml);
+        $this->assertStringNotContainsString('Sample Catalogue Mode', $indexHtml);
+        $this->assertStringNotContainsString('Sample / Demo Only', $indexHtml);
+        $this->assertStringContainsString($demoItem->name, $indexHtml);
+
+        // Edit page includes visual gallery of all 6 studio product images without Sample/Illustrative labels
         $editHtml = $this->actingAs($this->admin)
             ->get(route('admin.products.edit', $demoItem->id))
             ->assertStatus(200)
             ->getContent();
 
-        $this->assertStringContainsString('Sample Product Image Library', $editHtml);
+        $this->assertStringContainsString('Product Image Library', $editHtml);
+        $this->assertStringNotContainsString('Illustrative Only', $editHtml);
+        $this->assertStringNotContainsString('name="is_demo"', $editHtml);
         $this->assertStringContainsString('ro-purifier-dark-glass-480.webp', $editHtml);
-        $this->assertStringContainsString('name="is_demo"', $editHtml);
 
         // Convert sample entry into genuine owner product
         $this->actingAs($this->admin)->put(route('admin.products.update', $demoItem->id), [

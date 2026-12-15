@@ -1157,7 +1157,7 @@
       "file_type": "code",
       "norm_label": ".availabilitylabel()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L258"
+      "source_location": "L257"
     },
     {
       "id": "app_models_product_product_casts",
@@ -1181,7 +1181,7 @@
       "file_type": "code",
       "norm_label": ".demoassetcatalog()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L123"
+      "source_location": "L122"
     },
     {
       "id": "app_models_product_product_demomodeenabled",
@@ -1193,7 +1193,7 @@
       "file_type": "code",
       "norm_label": ".demomodeenabled()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L113"
+      "source_location": "L112"
     },
     {
       "id": "app_models_product_product_formatinr",
@@ -1205,7 +1205,7 @@
       "file_type": "code",
       "norm_label": ".formatinr()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L251"
+      "source_location": "L250"
     },
     {
       "id": "app_models_product_product_galleryitems",
@@ -1217,7 +1217,7 @@
       "file_type": "code",
       "norm_label": ".galleryitems()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L301"
+      "source_location": "L296"
     },
     {
       "id": "app_models_product_product_ispublished",
@@ -1229,7 +1229,7 @@
       "file_type": "code",
       "norm_label": ".ispublished()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L176"
+      "source_location": "L175"
     },
     {
       "id": "app_models_product_product_mainimageurl",
@@ -1241,7 +1241,7 @@
       "file_type": "code",
       "norm_label": ".mainimageurl()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L181"
+      "source_location": "L180"
     },
     {
       "id": "app_models_product_product_mainthumburl",
@@ -1253,7 +1253,7 @@
       "file_type": "code",
       "norm_label": ".mainthumburl()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L186"
+      "source_location": "L185"
     },
     {
       "id": "app_models_product_product_resolveasseturl",
@@ -1265,7 +1265,7 @@
       "file_type": "code",
       "norm_label": ".resolveasseturl()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L195"
+      "source_location": "L194"
     },
     {
       "id": "app_models_product_product_resolvedmainimagealt",
@@ -1277,7 +1277,7 @@
       "file_type": "code",
       "norm_label": ".resolvedmainimagealt()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L210"
+      "source_location": "L209"
     },
     {
       "id": "app_models_product_product_resolvedpricing",
@@ -1289,7 +1289,7 @@
       "file_type": "code",
       "norm_label": ".resolvedpricing()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L221"
+      "source_location": "L220"
     },
     {
       "id": "app_models_product_product_whatsappenquirymessage",
@@ -1301,7 +1301,7 @@
       "file_type": "code",
       "norm_label": ".whatsappenquirymessage()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L270"
+      "source_location": "L269"
     },
     {
       "id": "app_models_product_product_whatsappenquiryurl",
@@ -1313,7 +1313,7 @@
       "file_type": "code",
       "norm_label": ".whatsappenquiryurl()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L289"
+      "source_location": "L284"
     },
     {
       "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_fakepngupload",
@@ -1340,16 +1340,16 @@
       "source_location": "L21"
     },
     {
-      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
-      "label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
+      "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_view_products_edit_with_image_library_and_update_product_details",
+      "label": ".test_admin_can_view_products_edit_with_image_library_and_update_product_details()",
       "_callable": true,
       "_origin": "ast",
       "community": 2,
       "community_name": "Product",
       "file_type": "code",
-      "norm_label": ".test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product()",
+      "norm_label": ".test_admin_can_view_products_edit_with_image_library_and_update_product_details()",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L170"
+      "source_location": "L168"
     },
     {
       "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_all_six_banana_demo_product_webp_assets_and_thumbnails_exist",
@@ -1373,7 +1373,7 @@
       "file_type": "code",
       "norm_label": ".test_demo_products_are_hidden_when_demo_mode_is_disabled_without_affecting_real_products()",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L140"
+      "source_location": "L138"
     },
     {
       "id": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_demo_seeder_is_idempotent_creates_six_sample_records_and_blocks_production_by_default",
@@ -1397,7 +1397,7 @@
       "file_type": "code",
       "norm_label": ".test_public_catalogue_renders_demo_products_with_category_filters_disclaimer_and_sample_whatsapp_copy()",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L94"
+      "source_location": "L96"
     },
     {
       "id": "tests_unit_exampletest_exampletest_test_that_true_is_true",
@@ -3845,7 +3845,7 @@
       "file_type": "code",
       "norm_label": ".scopedemo()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L108"
+      "source_location": "L107"
     },
     {
       "id": "app_models_product_product_scopefeatured",
@@ -3857,7 +3857,7 @@
       "file_type": "code",
       "norm_label": ".scopefeatured()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L171"
+      "source_location": "L170"
     },
     {
       "id": "app_models_product_product_scopepubliclyvisible",
@@ -3869,7 +3869,7 @@
       "file_type": "code",
       "norm_label": ".scopepubliclyvisible()",
       "source_file": "app/Models/Product.php",
-      "source_location": "L99"
+      "source_location": "L98"
     },
     {
       "id": "app_models_product_product_scopepublished",
@@ -10270,7 +10270,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/Product.php",
-      "source_location": "L305",
+      "source_location": "L300",
       "weight": 1.0
     },
     {
@@ -10282,7 +10282,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/Product.php",
-      "source_location": "L308",
+      "source_location": "L303",
       "weight": 1.0
     },
     {
@@ -10294,7 +10294,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/Product.php",
-      "source_location": "L309",
+      "source_location": "L304",
       "weight": 1.0
     },
     {
@@ -10306,7 +10306,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/Product.php",
-      "source_location": "L192",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -10318,7 +10318,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app/Models/Product.php",
-      "source_location": "L293",
+      "source_location": "L288",
       "weight": 1.0
     },
     {
@@ -11366,7 +11366,7 @@
       "weight": 1.0
     },
     {
-      "source": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
+      "source": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_view_products_edit_with_image_library_and_update_product_details",
       "target": "app_models_product_product",
       "relation": "calls",
       "_origin": "ast",
@@ -11374,11 +11374,11 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L174",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
-      "source": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
+      "source": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_view_products_edit_with_image_library_and_update_product_details",
       "target": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_fakepngupload",
       "relation": "calls",
       "_origin": "ast",
@@ -11386,7 +11386,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L202",
+      "source_location": "L205",
       "weight": 1.0
     },
     {
@@ -11410,7 +11410,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L144",
+      "source_location": "L142",
       "weight": 1.0
     },
     {
@@ -11422,7 +11422,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L145",
+      "source_location": "L143",
       "weight": 1.0
     },
     {
@@ -11446,7 +11446,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L122",
+      "source_location": "L119",
       "weight": 1.0
     },
     {
@@ -18082,7 +18082,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Models/Product.php",
-      "source_location": "L108",
+      "source_location": "L107",
       "weight": 1.0
     },
     {
@@ -18094,7 +18094,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Models/Product.php",
-      "source_location": "L171",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -18106,7 +18106,7 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "app/Models/Product.php",
-      "source_location": "L99",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -23212,7 +23212,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L108",
+      "source_location": "L107",
       "weight": 1.0
     },
     {
@@ -23223,7 +23223,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L113",
+      "source_location": "L112",
       "weight": 1.0
     },
     {
@@ -23234,7 +23234,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L123",
+      "source_location": "L122",
       "weight": 1.0
     },
     {
@@ -23245,7 +23245,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L171",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -23256,7 +23256,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L176",
+      "source_location": "L175",
       "weight": 1.0
     },
     {
@@ -23267,7 +23267,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L181",
+      "source_location": "L180",
       "weight": 1.0
     },
     {
@@ -23278,7 +23278,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L186",
+      "source_location": "L185",
       "weight": 1.0
     },
     {
@@ -23289,7 +23289,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L195",
+      "source_location": "L194",
       "weight": 1.0
     },
     {
@@ -23300,7 +23300,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L210",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -23311,7 +23311,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L221",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -23322,7 +23322,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L251",
+      "source_location": "L250",
       "weight": 1.0
     },
     {
@@ -23333,7 +23333,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L258",
+      "source_location": "L257",
       "weight": 1.0
     },
     {
@@ -23344,7 +23344,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L270",
+      "source_location": "L269",
       "weight": 1.0
     },
     {
@@ -23355,7 +23355,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L289",
+      "source_location": "L284",
       "weight": 1.0
     },
     {
@@ -23366,7 +23366,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L301",
+      "source_location": "L296",
       "weight": 1.0
     },
     {
@@ -23432,7 +23432,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/Models/Product.php",
-      "source_location": "L99",
+      "source_location": "L98",
       "weight": 1.0
     },
     {
@@ -24378,18 +24378,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L140",
+      "source_location": "L138",
       "weight": 1.0
     },
     {
       "source": "tests_feature_demoproductcataloguetest_demoproductcataloguetest",
-      "target": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_filter_demo_products_preview_sample_gallery_and_convert_demo_into_real_product",
+      "target": "tests_feature_demoproductcataloguetest_demoproductcataloguetest_test_admin_can_view_products_edit_with_image_library_and_update_product_details",
       "relation": "method",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L170",
+      "source_location": "L168",
       "weight": 1.0
     },
     {
@@ -24444,7 +24444,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "tests/Feature/DemoProductCatalogueTest.php",
-      "source_location": "L94",
+      "source_location": "L96",
       "weight": 1.0
     },
     {
@@ -25614,5 +25614,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "db2a83c2f458c305681713eee689cb8bf644a472"
+  "built_at_commit": "12cf372ae30c5bfba95793cb653862369bb109a3"
 }

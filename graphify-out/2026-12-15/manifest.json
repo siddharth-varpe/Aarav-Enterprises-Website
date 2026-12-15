@@ -462,9 +462,9 @@
     "semantic_hash": ""
   },
   "resources/js/admin.js": {
-    "mtime": 1797259963.178279,
-    "seen": 1797259996.0784404,
-    "ast_hash": "9f52f6e24eebd59051ad8e1afbf4d5da",
+    "mtime": 1797312792.855911,
+    "seen": 1797312857.8485358,
+    "ast_hash": "147e0ad4719ca63afa228e6947bc7b92",
     "semantic_hash": ""
   },
   "resources/js/app.js": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "resources/views/admin/blogs/index.blade.php": {
-    "mtime": 1797259963.088279,
-    "seen": 1797259996.0784543,
-    "ast_hash": "f5c5a7f21ab8ab8112ef9707b30a16e5",
+    "mtime": 1797313159.2844071,
+    "seen": 1797313238.7375388,
+    "ast_hash": "83cd03c4f53b247cc1f8817b331ded1d",
     "semantic_hash": ""
   },
   "resources/views/admin/dashboard/index.blade.php": {
@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "resources/views/admin/products/index.blade.php": {
-    "mtime": 1797192456.5772011,
-    "seen": 1797192541.468443,
-    "ast_hash": "ee045893cbd113741718aaafe8c03d1c",
+    "mtime": 1797313801.6508408,
+    "seen": 1797313866.433505,
+    "ast_hash": "a3a8a1be08ea6f1cbd83855281cad48a",
     "semantic_hash": ""
   },
   "resources/views/admin/products/preview.blade.php": {

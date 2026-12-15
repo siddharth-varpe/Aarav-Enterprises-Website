@@ -7,14 +7,14 @@ use Illuminate\Console\Command;
 
 class SeedDemoProductsCommand extends Command
 {
-    protected $signature = 'products:seed-demo {--force : Allow seeding illustrative sample products even when APP_ENV=production}';
+    protected $signature = 'products:seed-demo {--force : Allow seeding RO water purifier catalogue products when APP_ENV=production}';
 
-    protected $description = 'Seed the 6 illustrative sample RO water purifier catalogue items idempotently (refuses production unless --force is passed).';
+    protected $description = 'Seed the 6 RO water purifier catalogue items idempotently (refuses production unless --force is passed).';
 
     public function handle(): int
     {
         if (app()->isProduction() && ! $this->option('force')) {
-            $this->error('Refusing to seed sample demo products in production without --force.');
+            $this->error('Refusing to seed catalogue products in production without --force.');
 
             return self::FAILURE;
         }
@@ -30,7 +30,7 @@ class SeedDemoProductsCommand extends Command
             DemoProductCatalogueSeeder::$allowProductionSeed = false;
         }
 
-        $this->info('Illustrative sample RO water purifier catalogue seeded cleanly.');
+        $this->info('RO water purifier catalogue seeded cleanly.');
 
         return self::SUCCESS;
     }

@@ -24,7 +24,7 @@
                         type="search"
                         name="q"
                         value="{{ $filters['q'] }}"
-                        placeholder="Title, slug, or focus keyword"
+                        placeholder="Search articles..."
                         maxlength="120"
                         class="form-control"
                     >

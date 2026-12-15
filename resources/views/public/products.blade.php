@@ -122,7 +122,7 @@
                                         @if ($product->category)
                                             <span class="eyebrow">{{ $product->category->name }}</span>
                                         @endif
-                                        @if (! $product->is_demo && $product->is_featured)
+                                        @if ($product->is_featured)
                                             <span class="product-tag product-tag--featured">Featured</span>
                                         @endif
                                     </div>

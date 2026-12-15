@@ -278,7 +278,7 @@ Countertop units sit directly on a corner of the kitchen counter or pantry shelf
 
 - **Best suited for:** Compact kitchens or setups requiring movable placement near a tap connection.
 
-Compare illustrative format categories on our [RO Products page](/products) and contact **Aarav Enterprises** to confirm which units are currently available.
+Compare RO purifier categories on our [RO Products page](/products) and contact **Aarav Enterprises** to confirm which units are currently available.
 MD,
             ],
             [

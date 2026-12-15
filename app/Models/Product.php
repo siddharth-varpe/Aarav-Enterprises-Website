@@ -26,7 +26,7 @@ class Product extends Model
 
     public const AVAIL_ENQUIRE = 'enquire';
 
-    public const DEMO_CATALOGUE_DISCLAIMER = 'Illustrative catalogue item. Actual product models, specifications and availability must be confirmed with Aarav Enterprises.';
+    public const DEMO_CATALOGUE_DISCLAIMER = 'Actual product models, specifications and availability can be confirmed directly with Aarav Enterprises.';
 
     protected $fillable = [
         'name',
@@ -93,8 +93,7 @@ class Product extends Model
     }
 
     /**
-     * Publicly visible catalogue scope: enforces published status and hides
-     * illustrative demo items unless PRODUCT_DEMO_MODE is explicitly enabled.
+     * Publicly visible catalogue scope: enforces published status.
      */
     public function scopePubliclyVisible(Builder $query): Builder
     {
@@ -116,7 +115,7 @@ class Product extends Model
     }
 
     /**
-     * Curated studio-generated sample images available for demo product selection.
+     * Curated studio product images available for catalogue selection.
      *
      * @return array<int, array{key: string, label: string, image_path: string, thumb_path: string, alt_text: string}>
      */
@@ -269,10 +268,6 @@ class Product extends Model
      */
     public function whatsappEnquiryMessage(): string
     {
-        if ($this->is_demo) {
-            return "Hello Aarav Enterprises, I noticed the illustrative sample \"{$this->name}\" on your website. Please share whether a similar RO water purifier is currently available along with actual details and pricing.";
-        }
-
         $details = [];
         if (! empty($this->brand)) {
             $details[] = 'Brand: ' . $this->brand;
@@ -283,7 +278,7 @@ class Product extends Model
 
         $suffix = count($details) > 0 ? ' (' . implode(', ', $details) . ')' : '';
 
-        return "Hello Aarav Enterprises, I am interested in {$this->name}{$suffix}. Please share the actual product details, price and availability.";
+        return "Hello Aarav Enterprises, I am interested in {$this->name}{$suffix}. Please share product details, price and availability.";
     }
 
     public function whatsappEnquiryUrl(): string

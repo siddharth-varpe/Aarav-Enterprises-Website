@@ -1443,13 +1443,22 @@ html.has-js .product-card__nojs-details {
 .product-dialog {
     width: min(56rem, calc(100% - 1.5rem));
     max-height: calc(100vh - 2rem);
+    max-height: calc(100dvh - 2rem);
     margin: auto;
     padding: 0;
+    overflow: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
     border: 1px solid var(--color-border-strong);
     border-top: 4px solid var(--color-navy-primary);
     border-radius: var(--radius-md);
     background-color: var(--color-pure-white);
     color: var(--color-navy-primary);
+}
+
+.product-dialog[open] {
+    display: flex;
+    flex-direction: column;
 }
 
 .product-dialog::backdrop {
@@ -1459,10 +1468,13 @@ html.has-js .product-card__nojs-details {
 .product-dialog__frame {
     display: flex;
     flex-direction: column;
-    max-height: calc(100vh - 2rem);
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
 }
 
 .product-dialog__header {
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1490,8 +1502,20 @@ html.has-js .product-card__nojs-details {
 }
 
 .product-dialog__body {
+    flex: 1 1 auto;
+    min-height: 0;
     overflow-y: auto;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
     padding: var(--space-5);
+}
+
+.product-dialog::-webkit-scrollbar,
+.product-dialog__body::-webkit-scrollbar {
+    display: none;
 }
 
 .product-modal-content {

@@ -24,7 +24,7 @@ class DemoProductCatalogueSeeder extends Seeder
                 ['slug' => 'wall-mounted'],
                 [
                     'name' => 'Wall-Mounted',
-                    'description' => 'Illustrative category for domestic wall-mounted RO water purifier styles.',
+                    'description' => 'Domestic wall-mounted RO water purifiers for Indian kitchens.',
                     'is_active' => true,
                     'display_order' => 1,
                 ]
@@ -33,7 +33,7 @@ class DemoProductCatalogueSeeder extends Seeder
                 ['slug' => 'under-sink'],
                 [
                     'name' => 'Under-Sink',
-                    'description' => 'Illustrative category for under-counter residential RO filtration systems.',
+                    'description' => 'Compact under-counter residential RO filtration systems.',
                     'is_active' => true,
                     'display_order' => 2,
                 ]
@@ -42,7 +42,7 @@ class DemoProductCatalogueSeeder extends Seeder
                 ['slug' => 'countertop'],
                 [
                     'name' => 'Countertop',
-                    'description' => 'Illustrative category for freestanding countertop RO purifier appliances.',
+                    'description' => 'Freestanding countertop RO purifier appliances for kitchen worktops.',
                     'is_active' => true,
                     'display_order' => 3,
                 ]
@@ -52,14 +52,14 @@ class DemoProductCatalogueSeeder extends Seeder
         $assetMap = collect(Product::demoAssetCatalog())->keyBy('key');
         $sanitizer = app(MarkdownSanitizerService::class);
 
-        $samples = [
+        $products = [
             [
                 'name' => 'Wall-Mounted RO Purifier - Classic White',
                 'slug' => 'wall-mounted-ro-purifier-classic-white',
                 'category_slug' => 'wall-mounted',
                 'asset_key' => 'ro-purifier-white',
-                'short_description' => 'Illustrative sample showing a classic matte white wall-mounted RO cabinet design. Contact Aarav Enterprises for currently available models.',
-                'full_description' => "This sample catalogue entry illustrates a classic white wall-mounted domestic RO purifier format.\n\nNo brand, model number, capacity, or technical specification is assumed here. Connect with Aarav Enterprises by phone or WhatsApp to confirm currently stocked wall-mounted RO purifiers and pricing.",
+                'short_description' => 'Classic matte white wall-mounted domestic RO water purifier for everyday home drinking water needs. Contact Aarav Enterprises for pricing and availability.',
+                'full_description' => "A classic white wall-mounted domestic RO water purifier designed for reliable everyday drinking water purification in home kitchens.\n\nConnect with Aarav Enterprises by phone or WhatsApp (+91 97306 02146) to confirm current pricing, warranty details, and installation availability.",
                 'is_featured' => true,
                 'display_order' => 1,
             ],
@@ -68,8 +68,8 @@ class DemoProductCatalogueSeeder extends Seeder
                 'slug' => 'wall-mounted-ro-purifier-dark-glass',
                 'category_slug' => 'wall-mounted',
                 'asset_key' => 'ro-purifier-dark-glass',
-                'short_description' => 'Illustrative sample showing a contemporary dark-glass fascia wall-mounted RO style. Enquire directly for confirmed options.',
-                'full_description' => "This sample catalogue entry illustrates a two-tone dark glass front panel wall-mounted RO purifier style for modern kitchens.\n\nActual manufacturer models, electrical ratings, storage capacity, and pricing must be confirmed directly with Aarav Enterprises.",
+                'short_description' => 'Contemporary dark-glass fascia wall-mounted RO water purifier for modern kitchens. Enquire directly for pricing and availability.',
+                'full_description' => "A two-tone dark glass front panel wall-mounted RO water purifier suited for modern domestic kitchens.\n\nConnect with Aarav Enterprises on WhatsApp or +91 97306 02146 for current pricing, warranty terms, and installation scheduling.",
                 'is_featured' => true,
                 'display_order' => 2,
             ],
@@ -78,8 +78,8 @@ class DemoProductCatalogueSeeder extends Seeder
                 'slug' => 'compact-ro-water-purifier',
                 'category_slug' => 'wall-mounted',
                 'asset_key' => 'ro-purifier-compact',
-                'short_description' => 'Illustrative sample depicting a slim, space-saving vertical RO purifier cabinet for compact wall installations.',
-                'full_description' => "This sample catalogue entry represents a slim vertical-profile domestic RO purifier style suitable where kitchen wall width is limited.\n\nPlease contact Aarav Enterprises on WhatsApp or +91 97306 02146 to check confirmed compact RO units and installation suitability.",
+                'short_description' => 'Slim, space-saving vertical RO water purifier cabinet suited for compact kitchen wall installations.',
+                'full_description' => "A slim vertical-profile domestic RO water purifier built for kitchens where wall width is limited.\n\nPlease contact Aarav Enterprises on WhatsApp or +91 97306 02146 to check current stock, pricing, and installation suitability.",
                 'is_featured' => false,
                 'display_order' => 3,
             ],
@@ -88,8 +88,8 @@ class DemoProductCatalogueSeeder extends Seeder
                 'slug' => 'premium-ro-purifier-white-silver',
                 'category_slug' => 'wall-mounted',
                 'asset_key' => 'ro-purifier-silver',
-                'short_description' => 'Illustrative sample showcasing a white domestic RO purifier finish with brushed-silver front detailing.',
-                'full_description' => "This sample catalogue entry illustrates a wall-mounted purifier finish combining a matte white cabinet with metallic brushed-silver front trim.\n\nActual specifications, warranty terms, and model availability vary by current inventory and are shared directly on enquiry.",
+                'short_description' => 'White domestic RO water purifier with brushed-silver front detailing for modern home kitchens.',
+                'full_description' => "A wall-mounted domestic RO water purifier combining a matte white cabinet with metallic brushed-silver front trim.\n\nContact Aarav Enterprises on WhatsApp or +91 97306 02146 for current pricing, warranty coverage, and installation details.",
                 'is_featured' => false,
                 'display_order' => 4,
             ],
@@ -98,8 +98,8 @@ class DemoProductCatalogueSeeder extends Seeder
                 'slug' => 'under-sink-ro-purification-system',
                 'category_slug' => 'under-sink',
                 'asset_key' => 'ro-purifier-undersink',
-                'short_description' => 'Illustrative sample presenting an under-counter RO filtration and pressure-tank assembly layout.',
-                'full_description' => "This sample catalogue entry illustrates a compact under-sink RO filtration assembly arranged for concealed cabinet installation alongside a storage tank.\n\nTechnical specifications, plumbing prerequisites, and current model options are confirmed directly by Aarav Enterprises upon enquiry.",
+                'short_description' => 'Compact under-counter RO filtration assembly with pressurized storage tank for modular kitchen cabinets.',
+                'full_description' => "An under-sink RO filtration assembly designed for concealed installation beneath the kitchen counter alongside a pressurized storage tank.\n\nContact Aarav Enterprises on WhatsApp or +91 97306 02146 for cabinet sizing guidance, current pricing, and installation details.",
                 'is_featured' => false,
                 'display_order' => 5,
             ],
@@ -108,17 +108,17 @@ class DemoProductCatalogueSeeder extends Seeder
                 'slug' => 'countertop-ro-water-purifier',
                 'category_slug' => 'countertop',
                 'asset_key' => 'ro-purifier-countertop',
-                'short_description' => 'Illustrative sample showing a freestanding tabletop RO water purifier appliance in white and navy finish.',
-                'full_description' => "This sample catalogue entry illustrates a freestanding countertop RO purifier form factor designed to rest neatly on kitchen worktops.\n\nActual brands, dimensions, pricing, and availability must be verified directly with Aarav Enterprises before ordering.",
+                'short_description' => 'Freestanding tabletop RO water purifier in white and navy finish for kitchen worktops.',
+                'full_description' => "A freestanding countertop RO water purifier designed to rest neatly on kitchen worktops without wall drilling.\n\nContact Aarav Enterprises on WhatsApp or +91 97306 02146 for current pricing, warranty information, and availability.",
                 'is_featured' => true,
                 'display_order' => 6,
             ],
         ];
 
-        foreach ($samples as $item) {
+        foreach ($products as $item) {
             $existing = Product::query()->where('slug', $item['slug'])->first();
 
-            // Never overwrite a genuine owner-converted product record.
+            // Never overwrite a genuine owner-updated product record with custom brand/price/photo.
             if ($existing && ! $existing->is_demo) {
                 continue;
             }
@@ -143,7 +143,7 @@ class DemoProductCatalogueSeeder extends Seeder
                 'availability_status' => Product::AVAIL_ENQUIRE,
                 'status' => Product::STATUS_PUBLISHED,
                 'is_featured' => $item['is_featured'],
-                'is_demo' => true,
+                'is_demo' => false,
                 'display_order' => $item['display_order'],
                 'published_at' => $existing?->published_at ?? now(),
             ];

@@ -84,16 +84,7 @@
                     @if ($product->is_featured)
                         <span class="badge badge--featured">Featured</span>
                     @endif
-                    @if ($product->is_demo)
-                        <span class="badge badge--warning">Sample Product</span>
-                    @endif
                 </div>
-
-                @if ($product->is_demo)
-                    <div class="notice text-small">
-                        {{ \App\Models\Product::DEMO_CATALOGUE_DISCLAIMER }}
-                    </div>
-                @endif
 
                 @if ($pricing !== null)
                     <div class="product-price-block">

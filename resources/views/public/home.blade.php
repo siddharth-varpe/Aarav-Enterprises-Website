@@ -181,7 +181,7 @@
                                     @else
                                         <span class="eyebrow">RO Purifier</span>
                                     @endif
-                                    @if (! $item->is_demo && $item->is_featured)
+                                    @if ($item->is_featured)
                                         <span class="product-tag product-tag--featured">Featured</span>
                                     @endif
                                 </div>

@@ -11,7 +11,7 @@
             <p class="text-small">Add, edit, upload photographs, manage specifications, and publish products.</p>
         </div>
 
-        <div class="cluster">
+        <div class="admin-page-head__actions">
             <x-button-primary :href="route('admin.products.create')">Add New Product</x-button-primary>
             <x-button-secondary :href="route('admin.product-categories.index')">Manage Categories</x-button-secondary>
         </div>
@@ -19,7 +19,7 @@
 
     <div class="stack stack--lg">
         {{-- Product Dashboard Statistics --}}
-        <section aria-label="Product Summary Statistics" class="admin-stats admin-stats--five">
+        <section aria-label="Product Summary Statistics" class="admin-stats">
             <div class="admin-stat">
                 <span class="admin-stat__label">Total Products</span>
                 <span class="admin-stat__value">{{ $stats['total'] }}</span>
@@ -36,22 +36,7 @@
                 <span class="admin-stat__label">Featured</span>
                 <span class="admin-stat__value">{{ $stats['featured'] }}</span>
             </div>
-            <div class="admin-stat">
-                <span class="admin-stat__label">Demo Products</span>
-                <span class="admin-stat__value">{{ $stats['demo'] }}</span>
-            </div>
         </section>
-
-        @if ($stats['demo'] > 0)
-            <div class="notice text-small">
-                <strong>Sample Catalogue Mode:</strong>
-                @if ($demoModeEnabled)
-                    Illustrative demo entries are currently <strong>visible</strong> on <code>/products</code> (`PRODUCT_DEMO_MODE=true`). Edit any sample entry below to convert it into a verified real product once your owner photographs and model details are ready.
-                @else
-                    Illustrative demo entries are currently <strong>hidden</strong> from public visitors (`PRODUCT_DEMO_MODE=false`). Only verified non-demo published products appear on <code>/products</code>.
-                @endif
-            </div>
-        @endif
 
         {{-- Filters & Product Table --}}
         <section class="admin-panel stack">
@@ -83,21 +68,9 @@
                     ]"
                 />
 
-                <x-form-input
-                    name="demo"
-                    label="Catalogue Type"
-                    type="select"
-                    :value="$filters['demo']"
-                    :options="[
-                        '' => 'All Products',
-                        'demo' => 'Sample / Demo Only',
-                        'real' => 'Verified Real Products',
-                    ]"
-                />
-
                 <div class="cluster">
                     <x-button-primary type="submit">Filter</x-button-primary>
-                    @if ($filters['q'] !== '' || $filters['status'] !== '' || $filters['availability'] !== '' || ($filters['demo'] ?? '') !== '' || ($filters['category'] ?? '') !== '')
+                    @if ($filters['q'] !== '' || $filters['status'] !== '' || $filters['availability'] !== '' || ($filters['category'] ?? '') !== '')
                         <x-button-secondary :href="route('admin.products.index')">Reset</x-button-secondary>
                     @endif
                 </div>
@@ -135,9 +108,6 @@
                                             @endif
                                             <div>
                                                 <strong>{{ $product->name }}</strong>
-                                                @if ($product->is_demo)
-                                                    <span class="badge badge--warning">Sample</span>
-                                                @endif
                                                 @if ($product->is_featured)
                                                     <span class="badge badge--featured">Featured</span>
                                                 @endif
@@ -178,28 +148,86 @@
                                         @endif
                                     </td>
                                     <td>
-                                        <div class="admin-table__actions">
-                                            <a href="{{ route('admin.products.edit', $product->id) }}" class="btn btn--secondary btn--sm">Edit</a>
-                                            <a href="{{ route('admin.products.preview', $product->id) }}" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">Preview</a>
+                                        <div class="admin-table__actions admin-table__actions--icons">
+                                            <a
+                                                href="{{ route('admin.products.edit', $product->id) }}"
+                                                class="btn btn--secondary btn--sm admin-icon-btn"
+                                                title="Edit"
+                                                aria-label="Edit {{ $product->name }}"
+                                            >
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <path d="M12 20h9" />
+                                                    <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+                                                </svg>
+                                                <span class="sr-only">Edit</span>
+                                            </a>
+                                            <a
+                                                href="{{ route('admin.products.preview', $product->id) }}"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                class="btn btn--secondary btn--sm admin-icon-btn"
+                                                title="Preview"
+                                                aria-label="Preview {{ $product->name }}"
+                                            >
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                                                    <circle cx="12" cy="12" r="3" />
+                                                </svg>
+                                                <span class="sr-only">Preview</span>
+                                            </a>
 
                                             @if ($product->status === 'published')
                                                 <form method="POST" action="{{ route('admin.products.unpublish', $product->id) }}">
                                                     @csrf
                                                     @method('PATCH')
-                                                    <button type="submit" class="btn btn--secondary btn--sm">Unpublish</button>
+                                                    <button
+                                                        type="submit"
+                                                        class="btn btn--secondary btn--sm admin-icon-btn"
+                                                        title="Unpublish"
+                                                        aria-label="Unpublish {{ $product->name }}"
+                                                    >
+                                                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                            <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                                                            <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                                                            <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                                                            <line x1="2" y1="2" x2="22" y2="22" />
+                                                        </svg>
+                                                        <span class="sr-only">Unpublish</span>
+                                                    </button>
                                                 </form>
                                             @else
                                                 <form method="POST" action="{{ route('admin.products.publish', $product->id) }}">
                                                     @csrf
                                                     @method('PATCH')
-                                                    <button type="submit" class="btn btn--primary btn--sm">Publish</button>
+                                                    <button
+                                                        type="submit"
+                                                        class="btn btn--primary btn--sm admin-icon-btn"
+                                                        title="Publish"
+                                                        aria-label="Publish {{ $product->name }}"
+                                                    >
+                                                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                            <polyline points="20 6 9 17 4 12" />
+                                                        </svg>
+                                                        <span class="sr-only">Publish</span>
+                                                    </button>
                                                 </form>
                                             @endif
 
                                             <form method="POST" action="{{ route('admin.products.destroy', $product->id) }}" data-confirm="Delete {{ $product->name }} permanently?">
                                                 @csrf
                                                 @method('DELETE')
-                                                <button type="submit" class="btn btn--danger btn--sm">Delete</button>
+                                                <button
+                                                    type="submit"
+                                                    class="btn btn--danger btn--sm admin-icon-btn"
+                                                    title="Delete"
+                                                    aria-label="Delete {{ $product->name }}"
+                                                >
+                                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                        <polyline points="3 6 5 6 21 6" />
+                                                        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                                                    </svg>
+                                                    <span class="sr-only">Delete</span>
+                                                </button>
                                             </form>
                                         </div>
                                     </td>

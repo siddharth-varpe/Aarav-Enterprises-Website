@@ -12,38 +12,68 @@
             <p class="text-small">Manage product categories shown as filters on the public RO Products page.</p>
         </div>
 
-        <div class="cluster">
+        <div class="admin-page-head__actions">
             <x-button-primary :href="route('admin.product-categories.create')">Add Product Category</x-button-primary>
             <x-button-secondary :href="route('admin.products.index')">Manage Products</x-button-secondary>
         </div>
     </div>
 
     <section class="admin-panel stack">
-        <form method="GET" action="{{ route('admin.product-categories.index') }}" class="admin-filters">
-            <x-form-input
-                name="q"
-                label="Search Categories"
-                :value="$filters['q']"
-                placeholder="Category name or slug"
-            />
+        @php
+            $hasActiveFilters = $filters['q'] !== '' || $filters['active'] !== '';
+        @endphp
 
-            <x-form-input
-                name="active"
-                label="Status"
-                type="select"
-                :value="$filters['active']"
-                :options="[
-                    '' => 'All Statuses',
-                    '1' => 'Active',
-                    '0' => 'Inactive',
-                ]"
-            />
+        <form method="GET" action="{{ route('admin.product-categories.index') }}" class="admin-blog-toolbar">
+            <div class="admin-filter-menu" data-admin-filter-menu>
+                <button
+                    type="button"
+                    class="admin-filter-menu__trigger"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+                    aria-controls="admin-category-filter-panel"
+                    data-admin-filter-trigger
+                >
+                    <svg class="admin-filter-menu__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+                    </svg>
+                    <span>Filter{{ $hasActiveFilters ? ' (Active)' : '' }}</span>
+                    <svg class="admin-filter-menu__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                </button>
 
-            <div class="cluster">
-                <x-button-primary type="submit">Filter</x-button-primary>
-                @if ($filters['q'] !== '' || $filters['active'] !== '')
-                    <x-button-secondary :href="route('admin.product-categories.index')">Reset</x-button-secondary>
-                @endif
+                <div
+                    id="admin-category-filter-panel"
+                    class="admin-filter-menu__panel admin-filter-menu__panel--left"
+                    hidden
+                    data-admin-filter-panel
+                >
+                    <x-form-input
+                        name="q"
+                        label="Search Categories"
+                        :value="$filters['q']"
+                        placeholder="Category name or slug"
+                    />
+
+                    <x-form-input
+                        name="active"
+                        label="Status"
+                        type="select"
+                        :value="$filters['active']"
+                        :options="[
+                            '' => 'All Statuses',
+                            '1' => 'Active',
+                            '0' => 'Inactive',
+                        ]"
+                    />
+
+                    <div class="admin-filter-menu__actions">
+                        <x-button-primary type="submit" size="sm">Apply</x-button-primary>
+                        @if ($hasActiveFilters)
+                            <x-button-secondary :href="route('admin.product-categories.index')" size="sm">Reset</x-button-secondary>
+                        @endif
+                    </div>
+                </div>
             </div>
         </form>
 
@@ -89,12 +119,34 @@
                                     @endif
                                 </td>
                                 <td>
-                                    <div class="admin-table__actions">
-                                        <a href="{{ route('admin.product-categories.edit', $category->id) }}" class="btn btn--secondary btn--sm">Edit</a>
+                                    <div class="admin-table__actions admin-table__actions--icons">
+                                        <a
+                                            href="{{ route('admin.product-categories.edit', $category->id) }}"
+                                            class="btn btn--secondary btn--sm admin-icon-btn"
+                                            title="Edit"
+                                            aria-label="Edit {{ $category->name }}"
+                                        >
+                                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M12 20h9" />
+                                                <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+                                            </svg>
+                                            <span class="sr-only">Edit</span>
+                                        </a>
                                         <form method="POST" action="{{ route('admin.product-categories.destroy', $category->id) }}" data-confirm="Delete category {{ $category->name }}? Assigned products will remain intact without a category.">
                                             @csrf
                                             @method('DELETE')
-                                            <button type="submit" class="btn btn--danger btn--sm">Delete</button>
+                                            <button
+                                                type="submit"
+                                                class="btn btn--danger btn--sm admin-icon-btn"
+                                                title="Delete"
+                                                aria-label="Delete {{ $category->name }}"
+                                            >
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                    <polyline points="3 6 5 6 21 6" />
+                                                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                                                </svg>
+                                                <span class="sr-only">Delete</span>
+                                            </button>
                                         </form>
                                     </div>
                                 </td>

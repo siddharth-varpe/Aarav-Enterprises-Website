@@ -175,9 +175,9 @@
                         @if (isset($demoAssets) && count($demoAssets) > 0)
                             <div class="stack stack--sm" style="padding-top: var(--space-2);">
                                 <div>
-                                    <strong class="text-small">Sample Product Image Library (Illustrative Only)</strong>
+                                    <strong class="text-small">Product Image Library</strong>
                                     <p class="text-small">
-                                        Identify or select one of the six studio sample visuals below when preparing illustrative entries. Uploading a real product photograph above automatically overrides any selected sample image.
+                                        Select one of the studio product visuals below or upload a custom product photograph above. Uploading a photograph automatically overrides any selected library image.
                                     </p>
                                 </div>
                                 <div class="demo-asset-grid" data-demo-asset-picker>
@@ -432,23 +432,6 @@
                             >
                             <span>Featured Product (highlighted in featured sorting)</span>
                         </label>
-                    </div>
-
-                    <div class="form-field">
-                        <label class="checkbox-field">
-                            <input
-                                type="checkbox"
-                                name="is_demo"
-                                value="1"
-                                @checked((bool) old('is_demo', $product->is_demo))
-                            >
-                            <span>Sample / Illustrative Product (shows Sample badge &amp; disclaimer; hidden in production unless demo mode enabled)</span>
-                        </label>
-                        @if ($product->is_demo)
-                            <p class="form-help">
-                                <strong>Converting to a real product:</strong> Update Name, Brand/Model, upload your real product photo, add confirmed specifications &amp; pricing/availability, then uncheck this box and save.
-                            </p>
-                        @endif
                     </div>
 
                     <x-form-input

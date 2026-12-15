@@ -192,9 +192,9 @@
     "semantic_hash": ""
   },
   "app/Models/Product.php": {
-    "mtime": 1797020022.1774545,
-    "seen": 1797020317.2055163,
-    "ast_hash": "b3ecb0f06e6558da1701f41a6b2c83cb",
+    "mtime": 1797314296.7433977,
+    "seen": 1797314323.0061438,
+    "ast_hash": "dc1d988df98ad31836cf3af4c0e52d5b",
     "semantic_hash": ""
   },
   "app/Models/ProductCategory.php": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "resources/views/admin/blogs/index.blade.php": {
-    "mtime": 1797261118.506991,
-    "seen": 1797312857.8485582,
-    "ast_hash": "f5c5a7f21ab8ab8112ef9707b30a16e5",
+    "mtime": 1797313159.2844071,
+    "seen": 1797313238.7375388,
+    "ast_hash": "83cd03c4f53b247cc1f8817b331ded1d",
     "semantic_hash": ""
   },
   "resources/views/admin/dashboard/index.blade.php": {
@@ -504,27 +504,27 @@
     "semantic_hash": ""
   },
   "resources/views/admin/product-categories/index.blade.php": {
-    "mtime": 1797013809.7393296,
-    "seen": 1797019437.0397599,
-    "ast_hash": "5d3827e339f32a4e57d2389504ceb398",
+    "mtime": 1797314848.9879487,
+    "seen": 1797314913.2865996,
+    "ast_hash": "e384b3fe1a493caa548531600c6d4d57",
     "semantic_hash": ""
   },
   "resources/views/admin/products/form.blade.php": {
-    "mtime": 1797020190.2827032,
-    "seen": 1797020317.205702,
-    "ast_hash": "0df4cdcae4e513695b2655e5d6012759",
+    "mtime": 1797314124.7744818,
+    "seen": 1797314231.9604704,
+    "ast_hash": "4cde417d149e9a15041440de131545e6",
     "semantic_hash": ""
   },
   "resources/views/admin/products/index.blade.php": {
-    "mtime": 1797192456.5772011,
-    "seen": 1797192541.468443,
-    "ast_hash": "ee045893cbd113741718aaafe8c03d1c",
+    "mtime": 1797314379.0067406,
+    "seen": 1797314454.6052525,
+    "ast_hash": "f609f1db898ffe810c063de5ae3ddc2c",
     "semantic_hash": ""
   },
   "resources/views/admin/products/preview.blade.php": {
-    "mtime": 1797192456.6622012,
-    "seen": 1797192541.4684458,
-    "ast_hash": "4558883009adba4f16ac1074781d483c",
+    "mtime": 1797314124.7064805,
+    "seen": 1797314231.960495,
+    "ast_hash": "083020b24c53e1f8f97661bd45eda612",
     "semantic_hash": ""
   },
   "resources/views/admin/seo/edit.blade.php": {
@@ -702,15 +702,15 @@
     "semantic_hash": ""
   },
   "resources/views/public/home.blade.php": {
-    "mtime": 1797191155.9843912,
-    "seen": 1797191188.9773989,
-    "ast_hash": "0bb1393bd8745f36ce366186ee6b962b",
+    "mtime": 1797314124.9174848,
+    "seen": 1797314231.960953,
+    "ast_hash": "147cf7599df1ebef0c44476fba0cb6ff",
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797229146.047224,
-    "seen": 1797229167.886584,
-    "ast_hash": "e7c2188a4c33906501c0c7c17ff79304",
+    "mtime": 1797314124.8484833,
+    "seen": 1797314231.9609659,
+    "ast_hash": "3b01da736541a9be2c187bf5b0e1baca",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
@@ -1038,9 +1038,9 @@
     "semantic_hash": ""
   },
   "app/Console/Commands/SeedDemoProductsCommand.php": {
-    "mtime": 1797020048.6174936,
-    "seen": 1797020317.2053971,
-    "ast_hash": "ff7f45d6eb325278836036ed8377dd48",
+    "mtime": 1797314153.890044,
+    "seen": 1797314231.959403,
+    "ast_hash": "e6076110b63ea2d02c1e2d043bc7430c",
     "semantic_hash": ""
   },
   "database/migrations/2026_12_12_000010_add_is_demo_to_products_table.php": {
@@ -1050,15 +1050,15 @@
     "semantic_hash": ""
   },
   "database/seeders/DemoProductCatalogueSeeder.php": {
-    "mtime": 1797192456.841201,
-    "seen": 1797192541.4683995,
-    "ast_hash": "36301e02775619303e0461f8f19deeab",
+    "mtime": 1797314075.4355295,
+    "seen": 1797314231.960282,
+    "ast_hash": "8031d3f233dad8973c2447c41c08e0ed",
     "semantic_hash": ""
   },
   "tests/Feature/DemoProductCatalogueTest.php": {
-    "mtime": 1797229146.1532242,
-    "seen": 1797229167.8865914,
-    "ast_hash": "79f489b8eca3c01144b2012d1bf0b498",
+    "mtime": 1797314153.9610453,
+    "seen": 1797314231.9610705,
+    "ast_hash": "366aa038fa42b9fb2891339d228aa9f7",
     "semantic_hash": ""
   },
   "DEMO_PRODUCT_ASSETS.md": {
@@ -1206,9 +1206,9 @@
     "semantic_hash": ""
   },
   "database/seeders/BlogSeeder.php": {
-    "mtime": 1797192456.9352012,
-    "seen": 1797192541.4683936,
-    "ast_hash": "2016b243f880b62f2aad1889a505a061",
+    "mtime": 1797314075.5055308,
+    "seen": 1797314231.9602616,
+    "ast_hash": "c1897285a8a8697edbe0e5ea7d5f6aa7",
     "semantic_hash": ""
   },
   "resources/media/blogs/ro-clean-drinking-water-tap.webp": {
