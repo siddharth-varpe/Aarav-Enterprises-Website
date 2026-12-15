@@ -109,30 +109,28 @@
                         class="nav-toggle admin-mobile-toggle"
                         aria-expanded="false"
                         aria-controls="admin-sidebar"
+                        aria-label="Toggle navigation menu"
                         data-admin-nav-toggle
                     >
-                        <span>Menu</span>
+                        <svg class="nav-toggle__icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="3" y1="6" x2="21" y2="6" />
+                            <line x1="3" y1="12" x2="21" y2="12" />
+                            <line x1="3" y1="18" x2="21" y2="18" />
+                        </svg>
+                        <svg class="nav-toggle__icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="18" y1="6" x2="6" y2="18" />
+                            <line x1="6" y1="6" x2="18" y2="18" />
+                        </svg>
+                        <span class="sr-only">Menu</span>
                     </button>
 
-                    <div>
-                        @if (count($breadcrumbs) > 0)
-                            <nav class="admin-breadcrumb" aria-label="Admin Breadcrumb">
-                                @foreach ($breadcrumbs as $crumb)
-                                    @if (! empty($crumb['url']) && ! $loop->last)
-                                        <a href="{{ $crumb['url'] }}">{{ $crumb['label'] }}</a>
-                                        <span aria-hidden="true">/</span>
-                                    @else
-                                        <span>{{ $crumb['label'] }}</span>
-                                    @endif
-                                @endforeach
-                            </nav>
-                        @endif
-                        <strong style="color: var(--color-navy-primary);">{{ $title }}</strong>
+                    <div class="admin-header__meta">
+                        <strong class="admin-header__title">{{ $title }}</strong>
                     </div>
                 </div>
 
                 <div class="admin-header__user">
-                    <span class="text-small">{{ auth()->user()?->name }}</span>
+                    <span class="admin-header__username">{{ auth()->user()?->name }}</span>
                 </div>
             </div>
         </header>

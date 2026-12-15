@@ -5,12 +5,11 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Blog;
 use App\Models\Product;
-use App\Services\GooglePlaceReviewsService;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
-    public function index(GooglePlaceReviewsService $googlePlaceReviewsService): View
+    public function index(): View
     {
         $totalBlogs = Blog::query()->count();
         $publishedBlogs = Blog::query()->published()->count();
@@ -40,7 +39,6 @@ class DashboardController extends Controller
                 'recently_updated' => $recentlyUpdatedCount,
             ],
             'productStats' => $productStats,
-            'googleStatus' => $googlePlaceReviewsService->adminDiagnostics(),
             'recentBlogs' => $recentBlogs,
         ]);
     }

@@ -239,14 +239,20 @@ class GoogleMapsAndReviewsTest extends TestCase
             'google.places.reviews_enabled' => true,
         ]);
 
+        $diagnostics = app(GooglePlaceReviewsService::class)->adminDiagnostics();
+        $this->assertTrue($diagnostics['place_id_configured']);
+        $this->assertTrue($diagnostics['embed_configured']);
+        $this->assertTrue($diagnostics['places_api_configured']);
+        $this->assertTrue($diagnostics['reviews_enabled']);
+        $this->assertStringNotContainsString('SECRET_EMBED_KEY', json_encode($diagnostics));
+        $this->assertStringNotContainsString('SECRET_PLACES_KEY', json_encode($diagnostics));
+
         $dashboardHtml = $this->actingAs($admin)
             ->get(route('admin.dashboard'))
             ->assertStatus(200)
             ->getContent();
 
-        $this->assertStringContainsString('Google Maps &amp; Customer Reviews Integration', $dashboardHtml);
-        $this->assertStringContainsString('Configured', $dashboardHtml);
-        $this->assertStringContainsString('Enabled', $dashboardHtml);
+        $this->assertStringNotContainsString('Google Maps &amp; Customer Reviews Integration', $dashboardHtml);
         $this->assertStringNotContainsString('SECRET_EMBED_KEY', $dashboardHtml);
         $this->assertStringNotContainsString('SECRET_PLACES_KEY', $dashboardHtml);
     }

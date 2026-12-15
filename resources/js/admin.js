@@ -527,4 +527,215 @@ document.addEventListener('DOMContentLoaded', () => {
         intentEl?.addEventListener('change', refreshPageChecklist);
         refreshPageChecklist();
     }
+
+    // Admin Blog Filter Dropdown (Opens Below Trigger, Outside-Click & Escape Close)
+    document.querySelectorAll('[data-admin-filter-menu]').forEach((menu) => {
+        const trigger = menu.querySelector('[data-admin-filter-trigger]');
+        const panel = menu.querySelector('[data-admin-filter-panel]');
+        if (!trigger || !panel) return;
+
+        const closePanel = (returnFocus = false) => {
+            panel.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            if (returnFocus) trigger.focus();
+        };
+
+        trigger.addEventListener('click', (event) => {
+            event.stopPropagation();
+            const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+            panel.hidden = isOpen;
+            trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!menu.contains(event.target)) {
+                closePanel(false);
+            }
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && trigger.getAttribute('aria-expanded') === 'true') {
+                closePanel(true);
+            }
+        });
+    });
+
+    // Inline Disclosure Panels (e.g. Add Blog Category Form)
+    document.querySelectorAll('[data-admin-disclosure-toggle]').forEach((toggleBtn) => {
+        const panelId = toggleBtn.getAttribute('data-admin-disclosure-toggle');
+        const panel = panelId ? document.getElementById(panelId) : null;
+        if (!panel) return;
+
+        const setOpen = (isOpen) => {
+            panel.hidden = !isOpen;
+            toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            if (isOpen) {
+                panel.querySelector('input, textarea, select')?.focus();
+            }
+        };
+
+        toggleBtn.addEventListener('click', () => {
+            setOpen(panel.hidden);
+        });
+
+        panel.querySelectorAll(`[data-admin-disclosure-close="${panelId}"]`).forEach((closeBtn) => {
+            closeBtn.addEventListener('click', () => {
+                setOpen(false);
+                toggleBtn.focus();
+            });
+        });
+    });
+
+    // Progressive Downward-Opening Select Dropdowns Across Admin Forms
+    const adminSelectInstances = [];
+    const closeAllAdminSelects = (except = null) => {
+        adminSelectInstances.forEach((inst) => {
+            if (inst !== except) inst.close(false);
+        });
+    };
+
+    document.querySelectorAll('select.form-control').forEach((select) => {
+        if (select.multiple || select.dataset.nativeSelect === 'true') return;
+
+        const wrap = document.createElement('div');
+        wrap.className = 'admin-select';
+        select.parentNode.insertBefore(wrap, select);
+        wrap.appendChild(select);
+
+        select.classList.add('admin-select__native');
+        select.setAttribute('aria-hidden', 'true');
+        select.tabIndex = -1;
+
+        const trigger = document.createElement('button');
+        trigger.type = 'button';
+        trigger.className = 'form-control admin-select__trigger';
+        trigger.setAttribute('aria-haspopup', 'listbox');
+        trigger.setAttribute('aria-expanded', 'false');
+        if (select.getAttribute('aria-invalid')) {
+            trigger.setAttribute('aria-invalid', select.getAttribute('aria-invalid'));
+        }
+        if (select.getAttribute('aria-describedby')) {
+            trigger.setAttribute('aria-describedby', select.getAttribute('aria-describedby'));
+        }
+
+        const labelSpan = document.createElement('span');
+        labelSpan.className = 'admin-select__label';
+
+        const chevron = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        chevron.setAttribute('class', 'admin-select__chevron');
+        chevron.setAttribute('width', '14');
+        chevron.setAttribute('height', '14');
+        chevron.setAttribute('viewBox', '0 0 24 24');
+        chevron.setAttribute('fill', 'none');
+        chevron.setAttribute('stroke', 'currentColor');
+        chevron.setAttribute('stroke-width', '2');
+        chevron.setAttribute('stroke-linecap', 'round');
+        chevron.setAttribute('stroke-linejoin', 'round');
+        chevron.setAttribute('aria-hidden', 'true');
+        const polyline = document.createElementNS('http://www.w3.org/2000/svg', 'polyline');
+        polyline.setAttribute('points', '6 9 12 15 18 9');
+        chevron.appendChild(polyline);
+
+        trigger.appendChild(labelSpan);
+        trigger.appendChild(chevron);
+
+        const list = document.createElement('ul');
+        list.className = 'admin-select__list';
+        list.setAttribute('role', 'listbox');
+        list.hidden = true;
+
+        const syncDisplay = () => {
+            const selectedOption = select.options[select.selectedIndex] || select.options[0];
+            labelSpan.textContent = selectedOption ? selectedOption.textContent.trim() : '';
+
+            list.querySelectorAll('.admin-select__option').forEach((optBtn) => {
+                const isSelected = optBtn.dataset.value === select.value;
+                optBtn.classList.toggle('is-selected', isSelected);
+                optBtn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            });
+        };
+
+        Array.from(select.options).forEach((option) => {
+            const li = document.createElement('li');
+            li.setAttribute('role', 'none');
+
+            const optBtn = document.createElement('button');
+            optBtn.type = 'button';
+            optBtn.className = 'admin-select__option';
+            optBtn.setAttribute('role', 'option');
+            optBtn.dataset.value = option.value;
+            optBtn.textContent = option.textContent.trim();
+            if (option.disabled) optBtn.disabled = true;
+
+            optBtn.addEventListener('click', (event) => {
+                event.stopPropagation();
+                if (select.value !== option.value) {
+                    select.value = option.value;
+                    select.dispatchEvent(new Event('input', { bubbles: true }));
+                    select.dispatchEvent(new Event('change', { bubbles: true }));
+                }
+                syncDisplay();
+                instance.close(true);
+            });
+
+            li.appendChild(optBtn);
+            list.appendChild(li);
+        });
+
+        wrap.appendChild(trigger);
+        wrap.appendChild(list);
+
+        const instance = {
+            close(returnFocus = false) {
+                if (list.hidden) return;
+                list.hidden = true;
+                wrap.classList.remove('is-open');
+                trigger.setAttribute('aria-expanded', 'false');
+                if (returnFocus) trigger.focus();
+            },
+            open() {
+                closeAllAdminSelects(instance);
+                list.hidden = false;
+                wrap.classList.add('is-open');
+                trigger.setAttribute('aria-expanded', 'true');
+            },
+        };
+        adminSelectInstances.push(instance);
+
+        trigger.addEventListener('click', (event) => {
+            event.stopPropagation();
+            if (list.hidden) {
+                instance.open();
+            } else {
+                instance.close(false);
+            }
+        });
+
+        if (select.id) {
+            document.querySelectorAll(`label[for="${CSS.escape(select.id)}"]`).forEach((lbl) => {
+                lbl.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    trigger.focus();
+                    instance.open();
+                });
+            });
+        }
+
+        select.addEventListener('change', syncDisplay);
+        syncDisplay();
+    });
+
+    document.addEventListener('click', (event) => {
+        adminSelectInstances.forEach((inst) => {
+            if (!event.target.closest?.('.admin-select')) {
+                inst.close(false);
+            }
+        });
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+            closeAllAdminSelects(null);
+        }
+    });
 });

@@ -1,17 +1,17 @@
-# Graph Report - Aarav-Enterprises_website  (2026-12-14)
+# Graph Report - Aarav-Enterprises_website  (2026-12-15)
 
 ## Corpus Check
-- 164 files · ~284,541 words
+- 164 files · ~285,063 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 30 file(s) not represented in the graph (top: (none) 18, .css 7, .ico 2)
 
 ## Summary
-- 792 nodes · 1411 edges · 102 communities (35 shown, 67 thin omitted)
+- 794 nodes · 1411 edges · 96 communities (34 shown, 62 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 43 edges (avg confidence: 0.95)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `05c9a72f`
+- Built from commit: `db2a83c2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,7 +25,7 @@
 - Illuminate\Database\Migrations\Migration
 - SeoService
 - GooglePlaceReviewsService
-- PageSeo
+- SeoTest
 - ProductController
 - Aarav Enterprises — Keyword Research, Page SEO Architecture & Content Strategy
 - Local SEO Playbook — Aarav Enterprises (Rahatani, Pune)
@@ -53,21 +53,15 @@
 - Illuminate\Database\Eloquent\Model
 - PublicWebsiteTest
 - TestCase
-- SecurityHeaders
+- Illuminate\Database\Eloquent\Relations\HasMany
 - MarkdownSanitizerService
 - GoogleMapsAndReviewsTest
-- StoreProductCategoryRequest
+- Illuminate\Database\Eloquent\Builder
 - AdminCmsTest.php
-- DemoProductCatalogueTest
 - ProductionHardeningTest
 - Aarav Enterprises — Demo Product Assets Inventory (Nano Banana)
-- StoreProductRequest
 - Illuminate\Database\Seeder
-- ProductImage
-- StoreBlogRequest
-- UpdatePageSeoRequest
-- Security Audit & Checklist — Aarav Enterprises
-- UpdateBlogRequest
+- PageSeo
 
 ## God Nodes (most connected - your core abstractions)
 1. `Product` - 60 edges
@@ -77,30 +71,30 @@
 5. `Controller` - 31 edges
 6. `ProductCategory` - 31 edges
 7. `User` - 29 edges
-8. `GooglePlaceReviewsService` - 22 edges
-9. `StructuredDataService` - 22 edges
-10. `BlogCategory` - 20 edges
+8. `StructuredDataService` - 22 edges
+9. `BlogCategory` - 20 edges
+10. `GooglePlaceReviewsService` - 20 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `4. File Upload Security` --references--> `BlogImageService`  [INFERRED]
-  SECURITY_CHECKLIST.md → app/Services/BlogImageService.php
-- `Implementation History` --references--> `CanonicalRedirectMiddleware`  [INFERRED]
-  PROJECT_CONTEXT.md → app/Http/Middleware/CanonicalRedirectMiddleware.php
 - `2. Authorization & Private Content Protection` --references--> `EnsureUserIsAdmin`  [INFERRED]
   SECURITY_CHECKLIST.md → app/Http/Middleware/EnsureUserIsAdmin.php
-- `2. Optimization Decisions Implemented` --references--> `SecurityHeaders`  [INFERRED]
-  PERFORMANCE_REPORT.md → app/Http/Middleware/SecurityHeaders.php
-- `Implementation History` --references--> `SecurityHeaders`  [INFERRED]
-  PROJECT_CONTEXT.md → app/Http/Middleware/SecurityHeaders.php
+- `5. HTTP Security Headers, Cookies & Environment` --references--> `SecurityHeaders`  [INFERRED]
+  SECURITY_CHECKLIST.md → app/Http/Middleware/SecurityHeaders.php
+- `2. Optimization Decisions Implemented` --references--> `Blog`  [INFERRED]
+  PERFORMANCE_REPORT.md → app/Models/Blog.php
+- `1. Managing Page SEO (`/admin/page-seo`)` --references--> `Blog`  [INFERRED]
+  SEO_MAINTENANCE_GUIDE.md → app/Models/Blog.php
+- `Implementation History` --references--> `Product`  [INFERRED]
+  PROJECT_CONTEXT.md → app/Models/Product.php
 
 ## Import Cycles
 - None detected.
 
-## Communities (102 total, 67 thin omitted)
+## Communities (96 total, 62 thin omitted)
 
 ### Community 0 - "ProductCategory"
-Cohesion: 0.15
-Nodes (4): ProductCategory, DemoProductCatalogueSeeder, Implementation History, ProductCatalogueTest
+Cohesion: 0.16
+Nodes (3): ProductCategory, DemoProductCatalogueSeeder, ProductCatalogueTest
 
 ### Community 1 - "User"
 Cohesion: 0.27
@@ -111,8 +105,8 @@ Cohesion: 0.04
 Nodes (47): pestphp/pest-plugin, php-http/discovery, autoload, autoload-dev, psr-4, psr-4, config, allow-plugins (+39 more)
 
 ### Community 4 - "Illuminate\Support\Str"
-Cohesion: 0.24
-Nodes (4): Illuminate\Foundation\Http\FormRequest, Illuminate\Support\Str, Illuminate\Validation\Rule, Pdo\Mysql
+Cohesion: 0.06
+Nodes (12): StoreBlogRequest, StoreProductCategoryRequest, StoreProductRequest, UpdateBlogRequest, UpdatePageSeoRequest, UpdateProductCategoryRequest, UpdateProductRequest, Illuminate\Foundation\Http\FormRequest (+4 more)
 
 ### Community 5 - "Blog"
 Cohesion: 0.08
@@ -126,9 +120,9 @@ Nodes (3): Illuminate\Database\Migrations\Migration, Illuminate\Database\Schema\
 Cohesion: 0.06
 Nodes (28): AuthController, BlogCategoryController, BlogController, DashboardController, ProductCategoryController, Controller, AboutController, BlogController (+20 more)
 
-### Community 9 - "PageSeo"
-Cohesion: 0.06
-Nodes (15): PageSeoController, PageSeo, BlogImageService, 1. Compiled Asset Sizes (Vite `6.4.6` Production Build), 2. Optimization Decisions Implemented, 3. Pending Field & Lab Measurements (Post-Deployment), Performance Engineering Report — Aarav Enterprises, A. Project Information (+7 more)
+### Community 9 - "SeoTest"
+Cohesion: 0.18
+Nodes (7): A. Project Information, Business Identity & Verification Status, C. Documentation Suite Created Across Phases 1–5, D. Automated Verification & Known Environment Limitations, Pending Owner Confirmations, PROJECT_CONTEXT.md — Aarav Enterprises Website, SeoTest
 
 ### Community 11 - "Aarav Enterprises — Keyword Research, Page SEO Architecture & Content Strategy"
 Cohesion: 0.22
@@ -207,20 +201,16 @@ Cohesion: 0.08
 Nodes (16): CreateAdminUser, PopulatePageSeoCommand, SeedBlogsCommand, SeedDemoProductsCommand, VerifyGooglePlaceId, Carbon\CarbonImmutable, Illuminate\Console\Command, Illuminate\Database\QueryException (+8 more)
 
 ### Community 83 - "Illuminate\Database\Eloquent\Model"
-Cohesion: 0.12
-Nodes (5): BlogSlugRedirect, ProductSpecification, Illuminate\Database\Eloquent\Model, Illuminate\Database\Eloquent\Relations\BelongsTo, Illuminate\Database\Eloquent\Relations\HasMany
+Cohesion: 0.14
+Nodes (5): BlogSlugRedirect, ProductImage, ProductSpecification, Illuminate\Database\Eloquent\Model, Illuminate\Database\Eloquent\Relations\BelongsTo
 
 ### Community 85 - "TestCase"
 Cohesion: 0.19
 Nodes (7): Illuminate\Contracts\Http\Kernel, Illuminate\Foundation\Testing\RefreshDatabase, Illuminate\Foundation\Testing\TestCase, E. Brand Assets, Logo Lockup & Favicon Architecture, BrandAssetsTest, ExampleTest, TestCase
 
-### Community 86 - "SecurityHeaders"
-Cohesion: 0.17
-Nodes (10): CanonicalRedirectMiddleware, EnsureUserIsAdmin, SecurityHeaders, Closure, Illuminate\Foundation\Application, Illuminate\Foundation\Configuration\Exceptions, Illuminate\Foundation\Configuration\Middleware, B. Architecture, CMS, SEO & Security Summary (+2 more)
-
 ### Community 87 - "MarkdownSanitizerService"
-Cohesion: 0.19
-Nodes (6): MarkdownSanitizerService, BlogSeeder, DOMDocument, DOMElement, DOMNode, League\CommonMark\CommonMarkConverter
+Cohesion: 0.14
+Nodes (7): MarkdownSanitizerService, ProductImageService, BlogSeeder, DOMDocument, DOMElement, DOMNode, League\CommonMark\CommonMarkConverter
 
 ### Community 90 - "AdminCmsTest.php"
 Cohesion: 0.24
@@ -234,23 +224,23 @@ Nodes (3): Aarav Enterprises — Demo Product Assets Inventory (Nano Banana), As
 Cohesion: 0.36
 Nodes (4): DatabaseSeeder, PageSeoSeeder, Illuminate\Database\Console\Seeds\WithoutModelEvents, Illuminate\Database\Seeder
 
-### Community 100 - "Security Audit & Checklist — Aarav Enterprises"
-Cohesion: 0.33
-Nodes (5): 1. Authentication & Provisioning, 3. Input Validation, XSS & SQL Injection, 4. File Upload Security, 6. Dependency Audit Results (Observed 2026-12-11), Security Audit & Checklist — Aarav Enterprises
+### Community 99 - "PageSeo"
+Cohesion: 0.05
+Nodes (24): PageSeoController, CanonicalRedirectMiddleware, EnsureUserIsAdmin, SecurityHeaders, PageSeo, BlogImageService, Closure, Illuminate\Foundation\Application (+16 more)
 
 ## Knowledge Gaps
 - **147 isolated node(s):** `$schema`, `name`, `type`, `description`, `keywords` (+142 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 365 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **67 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 366 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **62 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Blog` connect `Blog` to `Product`, `SeoService`, `PageSeo`, `Illuminate\Console\Command`, `Illuminate\Database\Eloquent\Model`, `TestCase`, `MarkdownSanitizerService`, `AdminCmsTest.php`, `ProductionHardeningTest`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
-- **Why does `Product` connect `Product` to `ProductCategory`, `ProductImage`, `Illuminate\Support\Str`, `SeoService`, `ProductController`, `Illuminate\Database\Eloquent\Model`, `AdminCmsTest.php`, `DemoProductCatalogueTest`, `StoreProductRequest`?**
+- **Why does `Product` connect `Product` to `ProductCategory`, `PageSeo`, `Illuminate\Support\Str`, `SeoService`, `ProductController`, `Illuminate\Database\Eloquent\Model`, `Illuminate\Database\Eloquent\Relations\HasMany`, `Illuminate\Database\Eloquent\Builder`, `AdminCmsTest.php`?**
   _High betweenness centrality (0.063) - this node is a cross-community bridge._
-- **Why does `User` connect `User` to `Illuminate\Database\Seeder`, `ProductCategory`, `Blog`, `PageSeo`, `Local SEO Playbook — Aarav Enterprises (Rahatani, Pune)`, `Illuminate\Console\Command`, `Illuminate\Database\Eloquent\Model`, `TestCase`, `MarkdownSanitizerService`, `GoogleMapsAndReviewsTest`, `AdminCmsTest.php`, `DemoProductCatalogueTest`, `ProductionHardeningTest`?**
+- **Why does `Blog` connect `Blog` to `PageSeo`, `SeoService`, `SeoTest`, `Illuminate\Console\Command`, `Illuminate\Database\Eloquent\Model`, `TestCase`, `Illuminate\Database\Eloquent\Relations\HasMany`, `MarkdownSanitizerService`, `Illuminate\Database\Eloquent\Builder`, `AdminCmsTest.php`, `ProductionHardeningTest`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
+- **Why does `User` connect `User` to `Illuminate\Database\Seeder`, `ProductCategory`, `Product`, `Blog`, `SeoTest`, `Local SEO Playbook — Aarav Enterprises (Rahatani, Pune)`, `Illuminate\Console\Command`, `Illuminate\Database\Eloquent\Model`, `TestCase`, `Illuminate\Database\Eloquent\Relations\HasMany`, `MarkdownSanitizerService`, `GoogleMapsAndReviewsTest`, `AdminCmsTest.php`, `ProductionHardeningTest`?**
   _High betweenness centrality (0.049) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Product` (e.g. with `.imageUrl()` and `.thumbUrl()`) actually correct?**
   _`Product` has 3 INFERRED edges - model-reasoned connections that need verification._

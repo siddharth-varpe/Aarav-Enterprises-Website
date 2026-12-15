@@ -168,9 +168,9 @@
     "semantic_hash": ""
   },
   "app/Models/Blog.php": {
-    "mtime": 1797015110.4458044,
-    "seen": 1797019437.039386,
-    "ast_hash": "7b5ca18372c1f387b27632d5aaa37cf3",
+    "mtime": 1797245010.900439,
+    "seen": 1797245036.1096387,
+    "ast_hash": "7593e29f2f05a36664d6b0131b898e97",
     "semantic_hash": ""
   },
   "app/Models/BlogCategory.php": {
@@ -492,9 +492,9 @@
     "semantic_hash": ""
   },
   "resources/views/admin/dashboard/index.blade.php": {
-    "mtime": 1797192456.752201,
-    "seen": 1797192541.4684296,
-    "ast_hash": "1195fe8c4511d39f81e0ef0549caae11",
+    "mtime": 1797257216.6513112,
+    "seen": 1797257253.9349327,
+    "ast_hash": "6ae1bc64b4cadae83145510bdffc4bc2",
     "semantic_hash": ""
   },
   "resources/views/admin/product-categories/form.blade.php": {
@@ -672,9 +672,9 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/admin.blade.php": {
-    "mtime": 1797015089.3497834,
-    "seen": 1797019437.0399444,
-    "ast_hash": "4f032e28ca6ae639b5545f21761f6272",
+    "mtime": 1797256737.5006351,
+    "seen": 1797256768.8399515,
+    "ast_hash": "1afd1c1115ac973c7c7f80e34d44c9ec",
     "semantic_hash": ""
   },
   "resources/views/layouts/app.blade.php": {
@@ -1263,6 +1263,42 @@
     "mtime": 1797221170.2238538,
     "seen": 1797221266.2303748,
     "ast_hash": "96eb7df6cfbf953df1507cf388eb34b9",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-clean-drinking-water-tap.webp": {
+    "mtime": 1797244987.4001045,
+    "seen": 1797245036.1098685,
+    "ast_hash": "b67d69f4e5dffce3c867bbe190fd7dff",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-filtration-cartridges-membrane.webp": {
+    "mtime": 1797244987.4001787,
+    "seen": 1797245036.109871,
+    "ast_hash": "5b2dcf35773bd74fa3a5dec5dd20bcb2",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-kitchen-purifier-placement.webp": {
+    "mtime": 1797244987.4002612,
+    "seen": 1797245036.109873,
+    "ast_hash": "9d4d24ed4c20d5437e85328ad7aaed35",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-servicing-inspection.webp": {
+    "mtime": 1797244987.4003174,
+    "seen": 1797245036.1098762,
+    "ast_hash": "a9770b147ca78fa0518f839f38791033",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-troubleshooting-check.webp": {
+    "mtime": 1797244987.400393,
+    "seen": 1797245036.1098788,
+    "ast_hash": "1e0c6474f3d98d4368525444f17c161c",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/undersink-ro-kitchen-cabinet.webp": {
+    "mtime": 1797244987.40046,
+    "seen": 1797245036.1098812,
+    "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
     "semantic_hash": ""
   }
 }
