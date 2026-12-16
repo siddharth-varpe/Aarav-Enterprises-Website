@@ -29,18 +29,37 @@
         </div>
     @endif
 
-    <article class="section section--white">
-        <div class="container container--narrow stack stack--lg">
-            <header class="article-detail__header stack">
-                @if (! empty($article['category']))
-                    <span class="eyebrow">{{ $article['category'] }}</span>
+    @php
+        $wordCount = str_word_count(strip_tags((string) ($article['body'] ?? '')));
+        $readMinutes = max(1, (int) ceil($wordCount / 180));
+        $heroImagePath = ! empty($article['featured_image'])
+            ? $article['featured_image']
+            : 'assets/images/blogs/ro-clean-drinking-water-tap.webp';
+        $heroImageAlt = $article['image_alt'] ?? ($article['title'] ?? 'RO Water Purifier Guide');
+    @endphp
+
+    <section class="blog-article-hero sample-hero">
+        <div class="container sample-hero__grid">
+            <div class="sample-hero__copy">
+                <div class="blog-article-hero__top-bar">
+                    <a href="{{ route('public.blog.index') }}" class="blog-article-hero__back" data-curtain data-curtain-label="Knowledge Centre">
+                        &larr; Articles
+                    </a>
+                    <span class="sample-hero__pill">
+                        <span class="sample-hero__dot" aria-hidden="true"></span>
+                        <span>{{ ! empty($article['category']) ? $article['category'] : 'Knowledge Centre' }}</span>
+                    </span>
+                </div>
+
+                <h1 class="sample-hero__title sample-hero__title--article">{{ $article['title'] }}</h1>
+
+                @if (! empty($article['excerpt']))
+                    <p class="sample-hero__lead">{{ $article['excerpt'] }}</p>
                 @endif
 
-                <h1>{{ $article['title'] }}</h1>
-
-                <div class="article-detail__meta text-small">
+                <div class="blog-article-hero__meta">
                     @if (! empty($article['author']))
-                        <span>By {{ $article['author'] }}</span>
+                        <span>By <strong>{{ $article['author'] }}</strong></span>
                     @endif
                     @if (! empty($article['published_at']))
                         <span>Published <time datetime="{{ $article['published_at'] }}">{{ $article['published_display'] ?? $article['published_at'] }}</time></span>
@@ -49,26 +68,35 @@
                         <span>Updated <time datetime="{{ $article['updated_at'] }}">{{ $article['updated_display'] ?? $article['updated_at'] }}</time></span>
                     @endif
                 </div>
-            </header>
+            </div>
 
-            @if (! empty($article['excerpt']))
-                <p class="text-lead">{{ $article['excerpt'] }}</p>
-            @endif
-
-            @if (! empty($article['featured_image']))
-                <figure class="article-detail__figure curtain-img-box" data-motion="curtain">
-                    <span class="img-veil" aria-hidden="true"></span>
+            <div class="sample-hero__media">
+                <figure class="sample-hero__frame">
                     <img
-                        src="{{ asset($article['featured_image']) }}"
-                        alt="{{ $article['image_alt'] ?? $article['title'] }}"
-                        width="960"
-                        height="540"
-                        decoding="async"
-                        class="media-frame__img"
+                        src="{{ asset($heroImagePath) }}"
+                        sizes="(max-width: 63.99rem) 100vw, 44vw"
+                        alt="{{ $heroImageAlt }}"
+                        width="1280"
+                        height="720"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="sync"
+                        class="sample-hero__img"
                     >
+                    <span class="sample-hero__float-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                        <span>{{ $readMinutes }} min read</span>
+                    </span>
                 </figure>
-            @endif
+            </div>
+        </div>
+    </section>
 
+    <article class="section section--white">
+        <div class="container container--narrow stack stack--lg">
             <div class="article-detail__body stack">
                 {!! $article['body'] ?? '' !!}
             </div>

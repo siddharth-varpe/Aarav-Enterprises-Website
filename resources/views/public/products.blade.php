@@ -4,14 +4,41 @@
     :seo="$seo ?? null"
     :schema-graph="$schemaGraph ?? null"
 >
-    {{-- SECTION 1: COMPACT E-COMMERCE SHOWROOM HEADER (~140px desktop) --}}
-    <section class="catalogue-header">
-        <div class="container">
-            <div class="catalogue-header__copy">
-                <h1 class="catalogue-header__title">RO Water Purifiers</h1>
-                <p class="catalogue-header__lead">
-                    Explore domestic RO water purifier options from Aarav Enterprises in Rahatani, Pune, or enquire directly about available products and pricing.
+    {{-- SECTION 1: SAMPLE-INSPIRED CLEAN LIGHT HERO (SINGLE PRODUCT IMAGE) --}}
+    <section class="catalogue-header sample-hero">
+        <div class="container sample-hero__grid">
+            <div class="sample-hero__copy">
+                <span class="sample-hero__pill">
+                    <span class="sample-hero__dot" aria-hidden="true"></span>
+                    <span>Our Products</span>
+                </span>
+                <h1 class="sample-hero__title">RO <span class="sample-hero__accent">Purifiers.</span><span class="sr-only"> RO Water Purifiers</span></h1>
+                <p class="sample-hero__lead">
+                    Browse domestic RO water purifier models below and send a direct WhatsApp or phone enquiry for pricing and availability.
                 </p>
+            </div>
+
+            <div class="sample-hero__media">
+                <figure class="sample-hero__frame">
+                    <img
+                        src="{{ asset('assets/images/products/domestic-ro-water-purifier.webp') }}"
+                        srcset="{{ asset('assets/images/products/domestic-ro-water-purifier-640.webp') }} 640w, {{ asset('assets/images/products/domestic-ro-water-purifier.webp') }} 1152w"
+                        sizes="(max-width: 63.99rem) 100vw, 44vw"
+                        alt="Wall-mounted white domestic RO water purifier with blue accent trim and glass carafe in a clean kitchen"
+                        width="1152"
+                        height="864"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="sync"
+                        class="sample-hero__img"
+                    >
+                    <span class="sample-hero__float-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                        </svg>
+                        <span>Domestic RO Purifiers</span>
+                    </span>
+                </figure>
             </div>
         </div>
     </section>

@@ -684,21 +684,21 @@
     "semantic_hash": ""
   },
   "resources/views/public/about.blade.php": {
-    "mtime": 1797448832.6189153,
-    "seen": 1797449093.7823353,
-    "ast_hash": "8eff178dbca261f43de38ea08ee240df",
+    "mtime": 1797452946.6455004,
+    "seen": 1797453065.9977918,
+    "ast_hash": "2e690b907b73af75fa7a956b1fd54f0c",
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
-    "mtime": 1797448832.7709157,
-    "seen": 1797449093.7823415,
-    "ast_hash": "d7675820186f6a19d8d36348a1850fb0",
+    "mtime": 1797452946.8474998,
+    "seen": 1797453065.997793,
+    "ast_hash": "340142e04eaf3f230547bf7121ae57ee",
     "semantic_hash": ""
   },
   "resources/views/public/blog/show.blade.php": {
-    "mtime": 1797448832.8319159,
-    "seen": 1797449093.7823448,
-    "ast_hash": "462ac5c0861105ec7d53f18573142e6a",
+    "mtime": 1797452817.6423829,
+    "seen": 1797453065.9977944,
+    "ast_hash": "fd768b26d96ef865c51adeefddcfda4e",
     "semantic_hash": ""
   },
   "resources/views/public/home.blade.php": {
@@ -708,15 +708,15 @@
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797448832.6819155,
-    "seen": 1797449093.7823558,
-    "ast_hash": "fef059309f93168aa3ae7b2c04207c02",
+    "mtime": 1797452946.7235003,
+    "seen": 1797453065.9977965,
+    "ast_hash": "5cc9ad596b5eb206657fee2c26fd43cd",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
-    "mtime": 1797448832.7279155,
-    "seen": 1797449093.7823586,
-    "ast_hash": "8715802763577efb2ff35ca23437d3dd",
+    "mtime": 1797452946.7965,
+    "seen": 1797453065.9977977,
+    "ast_hash": "e177d855d50671fcf29ee04667fc3b80",
     "semantic_hash": ""
   },
   "routes/console.php": {
@@ -1302,9 +1302,9 @@
     "semantic_hash": ""
   },
   "resources/js/motionEngine.js": {
-    "mtime": 1797450025.4661493,
-    "seen": 1797450093.8715684,
-    "ast_hash": "e69ef66aad2d23b4b4ea9259bfafa6d4",
+    "mtime": 1797452869.8464832,
+    "seen": 1797453065.9977465,
+    "ast_hash": "51c233c362f799bbe7444003cab735ee",
     "semantic_hash": ""
   },
   "animations.md": {

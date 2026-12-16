@@ -4,32 +4,41 @@
     :seo="$seo ?? null"
     :schema-graph="$schemaGraph ?? null"
 >
-    {{-- SECTION 1: LIGHT EDITORIAL BRAND OPENING --}}
-    <section class="about-editorial-hero section section--white">
-        <div class="container about-editorial-hero__grid">
-            <div class="about-editorial-hero__copy stack stack--lg">
-                <div class="stack stack--sm">
-                    <h1 class="about-editorial-hero__heading">About Aarav Enterprises</h1>
-                    <p class="about-editorial-hero__title">
-                        Local RO Solutions.
-                        <span class="about-editorial-hero__accent">Personal Service.</span>
-                    </p>
-                </div>
-
-                <p class="text-lead">
-                    Aarav Enterprises is an RO water purifier sales and services business located in Rahatani, Pune, Maharashtra. We assist customers directly with product enquiries as well as repair and servicing enquiries.
+    {{-- SECTION 1: SAMPLE-INSPIRED CLEAN LIGHT HERO --}}
+    <section class="about-editorial-hero sample-hero">
+        <div class="container sample-hero__grid">
+            <div class="sample-hero__copy">
+                <span class="sample-hero__pill">
+                    <span class="sample-hero__dot" aria-hidden="true"></span>
+                    <span>About Us</span>
+                </span>
+                <h1 class="sample-hero__title">About <span class="sample-hero__accent">Us.</span><span class="sr-only"> About Aarav Enterprises</span></h1>
+                <p class="sample-hero__lead">
+                    RO water purifier sales and servicing in Rahatani, Pune, with direct personal assistance for product and repair enquiries.
                 </p>
+            </div>
 
-                <dl class="about-editorial-hero__ledger">
-                    <div class="about-editorial-hero__datum">
-                        <dt>Operations</dt>
-                        <dd>{{ $business['category'] }}</dd>
-                    </div>
-                    <div class="about-editorial-hero__datum">
-                        <dt>Locality</dt>
-                        <dd>{{ $business['address']['line_2'] }}, {{ $business['address']['city'] }} {{ $business['address']['postal_code'] }}</dd>
-                    </div>
-                </dl>
+            <div class="sample-hero__media">
+                <figure class="sample-hero__frame">
+                    <img
+                        src="{{ asset('assets/images/blogs/ro-kitchen-purifier-placement.webp') }}"
+                        sizes="(max-width: 63.99rem) 100vw, 44vw"
+                        alt="Wall-mounted white domestic RO water purifier neatly installed above a modern kitchen counter"
+                        width="1280"
+                        height="720"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="sync"
+                        class="sample-hero__img"
+                    >
+                    <span class="sample-hero__float-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Rahatani, Pune 411017</span>
+                    </span>
+                </figure>
             </div>
         </div>
     </section>

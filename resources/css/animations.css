@@ -9,6 +9,7 @@
    -------------------------------------------------------------------------- */
 .catalogue-stage,
 .blog-editorial-hero,
+.blog-article-hero,
 .about-editorial-hero,
 .catalogue-header,
 .services-hero {
@@ -23,7 +24,8 @@
     .services-hero,
     .about-editorial-hero,
     .catalogue-header,
-    .blog-editorial-hero {
+    .blog-editorial-hero,
+    .blog-article-hero {
         position: sticky;
         top: var(--header-height, 60px);
         z-index: 1;
@@ -35,7 +37,8 @@
     .services-hero__media,
     .about-editorial-hero > .container,
     .catalogue-header > .container,
-    .blog-editorial-hero > .container {
+    .blog-editorial-hero > .container,
+    .blog-article-hero > .container {
         will-change: transform, opacity;
         transform-origin: center top;
     }
@@ -46,6 +49,7 @@
 #main-content > .about-editorial-hero ~ *,
 #main-content > .catalogue-header ~ *,
 #main-content > .blog-editorial-hero ~ *,
+#main-content > .blog-article-hero ~ *,
 .site-footer {
     position: relative;
     z-index: 2;
@@ -273,7 +277,8 @@ html.curtain-preload-cover .curtain-overlay {
 
 @media (prefers-reduced-motion: no-preference) {
     .hero-stage__bg-img,
-    .services-hero__img {
+    .services-hero__img,
+    .page-hero__img {
         animation: heroKenBurns 8.5s ease-out both;
     }
 }

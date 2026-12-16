@@ -4,48 +4,49 @@
     :seo="$seo ?? null"
     :schema-graph="$schemaGraph ?? null"
 >
-    {{-- LIGHT EDITORIAL MAGAZINE MASTHEAD --}}
-    <section class="blog-editorial-hero section--white">
-        <div class="container blog-editorial-hero__inner">
-            <div class="blog-editorial-hero__header">
-                <div class="stack stack--sm">
-                    <h1 class="blog-editorial-hero__title">RO Water Purification, Explained.</h1>
-                    <p class="text-lead blog-editorial-hero__lead">
-                        Practical guides on RO water purifier maintenance, common troubleshooting topics, and choosing a suitable domestic purifier.
-                    </p>
-                </div>
+    {{-- SAMPLE-INSPIRED CLEAN LIGHT HERO --}}
+    <section class="blog-editorial-hero sample-hero">
+        <div class="container sample-hero__grid">
+            <div class="sample-hero__copy">
+                <span class="sample-hero__pill">
+                    <span class="sample-hero__dot" aria-hidden="true"></span>
+                    <span>Knowledge Centre</span>
+                </span>
+                <h1 class="sample-hero__title">Knowledge <span class="sample-hero__accent">Centre.</span><span class="sr-only"> RO Water Purification, Explained.</span></h1>
+                <p class="sample-hero__lead">
+                    Practical guides on RO water purifier maintenance, common troubleshooting topics, and choosing a suitable domestic unit.
+                </p>
+            </div>
 
-                <div class="blog-editorial-hero__actions">
-                    <form method="GET" action="{{ route('public.blog.index') }}" class="blog-search-form" role="search" aria-label="Search Knowledge Centre Articles">
-                        @if (! empty($activeCategory))
-                            <input type="hidden" name="category" value="{{ $activeCategory->slug }}">
-                        @endif
-                        <label for="blog-search-input" class="sr-only">Search articles</label>
-                        <input
-                            id="blog-search-input"
-                            type="search"
-                            name="q"
-                            value="{{ $searchQuery ?? '' }}"
-                            placeholder="Search guides & topics..."
-                            maxlength="120"
-                            class="form-control"
-                        >
-                        <button type="submit" class="btn btn--primary btn--sm">Search</button>
-                    </form>
-
-                    <div class="cluster">
-                        <a href="{{ route('public.products') }}" class="text-small" data-curtain data-curtain-label="RO Water Purifiers"><strong>Explore RO Products &rarr;</strong></a>
-                        <a href="{{ route('public.services') }}" class="text-small" data-curtain data-curtain-label="Repair & Services"><strong>Service Enquiries &rarr;</strong></a>
-                    </div>
-                </div>
+            <div class="sample-hero__media">
+                <figure class="sample-hero__frame">
+                    <img
+                        src="{{ asset('assets/images/blogs/ro-clean-drinking-water-tap.webp') }}"
+                        sizes="(max-width: 63.99rem) 100vw, 44vw"
+                        alt="Clear purified RO drinking water pouring from a stainless tap into a clean glass tumbler"
+                        width="1280"
+                        height="720"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="sync"
+                        class="sample-hero__img"
+                    >
+                    <span class="sample-hero__float-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                        </svg>
+                        <span>RO Care &amp; Buying Guides</span>
+                    </span>
+                </figure>
             </div>
         </div>
     </section>
 
     {{-- FEATURED EDITORIAL & ARTICLE LISTING AREA --}}
     <x-section surface="ice">
-        @if (count($categories) > 0 || ! empty($searchQuery))
-            <div class="blog-filterbar" style="margin-bottom: var(--space-6);">
+        <div class="blog-filterbar" style="margin-bottom: var(--space-6);">
+            <div class="blog-filterbar__row">
                 @if (count($categories) > 0)
                     <nav class="catalogue-categories" aria-label="Blog Categories">
                         <a
@@ -72,6 +73,24 @@
                     </nav>
                 @endif
 
+                <form method="GET" action="{{ route('public.blog.index') }}" class="blog-search-form" role="search" aria-label="Search Knowledge Centre Articles">
+                    @if (! empty($activeCategory))
+                        <input type="hidden" name="category" value="{{ $activeCategory->slug }}">
+                    @endif
+                    <label for="blog-search-input" class="sr-only">Search articles</label>
+                    <input
+                        id="blog-search-input"
+                        type="search"
+                        name="q"
+                        value="{{ $searchQuery ?? '' }}"
+                        placeholder="Search guides & topics..."
+                        maxlength="120"
+                        class="form-control"
+                    >
+                    <button type="submit" class="btn btn--primary btn--sm">Search</button>
+                </form>
+            </div>
+
                 @if (! empty($searchQuery) || ! empty($activeCategory))
                     <div class="cluster" style="margin-top: var(--space-3);">
                         <span class="text-small">
@@ -86,7 +105,6 @@
                     </div>
                 @endif
             </div>
-        @endif
 
         @if ($featuredArticle || count($articles) > 0)
             <div class="stack stack--lg">

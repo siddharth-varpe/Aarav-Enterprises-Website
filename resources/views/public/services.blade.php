@@ -4,59 +4,41 @@
     :seo="$seo ?? null"
     :schema-graph="$schemaGraph ?? null"
 >
-    {{-- SECTION 1: PHOTOGRAPHY-LED IMMERSIVE SERVICE HERO --}}
-    <section class="services-hero surface-dark">
-        <div class="services-hero__media">
-            <img
-                src="{{ asset('assets/images/services/ro-purifier-repair-technician.webp') }}"
-                srcset="{{ asset('assets/images/services/ro-purifier-repair-technician-640.webp') }} 640w, {{ asset('assets/images/services/ro-purifier-repair-technician.webp') }} 1152w"
-                sizes="100vw"
-                alt="Technician inspecting internal tubing and booster assembly inside an open wall-mounted domestic RO water purifier"
-                width="1152"
-                height="864"
-                loading="eager"
-                fetchpriority="high"
-                decoding="sync"
-                class="services-hero__img"
-            >
-        </div>
-        <div class="services-hero__scrim" aria-hidden="true"></div>
-
-        <div class="container services-hero__container">
-            <div class="services-hero__panel stack stack--lg">
-                <div class="stack stack--sm">
-                    <span class="eyebrow services-hero__eyebrow">Technical Care &bull; Rahatani, Pune</span>
-                    <h1 class="services-hero__title">RO Water Purifier Repair &amp; Services</h1>
-                </div>
-
-                <p class="text-lead services-hero__lead">
-                    Aarav Enterprises handles RO water purifier repair and general servicing enquiries in Rahatani, Pune. Share your purifier symptom or servicing requirement directly to discuss arrangements.
+    {{-- SECTION 1: SAMPLE-INSPIRED CLEAN LIGHT HERO --}}
+    <section class="services-hero sample-hero">
+        <div class="container sample-hero__grid">
+            <div class="sample-hero__copy">
+                <span class="sample-hero__pill">
+                    <span class="sample-hero__dot" aria-hidden="true"></span>
+                    <span>Our Services</span>
+                </span>
+                <h1 class="sample-hero__title">Our <span class="sample-hero__accent">Services.</span><span class="sr-only"> RO Water Purifier Repair &amp; Services</span></h1>
+                <p class="sample-hero__lead">
+                    Select a service below and share your purifier details to prepare a direct WhatsApp enquiry.
                 </p>
+            </div>
 
-                <div class="contact-actions services-hero__actions">
-                    <x-contact-action
-                        channel="whatsapp"
-                        label="Request Service Information"
-                        message="Hello Aarav Enterprises, I would like to request information regarding RO water purifier repair or servicing."
-                    />
-                    <x-contact-action
-                        channel="phone"
-                        label="Call Now"
-                        aria-label="Call Aarav Enterprises"
-                        title="Call Now"
-                    />
-                </div>
-
-                <dl class="services-hero__scope">
-                    <div>
-                        <dt>01 / Repair</dt>
-                        <dd>Purifier fault diagnosis &amp; repair enquiries</dd>
-                    </div>
-                    <div>
-                        <dt>02 / Servicing</dt>
-                        <dd>Periodic domestic RO servicing enquiries</dd>
-                    </div>
-                </dl>
+            <div class="sample-hero__media">
+                <figure class="sample-hero__frame">
+                    <img
+                        src="{{ asset('assets/images/services/ro-purifier-repair-technician.webp') }}"
+                        srcset="{{ asset('assets/images/services/ro-purifier-repair-technician-640.webp') }} 640w, {{ asset('assets/images/services/ro-purifier-repair-technician.webp') }} 1152w"
+                        sizes="(max-width: 63.99rem) 100vw, 44vw"
+                        alt="Technician inspecting internal tubing and booster assembly inside an open wall-mounted domestic RO water purifier"
+                        width="1152"
+                        height="864"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="sync"
+                        class="sample-hero__img"
+                    >
+                    <span class="sample-hero__float-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                        <span>RO Repair &amp; Servicing</span>
+                    </span>
+                </figure>
             </div>
         </div>
     </section>

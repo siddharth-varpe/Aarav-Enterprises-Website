@@ -315,10 +315,7 @@ export function initHeroEntrance(prefersReducedMotion) {
 
     const heroGroups = [
         '.hero-stage__eyebrow, .hero-stage__title, .hero-stage__lead, .hero-stage__actions, .hero-stage__metrics',
-        '.about-editorial-hero__copy > *',
-        '.catalogue-header__copy > *',
-        '.services-hero__panel > *',
-        '.blog-editorial-hero__header > *',
+        '.sample-hero__copy > *, .sample-hero__media',
     ];
 
     heroGroups.forEach((selector) => {
@@ -344,6 +341,7 @@ export function initHeroScrollHide(prefersReducedMotion) {
         '.about-editorial-hero',
         '.catalogue-header',
         '.blog-editorial-hero',
+        '.blog-article-hero',
     ];
 
     heroSelectors.forEach((selector) => {
@@ -352,7 +350,7 @@ export function initHeroScrollHide(prefersReducedMotion) {
         if (!hero || !nextSection) return;
 
         const innerTargets = hero.querySelectorAll(
-            '.hero-stage__container, .hero-stage__media, .services-hero__container, .services-hero__media, .about-editorial-hero > .container, .catalogue-header > .container, .blog-editorial-hero > .container'
+            '.hero-stage__container, .hero-stage__media, .sample-hero > .container'
         );
         if (innerTargets.length === 0) return;
 

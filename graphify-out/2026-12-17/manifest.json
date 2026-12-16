@@ -678,27 +678,27 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/app.blade.php": {
-    "mtime": 1797448956.831149,
-    "seen": 1797449093.782329,
-    "ast_hash": "19b0719c1112405bf13c9ad0f8ed5fc6",
+    "mtime": 1797450025.3431492,
+    "seen": 1797450093.8716419,
+    "ast_hash": "3680ddcf8b42e327d0cbdbe2d4a7622c",
     "semantic_hash": ""
   },
   "resources/views/public/about.blade.php": {
-    "mtime": 1797448832.6189153,
-    "seen": 1797449093.7823353,
-    "ast_hash": "8eff178dbca261f43de38ea08ee240df",
+    "mtime": 1797451540.6979463,
+    "seen": 1797451768.674033,
+    "ast_hash": "2cd218232d47d216ed45770919719bff",
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
-    "mtime": 1797448832.7709157,
-    "seen": 1797449093.7823415,
-    "ast_hash": "d7675820186f6a19d8d36348a1850fb0",
+    "mtime": 1797451540.8399465,
+    "seen": 1797451768.6740358,
+    "ast_hash": "cc89db4c9ea927ae95bae85e0933697b",
     "semantic_hash": ""
   },
   "resources/views/public/blog/show.blade.php": {
-    "mtime": 1797448832.8319159,
-    "seen": 1797449093.7823448,
-    "ast_hash": "462ac5c0861105ec7d53f18573142e6a",
+    "mtime": 1797451652.000153,
+    "seen": 1797451768.674039,
+    "ast_hash": "b98d17b465246957914f3f7c6d9b7fbd",
     "semantic_hash": ""
   },
   "resources/views/public/home.blade.php": {
@@ -708,15 +708,15 @@
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797448832.6819155,
-    "seen": 1797449093.7823558,
-    "ast_hash": "fef059309f93168aa3ae7b2c04207c02",
+    "mtime": 1797451540.7309463,
+    "seen": 1797451768.6740453,
+    "ast_hash": "1a249ec4a94dc4116577b4865b76fc4b",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
-    "mtime": 1797448832.7279155,
-    "seen": 1797449093.7823586,
-    "ast_hash": "8715802763577efb2ff35ca23437d3dd",
+    "mtime": 1797451540.7629464,
+    "seen": 1797451768.6740487,
+    "ast_hash": "b7cd3392b3f4d0b0114000e517c14c3f",
     "semantic_hash": ""
   },
   "routes/console.php": {
@@ -1302,9 +1302,9 @@
     "semantic_hash": ""
   },
   "resources/js/motionEngine.js": {
-    "mtime": 1797449854.3508356,
-    "seen": 1797449899.875481,
-    "ast_hash": "ed39d7ec968621dabbcc983d5acf35eb",
+    "mtime": 1797451652.4461539,
+    "seen": 1797451768.6739044,
+    "ast_hash": "5d8d2312b6b357ce20654f06a6cb899c",
     "semantic_hash": ""
   },
   "animations.md": {
