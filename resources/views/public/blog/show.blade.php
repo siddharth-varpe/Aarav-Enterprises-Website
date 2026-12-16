@@ -56,7 +56,8 @@
             @endif
 
             @if (! empty($article['featured_image']))
-                <figure class="article-detail__figure">
+                <figure class="article-detail__figure curtain-img-box" data-motion="curtain">
+                    <span class="img-veil" aria-hidden="true"></span>
                     <img
                         src="{{ asset($article['featured_image']) }}"
                         alt="{{ $article['image_alt'] ?? $article['title'] }}"
@@ -72,7 +73,7 @@
                 {!! $article['body'] ?? '' !!}
             </div>
 
-            <footer class="article-detail__footer card card--ice">
+            <footer class="article-detail__footer card card--ice tilt-card" data-motion="converge-bottom">
                 <div class="stack stack--sm">
                     <span class="eyebrow">Need Assistance?</span>
                     <h3>Enquire With Aarav Enterprises</h3>
@@ -87,8 +88,8 @@
                         message="Hello Aarav Enterprises, I read your article and would like to enquire."
                     />
                     <x-contact-action channel="phone" label="Call Now" />
-                    <x-button-secondary :href="route('public.products')">RO Products</x-button-secondary>
-                    <x-button-secondary :href="route('public.services')">RO Services</x-button-secondary>
+                    <x-button-secondary :href="route('public.products')" data-curtain data-curtain-label="RO Water Purifiers">RO Products</x-button-secondary>
+                    <x-button-secondary :href="route('public.services')" data-curtain data-curtain-label="Repair & Services">RO Services</x-button-secondary>
                 </div>
             </footer>
         </div>
@@ -100,9 +101,12 @@
             eyebrow="Continue Reading"
             heading="Related Articles"
         >
+            @php
+                $relMotions = ['converge-bl', 'converge-bottom', 'converge-br'];
+            @endphp
             <div class="grid grid--3">
                 @foreach ($relatedArticles as $related)
-                    <x-article-card :article="$related" />
+                    <x-article-card :article="$related" :data-motion="$relMotions[$loop->index % count($relMotions)]" />
                 @endforeach
             </div>
         </x-section>

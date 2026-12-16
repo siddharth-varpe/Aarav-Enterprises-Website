@@ -34,8 +34,8 @@
                     </form>
 
                     <div class="cluster">
-                        <a href="{{ route('public.products') }}" class="text-small"><strong>Explore RO Products &rarr;</strong></a>
-                        <a href="{{ route('public.services') }}" class="text-small"><strong>Service Enquiries &rarr;</strong></a>
+                        <a href="{{ route('public.products') }}" class="text-small" data-curtain data-curtain-label="RO Water Purifiers"><strong>Explore RO Products &rarr;</strong></a>
+                        <a href="{{ route('public.services') }}" class="text-small" data-curtain data-curtain-label="Repair & Services"><strong>Service Enquiries &rarr;</strong></a>
                     </div>
                 </div>
             </div>
@@ -91,8 +91,9 @@
         @if ($featuredArticle || count($articles) > 0)
             <div class="stack stack--lg">
                 @if ($featuredArticle)
-                    <article class="magazine-lead">
-                        <div class="magazine-lead__media">
+                    <article class="magazine-lead reflect-card">
+                        <div class="magazine-lead__media curtain-img-box" data-motion="curtain">
+                            <span class="img-veil" aria-hidden="true"></span>
                             @if (! empty($featuredArticle['featured_image']))
                                 <img
                                     src="{{ asset($featuredArticle['featured_image']) }}"
@@ -111,7 +112,7 @@
                             @endif
                         </div>
 
-                        <div class="magazine-lead__body stack">
+                        <div class="magazine-lead__body stack" data-motion="slide-right">
                             <div class="cluster">
                                 <span class="product-tag product-tag--featured">Featured Article</span>
                                 @if (! empty($featuredArticle['category']))
@@ -120,7 +121,7 @@
                             </div>
 
                             <h2 class="magazine-lead__title">
-                                <a href="{{ route('public.blog.show', ['slug' => $featuredArticle['slug']]) }}">
+                                <a href="{{ route('public.blog.show', ['slug' => $featuredArticle['slug']]) }}" data-curtain data-curtain-label="Knowledge Centre">
                                     {{ $featuredArticle['title'] }}
                                 </a>
                             </h2>
@@ -135,7 +136,7 @@
                                         Published {{ $featuredArticle['published_at'] }}
                                     </time>
                                 @endif
-                                <x-button-primary :href="route('public.blog.show', ['slug' => $featuredArticle['slug']])" size="sm">
+                                <x-button-primary :href="route('public.blog.show', ['slug' => $featuredArticle['slug']])" size="sm" data-curtain data-curtain-label="Knowledge Centre">
                                     Read Article
                                 </x-button-primary>
                             </div>
@@ -144,9 +145,12 @@
                 @endif
 
                 @if (count($articles) > 0)
+                    @php
+                        $blogMotions = ['converge-bl', 'converge-bottom', 'converge-br'];
+                    @endphp
                     <div class="grid blog-article-grid">
                         @foreach ($articles as $article)
-                            <x-article-card :article="$article" />
+                            <x-article-card :article="$article" :data-motion="$blogMotions[$loop->index % count($blogMotions)]" />
                         @endforeach
                     </div>
                 @endif
@@ -204,7 +208,7 @@
 
     {{-- CONTACT CTA --}}
     <x-section surface="navy">
-        <div class="cta-banner">
+        <div class="cta-banner" data-motion="unfold-3d">
             <div class="stack">
                 <span class="eyebrow">Direct Assistance</span>
                 <h2>Have a Question Right Now?</h2>

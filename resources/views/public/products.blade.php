@@ -90,15 +90,19 @@
 
                 {{-- Product Grid --}}
                 @if ($products->count() > 0)
+                    @php
+                        $productMotions = ['converge-bl', 'converge-bottom', 'converge-br', 'fan-up'];
+                    @endphp
                     <div class="product-grid">
                         @foreach ($products as $product)
                             @php
                                 $pricing = $product->resolvedPricing();
                                 $gallery = $product->galleryItems();
                                 $modalTplId = 'product-modal-' . $product->slug;
+                                $productMotion = $productMotions[$loop->index % count($productMotions)];
                             @endphp
 
-                            <article class="product-card {{ $product->is_featured ? 'product-card--featured' : '' }}" id="product-{{ $product->slug }}">
+                            <article class="product-card {{ $product->is_featured ? 'product-card--featured' : '' }}" id="product-{{ $product->slug }}" data-motion="{{ $productMotion }}">
                                 <div class="product-card__media">
                                     @if ($product->mainThumbUrl())
                                         <img
@@ -388,11 +392,11 @@
     {{-- SECTION 3: PRODUCT ENQUIRY --}}
     <x-section surface="ice">
         <div class="editorial-split">
-            <div class="stack stack--sm">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Product Enquiries</span>
                 <h2>How to Check Product Availability</h2>
             </div>
-            <div class="stack">
+            <div class="stack" data-motion="slide-right">
                 <p class="text-body">
                     Every household or workplace has different space and usage preferences. Contact Aarav Enterprises on WhatsApp, telephone, or email ({{ config('business.contact.email') }}) to check which RO water purifier options are available and discuss what suits your setting.
                 </p>
@@ -402,7 +406,7 @@
                         label="Enquire"
                         message="Hello Aarav Enterprises, I am looking to buy an RO water purifier and would like to know available options."
                     />
-                    <x-button-secondary :href="route('public.blog.index')">Read Buying Guides</x-button-secondary>
+                    <x-button-secondary :href="route('public.blog.index')" data-curtain data-curtain-label="Knowledge Centre">Read Buying Guides</x-button-secondary>
                 </div>
             </div>
         </div>
@@ -415,22 +419,22 @@
         heading="Product Selection Guidance"
     >
         @if ($selectionGuidance)
-            <div class="stack">
+            <div class="stack" data-motion="fan-up">
                 <p class="text-body">{{ $selectionGuidance }}</p>
             </div>
         @else
             <div class="grid grid--3">
-                <x-card eyebrow="01 / Usage Context" title="Share Your Setting">
+                <x-card eyebrow="01 / Usage Context" title="Share Your Setting" class="tilt-card" data-motion="converge-bl">
                     <p class="text-body">
                         Let us know whether the purifier is needed for a home kitchen or another premises when you call or message.
                     </p>
                 </x-card>
-                <x-card eyebrow="02 / Space & Placement" title="Mention Placement Preferences">
+                <x-card eyebrow="02 / Space & Placement" title="Mention Placement Preferences" class="tilt-card" data-motion="converge-bottom">
                     <p class="text-body">
                         Discuss your preferred placement area so available RO purifier formats can be explained clearly.
                     </p>
                 </x-card>
-                <x-card eyebrow="03 / Verified Options" title="Confirm Details Directly">
+                <x-card eyebrow="03 / Verified Options" title="Confirm Details Directly" class="tilt-card" data-motion="converge-br">
                     <p class="text-body">
                         Owner-approved buying guidance and model comparisons will be added to this section once confirmed.
                     </p>
@@ -442,7 +446,7 @@
     {{-- SECTION 5: FAQ --}}
     <x-section surface="ice">
         <div class="faq-layout">
-            <div class="stack stack--sm">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Product Questions</span>
                 <h2>Product Enquiry FAQs</h2>
                 <p class="text-body">
@@ -450,13 +454,15 @@
                 </p>
             </div>
 
-            <x-faq-list :items="$faqs" />
+            <div data-motion="fan-up">
+                <x-faq-list :items="$faqs" />
+            </div>
         </div>
     </x-section>
 
     {{-- SECTION 6: FINAL CTA --}}
     <x-section surface="navy-secondary" spacing="spacious">
-        <div class="cta-banner">
+        <div class="cta-banner" data-motion="unfold-3d">
             <div class="stack">
                 <span class="eyebrow">Direct Product Enquiry</span>
                 <h2>Ready to Enquire About an RO Water Purifier?</h2>

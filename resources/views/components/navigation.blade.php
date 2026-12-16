@@ -13,7 +13,8 @@
 @endphp
 
 <nav id="primary-navigation" class="site-nav" aria-label="Primary Navigation" data-nav-menu>
-    <ul class="site-nav__list">
+    <ul class="site-nav__list" id="desktop-nav">
+        <li id="nav-hover-pill" class="nav-hover-pill" aria-hidden="true"></li>
         @foreach ($navItems as $item)
             @php
                 $routeExists = isset($item['route']) && \Illuminate\Support\Facades\Route::has($item['route']);
@@ -25,6 +26,8 @@
                     <a
                         href="{{ $href }}"
                         class="site-nav__link"
+                        data-curtain
+                        data-curtain-label="{{ $item['label'] }}"
                         @if ($isCurrent) aria-current="page" @endif
                     >
                         {{ $item['label'] }}

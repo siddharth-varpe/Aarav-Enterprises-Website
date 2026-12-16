@@ -85,7 +85,7 @@
                     data-reviews-track
                 >
                     @foreach ($displayedReviews as $review)
-                        <article class="review-card">
+                        <article class="review-card reflect-card">
                             <header class="review-card__header">
                                 <div class="review-card__author">
                                     @if (! empty($review['author_photo_url']))

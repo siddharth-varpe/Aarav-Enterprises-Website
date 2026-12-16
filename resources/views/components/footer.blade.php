@@ -22,6 +22,8 @@
                     :href="$homeUrl"
                     surface="dark"
                     :aria-label="$businessName . ' - Home'"
+                    data-curtain
+                    data-curtain-label="Home"
                 />
 
                 <address class="text-small site-footer__address">
@@ -37,7 +39,7 @@
                     @foreach ($footerLinks as $link)
                         <li>
                             @if (\Illuminate\Support\Facades\Route::has($link['route']))
-                                <a href="{{ route($link['route']) }}" class="site-footer__link">{{ $link['label'] }}</a>
+                                <a href="{{ route($link['route']) }}" class="site-footer__link" data-curtain data-curtain-label="{{ $link['label'] }}">{{ $link['label'] }}</a>
                             @else
                                 <span class="site-footer__link">{{ $link['label'] }}</span>
                             @endif

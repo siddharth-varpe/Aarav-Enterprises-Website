@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1797007937.7006793,
-    "seen": 1797019437.0396998,
-    "ast_hash": "075d78ae3b9cd0f85ffa56b8c2d27378",
+    "mtime": 1797448600.6984754,
+    "seen": 1797449093.7821262,
+    "ast_hash": "6f0e8b4c92875f0942bb1997b389b0ea",
     "semantic_hash": ""
   },
   "public/index.php": {
@@ -468,9 +468,9 @@
     "semantic_hash": ""
   },
   "resources/js/app.js": {
-    "mtime": 1797223634.1453967,
-    "seen": 1797223649.7554054,
-    "ast_hash": "0408776cc1fe32a1c65a65b8a5e55d2e",
+    "mtime": 1797449476.2901266,
+    "seen": 1797449582.760157,
+    "ast_hash": "1c2adc3532807e591a53bfeb40491a5a",
     "semantic_hash": ""
   },
   "resources/views/admin/auth/login.blade.php": {
@@ -504,8 +504,8 @@
     "semantic_hash": ""
   },
   "resources/views/admin/product-categories/index.blade.php": {
-    "mtime": 1797314848.9879487,
-    "seen": 1797314913.2865996,
+    "mtime": 1797314941.5988722,
+    "seen": 1797449093.7821624,
     "ast_hash": "e384b3fe1a493caa548531600c6d4d57",
     "semantic_hash": ""
   },
@@ -540,9 +540,9 @@
     "semantic_hash": ""
   },
   "resources/views/components/article-card.blade.php": {
-    "mtime": 1797008711.7722037,
-    "seen": 1797019437.0398016,
-    "ast_hash": "60717ad923c9777548691742e2ac6db4",
+    "mtime": 1797448739.7757401,
+    "seen": 1797449093.7821822,
+    "ast_hash": "e2b91a83ae006eaf84ab01109ea3215d",
     "semantic_hash": ""
   },
   "resources/views/components/brand-lockup.blade.php": {
@@ -594,9 +594,9 @@
     "semantic_hash": ""
   },
   "resources/views/components/footer.blade.php": {
-    "mtime": 1797192415.108207,
-    "seen": 1797192541.4684854,
-    "ast_hash": "6f8505f2afe7001d973f4e8112a77820",
+    "mtime": 1797448739.74674,
+    "seen": 1797449093.7822278,
+    "ast_hash": "2721beb1a5b3c833dc6129360bd72133",
     "semantic_hash": ""
   },
   "resources/views/components/form-input.blade.php": {
@@ -612,15 +612,15 @@
     "semantic_hash": ""
   },
   "resources/views/components/google-reviews-content.blade.php": {
-    "mtime": 1797190407.8367686,
-    "seen": 1797190467.3985221,
-    "ast_hash": "5aaeb6390800061e649e11c0ac696dc6",
+    "mtime": 1797448832.914916,
+    "seen": 1797449093.7822428,
+    "ast_hash": "d64b105ff695317a711c74eb9efaa8e3",
     "semantic_hash": ""
   },
   "resources/views/components/header.blade.php": {
-    "mtime": 1797192415.188207,
-    "seen": 1797192541.4684982,
-    "ast_hash": "41d436c18f8e441de11bdd5b202a47a4",
+    "mtime": 1797448739.7167401,
+    "seen": 1797449093.7822468,
+    "ast_hash": "0f3d695cf0490bef05509eaa099bdb96",
     "semantic_hash": ""
   },
   "resources/views/components/location-block.blade.php": {
@@ -636,9 +636,9 @@
     "semantic_hash": ""
   },
   "resources/views/components/navigation.blade.php": {
-    "mtime": 1797019298.4913838,
-    "seen": 1797019437.0399058,
-    "ast_hash": "dd21fa85cc11b0bafc72083ac8bde688",
+    "mtime": 1797448748.2307563,
+    "seen": 1797449093.7822642,
+    "ast_hash": "77095d59e759772789dedd4492812c8e",
     "semantic_hash": ""
   },
   "resources/views/components/section.blade.php": {
@@ -678,45 +678,45 @@
     "semantic_hash": ""
   },
   "resources/views/layouts/app.blade.php": {
-    "mtime": 1797222975.0280662,
-    "seen": 1797222995.1717703,
-    "ast_hash": "26d60b63efef19c81f784fa430e7bd19",
+    "mtime": 1797450025.3431492,
+    "seen": 1797450093.8716419,
+    "ast_hash": "3680ddcf8b42e327d0cbdbe2d4a7622c",
     "semantic_hash": ""
   },
   "resources/views/public/about.blade.php": {
-    "mtime": 1797223053.7397652,
-    "seen": 1797223088.6978998,
-    "ast_hash": "297ef6616085de3ca8c5f6aa080d2b28",
+    "mtime": 1797448832.6189153,
+    "seen": 1797449093.7823353,
+    "ast_hash": "8eff178dbca261f43de38ea08ee240df",
     "semantic_hash": ""
   },
   "resources/views/public/blog/index.blade.php": {
-    "mtime": 1797230237.8413653,
-    "seen": 1797230258.6620486,
-    "ast_hash": "489bb1847e2af422653698e0bcb60988",
+    "mtime": 1797448832.7709157,
+    "seen": 1797449093.7823415,
+    "ast_hash": "d7675820186f6a19d8d36348a1850fb0",
     "semantic_hash": ""
   },
   "resources/views/public/blog/show.blade.php": {
-    "mtime": 1797192415.4372067,
-    "seen": 1797192541.4685397,
-    "ast_hash": "a23e051992d9f7bf8ad93d300a8da9db",
+    "mtime": 1797448832.8319159,
+    "seen": 1797449093.7823448,
+    "ast_hash": "462ac5c0861105ec7d53f18573142e6a",
     "semantic_hash": ""
   },
   "resources/views/public/home.blade.php": {
-    "mtime": 1797314124.9174848,
-    "seen": 1797314231.960953,
-    "ast_hash": "147cf7599df1ebef0c44476fba0cb6ff",
+    "mtime": 1797448832.5839155,
+    "seen": 1797449093.782352,
+    "ast_hash": "cdeeada4e1835c125d947e8667cabb8e",
     "semantic_hash": ""
   },
   "resources/views/public/products.blade.php": {
-    "mtime": 1797314124.8484833,
-    "seen": 1797314231.9609659,
-    "ast_hash": "3b01da736541a9be2c187bf5b0e1baca",
+    "mtime": 1797448832.6819155,
+    "seen": 1797449093.7823558,
+    "ast_hash": "fef059309f93168aa3ae7b2c04207c02",
     "semantic_hash": ""
   },
   "resources/views/public/services.blade.php": {
-    "mtime": 1797230045.7641811,
-    "seen": 1797230065.6541402,
-    "ast_hash": "a689c7f2c23bbeaae878a4590eed2fa9",
+    "mtime": 1797448832.7279155,
+    "seen": 1797449093.7823586,
+    "ast_hash": "8715802763577efb2ff35ca23437d3dd",
     "semantic_hash": ""
   },
   "routes/console.php": {
@@ -1299,6 +1299,18 @@
     "mtime": 1797244987.40046,
     "seen": 1797245036.1098812,
     "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
+    "semantic_hash": ""
+  },
+  "resources/js/motionEngine.js": {
+    "mtime": 1797450025.4661493,
+    "seen": 1797450093.8715684,
+    "ast_hash": "e69ef66aad2d23b4b4ea9259bfafa6d4",
+    "semantic_hash": ""
+  },
+  "animations.md": {
+    "mtime": 1797448349.9789982,
+    "seen": 1797449093.7825327,
+    "ast_hash": "61632e540bf8ddede149e56d52a970bb",
     "semantic_hash": ""
   }
 }

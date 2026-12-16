@@ -127,7 +127,7 @@ a:hover {
 
 /* Progressive Scroll Reveal (visible by default; subtle transition on scroll entry) */
 [data-reveal] {
-    transition: opacity 420ms var(--ease-standard), transform 420ms var(--ease-standard);
+    transition: opacity 820ms var(--ease-standard), transform 820ms var(--ease-standard);
 }
 
 html.has-js [data-reveal="pending"] {

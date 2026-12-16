@@ -127,10 +127,11 @@
     --radius-md: 0.375rem;
     --radius-lg: 0.5rem;
 
-    /* Transitions */
-    --duration-fast: 150ms;
-    --duration-base: 220ms;
-    --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+    /* Transitions & Motion Curves */
+    --duration-fast: 200ms;
+    --duration-base: 560ms;
+    --duration-slow: 780ms;
+    --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
 
     /* Z-index layers */
     --z-base: 1;

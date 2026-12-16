@@ -1,0 +1,1316 @@
+{
+  "app/Console/Commands/CreateAdminUser.php": {
+    "mtime": 1797009241.4469433,
+    "seen": 1797019437.0391903,
+    "ast_hash": "f6113cf0762d06a046cd062c5546fc55",
+    "semantic_hash": ""
+  },
+  "app/Console/Commands/VerifyGooglePlaceId.php": {
+    "mtime": 1797016704.990124,
+    "seen": 1797019437.0392072,
+    "ast_hash": "a1aed6e7bd6a156541620de6def8bba8",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/AuthController.php": {
+    "mtime": 1797009276.817985,
+    "seen": 1797019437.0392156,
+    "ast_hash": "dedfe8e1202b6ffa972b48e880b1a649",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/BlogCategoryController.php": {
+    "mtime": 1797009299.696012,
+    "seen": 1797019437.0392225,
+    "ast_hash": "6bcfc73ee8a72fc9eb096ab927afbfbd",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/BlogController.php": {
+    "mtime": 1797009939.8817677,
+    "seen": 1797019437.0392292,
+    "ast_hash": "32b4693be7436847e10dfc6edf07ab4c",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/DashboardController.php": {
+    "mtime": 1797257405.5731857,
+    "seen": 1797257524.6121993,
+    "ast_hash": "7c18a377539e649276a191da17524252",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/PageSeoController.php": {
+    "mtime": 1797085846.9050171,
+    "seen": 1797086198.4840555,
+    "ast_hash": "6b16666cda0908aac02167e647ac78b7",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/ProductCategoryController.php": {
+    "mtime": 1797013774.2622805,
+    "seen": 1797019437.0392494,
+    "ast_hash": "6f2a0d2f2cf9d805a284542a7bcf6d64",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Admin/ProductController.php": {
+    "mtime": 1797020304.5598724,
+    "seen": 1797020317.2054367,
+    "ast_hash": "d7ef02f8927ae1aa3c7ae6009b472f1a",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Controller.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0392623,
+    "ast_hash": "25a307335c0719bc9a91b3f7babd186d",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/AboutController.php": {
+    "mtime": 1797009939.232767,
+    "seen": 1797019437.0392685,
+    "ast_hash": "243b2630d91211dc3dc6970fe20f1529",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/BlogController.php": {
+    "mtime": 1797221193.5147846,
+    "seen": 1797221266.2303305,
+    "ast_hash": "5ffb2a088353b3a32c9ce4461ca46240",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/GoogleReviewsController.php": {
+    "mtime": 1797016705.1351242,
+    "seen": 1797019437.039282,
+    "ast_hash": "a76456494426c4cc79f935be9c46d3a2",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/HomeController.php": {
+    "mtime": 1797221202.0587592,
+    "seen": 1797221266.2303343,
+    "ast_hash": "ce7e5566ff88fb08dfe51cb70bb51047",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/ProductController.php": {
+    "mtime": 1797221193.4997847,
+    "seen": 1797221266.2303355,
+    "ast_hash": "970960b2c666ba548ee6b864845f4959",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/RobotsController.php": {
+    "mtime": 1797009899.47172,
+    "seen": 1797019437.0393014,
+    "ast_hash": "18899e2a4588fe575c345dd7d218be6b",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/ServiceController.php": {
+    "mtime": 1797017444.7486355,
+    "seen": 1797019437.0393078,
+    "ast_hash": "717c5e684ca1ff43d4411e9cb42ece27",
+    "semantic_hash": ""
+  },
+  "app/Http/Controllers/Public/SitemapController.php": {
+    "mtime": 1797009899.40372,
+    "seen": 1797019437.0393143,
+    "ast_hash": "721e9fdf52f084ada13444dd5a57a6f1",
+    "semantic_hash": ""
+  },
+  "app/Http/Middleware/CanonicalRedirectMiddleware.php": {
+    "mtime": 1797009899.6007202,
+    "seen": 1797019437.0393205,
+    "ast_hash": "864106be998a000a68354ddce526d57b",
+    "semantic_hash": ""
+  },
+  "app/Http/Middleware/EnsureUserIsAdmin.php": {
+    "mtime": 1797009241.3199432,
+    "seen": 1797019437.039327,
+    "ast_hash": "6d9c22013ffa6c197d6b05b124878c41",
+    "semantic_hash": ""
+  },
+  "app/Http/Middleware/SecurityHeaders.php": {
+    "mtime": 1797016662.756094,
+    "seen": 1797019437.0393333,
+    "ast_hash": "16322f29da3ba7ce16f0623d6a671b18",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/StoreBlogRequest.php": {
+    "mtime": 1797009276.1939843,
+    "seen": 1797019437.03934,
+    "ast_hash": "5aed8354efa890d50a0595f1480f2652",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/StoreProductCategoryRequest.php": {
+    "mtime": 1797013738.2792308,
+    "seen": 1797019437.0393474,
+    "ast_hash": "a7fda720321eb8db26e29f9c5aa5eac3",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/StoreProductRequest.php": {
+    "mtime": 1797020140.2786293,
+    "seen": 1797020317.2054877,
+    "ast_hash": "27c1172c17f7906155a05f76e436145a",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/UpdateBlogRequest.php": {
+    "mtime": 1797009276.4809847,
+    "seen": 1797019437.0393603,
+    "ast_hash": "c04a94c9f7e6c9fdd2c26fb27279980f",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/UpdatePageSeoRequest.php": {
+    "mtime": 1797085846.8820171,
+    "seen": 1797086198.4840882,
+    "ast_hash": "5d7147754b4de6d5af175ff077eb9968",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/UpdateProductCategoryRequest.php": {
+    "mtime": 1797013738.3292308,
+    "seen": 1797019437.0393734,
+    "ast_hash": "9a5bbe808a4d288c5bd43a516c68a7d1",
+    "semantic_hash": ""
+  },
+  "app/Http/Requests/Admin/UpdateProductRequest.php": {
+    "mtime": 1797013738.252231,
+    "seen": 1797019437.0393796,
+    "ast_hash": "705fade934f6725a085b54febd2de386",
+    "semantic_hash": ""
+  },
+  "app/Models/Blog.php": {
+    "mtime": 1797245010.900439,
+    "seen": 1797245036.1096387,
+    "ast_hash": "7593e29f2f05a36664d6b0131b898e97",
+    "semantic_hash": ""
+  },
+  "app/Models/BlogCategory.php": {
+    "mtime": 1797009218.5219162,
+    "seen": 1797019437.0393925,
+    "ast_hash": "73052bcbc05bc269019fb5a1e2a698e2",
+    "semantic_hash": ""
+  },
+  "app/Models/BlogSlugRedirect.php": {
+    "mtime": 1797009218.6069162,
+    "seen": 1797019437.0393987,
+    "ast_hash": "808e7953bb9dadb522dad362e8a5aec3",
+    "semantic_hash": ""
+  },
+  "app/Models/PageSeo.php": {
+    "mtime": 1797221193.4867847,
+    "seen": 1797221266.2303576,
+    "ast_hash": "85082a17dfb37dafce2d100968c073c6",
+    "semantic_hash": ""
+  },
+  "app/Models/Product.php": {
+    "mtime": 1797314296.7433977,
+    "seen": 1797314323.0061438,
+    "ast_hash": "dc1d988df98ad31836cf3af4c0e52d5b",
+    "semantic_hash": ""
+  },
+  "app/Models/ProductCategory.php": {
+    "mtime": 1797015110.2958043,
+    "seen": 1797019437.0394177,
+    "ast_hash": "e12b6c139f58365f97745317a8714a7f",
+    "semantic_hash": ""
+  },
+  "app/Models/ProductImage.php": {
+    "mtime": 1797020022.2234547,
+    "seen": 1797020317.2055228,
+    "ast_hash": "5455f14a50905d12604b565697b67e62",
+    "semantic_hash": ""
+  },
+  "app/Models/ProductSpecification.php": {
+    "mtime": 1797013712.241195,
+    "seen": 1797019437.0394309,
+    "ast_hash": "6b46ff77ae77d2776502c73392cde26b",
+    "semantic_hash": ""
+  },
+  "app/Models/User.php": {
+    "mtime": 1797009218.4719162,
+    "seen": 1797019437.0394373,
+    "ast_hash": "f43a61301100997a34f744bc49bd5950",
+    "semantic_hash": ""
+  },
+  "app/Providers/AppServiceProvider.php": {
+    "mtime": 1797221170.2328537,
+    "seen": 1797221266.2303655,
+    "ast_hash": "d8de1f8b93f5e21a39c24c9efdb73f62",
+    "semantic_hash": ""
+  },
+  "app/Services/BlogImageService.php": {
+    "mtime": 1797009241.233943,
+    "seen": 1797019437.03945,
+    "ast_hash": "c5002d8ac47b0d87ed14afb9b04aa811",
+    "semantic_hash": ""
+  },
+  "app/Services/GooglePlaceReviewsService.php": {
+    "mtime": 1797057547.1669238,
+    "seen": 1797057568.795663,
+    "ast_hash": "3a956137a4319c39c32df46183951565",
+    "semantic_hash": ""
+  },
+  "app/Services/MarkdownSanitizerService.php": {
+    "mtime": 1797009240.9939427,
+    "seen": 1797019437.0394626,
+    "ast_hash": "bc59496a735e5cdd95468b85a314b3e6",
+    "semantic_hash": ""
+  },
+  "app/Services/ProductImageService.php": {
+    "mtime": 1797020022.3134549,
+    "seen": 1797020317.205546,
+    "ast_hash": "ff502875af6cf7d0cb8e58ab0ca994e2",
+    "semantic_hash": ""
+  },
+  "app/Services/SeoService.php": {
+    "mtime": 1797221193.5257845,
+    "seen": 1797221266.2303715,
+    "ast_hash": "e33290b204a1b5f44770c01a1a8caea2",
+    "semantic_hash": ""
+  },
+  "app/Services/StructuredDataService.php": {
+    "mtime": 1797009878.4506953,
+    "seen": 1797019437.0394838,
+    "ast_hash": "e3d3cdf69e12427a9ed40ceda462fb6b",
+    "semantic_hash": ""
+  },
+  "artisan": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0394902,
+    "ast_hash": "e66bb13691f6184c762c196427d8e685",
+    "semantic_hash": ""
+  },
+  "bootstrap/app.php": {
+    "mtime": 1797221080.3961203,
+    "seen": 1797221266.230378,
+    "ast_hash": "bb793df0246de4aa46ba7f7307398d5c",
+    "semantic_hash": ""
+  },
+  "bootstrap/providers.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395033,
+    "ast_hash": "888c810b5a4720916f07aa05dd2c2dd3",
+    "semantic_hash": ""
+  },
+  "composer.json": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395098,
+    "ast_hash": "b370cf2d87c4de59dd4c1c90a1f0adbd",
+    "semantic_hash": ""
+  },
+  "config/app.php": {
+    "mtime": 1797007890.5098412,
+    "seen": 1797019437.0395162,
+    "ast_hash": "61454841309b736a308fc47222ad69a5",
+    "semantic_hash": ""
+  },
+  "config/auth.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395224,
+    "ast_hash": "26354511ab860b301f2a3554bc388b91",
+    "semantic_hash": ""
+  },
+  "config/business.php": {
+    "mtime": 1797059286.3376899,
+    "seen": 1797059305.299736,
+    "ast_hash": "0bcbadb565e201f76e28dd14320cacb2",
+    "semantic_hash": ""
+  },
+  "config/cache.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.039535,
+    "ast_hash": "9775fa662b3c35e5f130b66f785155d2",
+    "semantic_hash": ""
+  },
+  "config/database.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395415,
+    "ast_hash": "594a01554ab7583541a8fb05a69f935f",
+    "semantic_hash": ""
+  },
+  "config/filesystems.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.039548,
+    "ast_hash": "bde1aa1027f0448f17348dbd93f3d7ea",
+    "semantic_hash": ""
+  },
+  "config/google.php": {
+    "mtime": 1797057547.1079235,
+    "seen": 1797057568.795703,
+    "ast_hash": "f5838d0f6dd82966049fbb4c5817a129",
+    "semantic_hash": ""
+  },
+  "config/logging.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395606,
+    "ast_hash": "57cabdaa04bc44810fedbea9ce77b052",
+    "semantic_hash": ""
+  },
+  "config/mail.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395668,
+    "ast_hash": "18601a927b48d38337ba2077426a7d60",
+    "semantic_hash": ""
+  },
+  "config/queue.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395737,
+    "ast_hash": "f98ce92e7bf51db1fabaf8a30e12fc5a",
+    "semantic_hash": ""
+  },
+  "config/seo.php": {
+    "mtime": 1797085846.8250172,
+    "seen": 1797086198.4841454,
+    "ast_hash": "d1b0221878fb029770825370cd3b27aa",
+    "semantic_hash": ""
+  },
+  "config/services.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395865,
+    "ast_hash": "918f5aa09663e375f4570301a91548f9",
+    "semantic_hash": ""
+  },
+  "config/session.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0395932,
+    "ast_hash": "5ea7169252ec3cc7fad471f5cd0d7678",
+    "semantic_hash": ""
+  },
+  "database/factories/UserFactory.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0396101,
+    "ast_hash": "1c9f381f9c2bc3027971a3bfdbe99164",
+    "semantic_hash": ""
+  },
+  "database/migrations/0001_01_01_000000_create_users_table.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0396166,
+    "ast_hash": "138280095e9d19f2ba6fb830415602e2",
+    "semantic_hash": ""
+  },
+  "database/migrations/0001_01_01_000001_create_cache_table.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.039623,
+    "ast_hash": "6952fb360e8d8b84e6f47573e4459d48",
+    "semantic_hash": ""
+  },
+  "database/migrations/0001_01_01_000002_create_jobs_table.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0396292,
+    "ast_hash": "b0603b9fa0a27473971da76bb0c42ee1",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000001_add_is_admin_to_users_table.php": {
+    "mtime": 1797009201.515896,
+    "seen": 1797019437.0396357,
+    "ast_hash": "d8a512bccf660e3977a501c82ba09b5b",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000002_create_blog_categories_table.php": {
+    "mtime": 1797009201.6938963,
+    "seen": 1797019437.0396423,
+    "ast_hash": "8c876ca976818d46c7a17a221b9fb488",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000003_create_blogs_table.php": {
+    "mtime": 1797009201.8018963,
+    "seen": 1797019437.0396485,
+    "ast_hash": "4533458c48d16783510bdb999413eab6",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000004_create_blog_slug_redirects_table.php": {
+    "mtime": 1797009201.9088964,
+    "seen": 1797019437.039655,
+    "ast_hash": "225a0a0445b9945096555f21ab86e784",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000005_create_page_seos_table.php": {
+    "mtime": 1797009202.0338967,
+    "seen": 1797019437.0396614,
+    "ast_hash": "0cc273d88c5c8906ae96062870ead39e",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000006_create_product_categories_table.php": {
+    "mtime": 1797013692.634168,
+    "seen": 1797019437.0396676,
+    "ast_hash": "d1525f6bb52db142c013d6710f406107",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000007_create_products_table.php": {
+    "mtime": 1797013692.6591678,
+    "seen": 1797019437.039674,
+    "ast_hash": "f61e2f1dd7dba5171c815642b23b6f80",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000008_create_product_images_table.php": {
+    "mtime": 1797013692.6841679,
+    "seen": 1797019437.0396805,
+    "ast_hash": "7f0d6f92485ada61b2f9a0b93ad0ebed",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_11_000009_create_product_specifications_table.php": {
+    "mtime": 1797013692.7171679,
+    "seen": 1797019437.039687,
+    "ast_hash": "e9dc72d4a612ddd0d13e4d11144e1308",
+    "semantic_hash": ""
+  },
+  "database/seeders/DatabaseSeeder.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0396934,
+    "ast_hash": "ab1e985d74209458e33e0f4eb89fb77e",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1797448600.6984754,
+    "seen": 1797449093.7821262,
+    "ast_hash": "6f0e8b4c92875f0942bb1997b389b0ea",
+    "semantic_hash": ""
+  },
+  "public/index.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0397065,
+    "ast_hash": "d8eda274115af5fd2aaa8230af329ef7",
+    "semantic_hash": ""
+  },
+  "resources/js/admin.js": {
+    "mtime": 1797312792.855911,
+    "seen": 1797312857.8485358,
+    "ast_hash": "147e0ad4719ca63afa228e6947bc7b92",
+    "semantic_hash": ""
+  },
+  "resources/js/app.js": {
+    "mtime": 1797449476.2901266,
+    "seen": 1797449582.760157,
+    "ast_hash": "1c2adc3532807e591a53bfeb40491a5a",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/auth/login.blade.php": {
+    "mtime": 1797015089.2507832,
+    "seen": 1797019437.0397274,
+    "ast_hash": "0dd303a29bf1852ffb68bca5d15c084b",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/blogs/form.blade.php": {
+    "mtime": 1797010500.9091532,
+    "seen": 1797019437.0397336,
+    "ast_hash": "2e0d3f6eea3ce4d65a369ec1a9b0facf",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/blogs/index.blade.php": {
+    "mtime": 1797313159.2844071,
+    "seen": 1797313238.7375388,
+    "ast_hash": "83cd03c4f53b247cc1f8817b331ded1d",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/dashboard/index.blade.php": {
+    "mtime": 1797258467.5427313,
+    "seen": 1797258511.20774,
+    "ast_hash": "59f67c672fc6ef372ad7dfc70b19f112",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/product-categories/form.blade.php": {
+    "mtime": 1797015089.1487832,
+    "seen": 1797019437.0397534,
+    "ast_hash": "bb902a45843520d1a859460a4f94956e",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/product-categories/index.blade.php": {
+    "mtime": 1797314941.5988722,
+    "seen": 1797449093.7821624,
+    "ast_hash": "e384b3fe1a493caa548531600c6d4d57",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/products/form.blade.php": {
+    "mtime": 1797314124.7744818,
+    "seen": 1797314231.9604704,
+    "ast_hash": "4cde417d149e9a15041440de131545e6",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/products/index.blade.php": {
+    "mtime": 1797314379.0067406,
+    "seen": 1797314454.6052525,
+    "ast_hash": "f609f1db898ffe810c063de5ae3ddc2c",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/products/preview.blade.php": {
+    "mtime": 1797314124.7064805,
+    "seen": 1797314231.960495,
+    "ast_hash": "083020b24c53e1f8f97661bd45eda612",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/seo/edit.blade.php": {
+    "mtime": 1797192456.4122012,
+    "seen": 1797192541.4684484,
+    "ast_hash": "45b431b669bfbd232c564f611c689e83",
+    "semantic_hash": ""
+  },
+  "resources/views/admin/seo/index.blade.php": {
+    "mtime": 1797085927.1306052,
+    "seen": 1797086198.4842072,
+    "ast_hash": "c994ca967d80dc73afde4c75e4c72abb",
+    "semantic_hash": ""
+  },
+  "resources/views/components/article-card.blade.php": {
+    "mtime": 1797448739.7757401,
+    "seen": 1797449093.7821822,
+    "ast_hash": "e2b91a83ae006eaf84ab01109ea3215d",
+    "semantic_hash": ""
+  },
+  "resources/views/components/brand-lockup.blade.php": {
+    "mtime": 1797011059.3583918,
+    "seen": 1797019437.0398083,
+    "ast_hash": "ceea8d43fcd10f703d98f10e693c0b28",
+    "semantic_hash": ""
+  },
+  "resources/views/components/breadcrumb.blade.php": {
+    "mtime": 1797008321.9976268,
+    "seen": 1797019437.039815,
+    "ast_hash": "f01832d2479e70495072dbeb889581f9",
+    "semantic_hash": ""
+  },
+  "resources/views/components/button-primary.blade.php": {
+    "mtime": 1797008321.8116264,
+    "seen": 1797019437.0398214,
+    "ast_hash": "852a43b05b041312135955a967ca3f6e",
+    "semantic_hash": ""
+  },
+  "resources/views/components/button-secondary.blade.php": {
+    "mtime": 1797008321.8216264,
+    "seen": 1797019437.0398278,
+    "ast_hash": "91fad095c16ce42fa98f13cbaa2f90c1",
+    "semantic_hash": ""
+  },
+  "resources/views/components/card.blade.php": {
+    "mtime": 1797008322.041627,
+    "seen": 1797019437.0398343,
+    "ast_hash": "69930e726baa0494f9c4ad31575cf6cb",
+    "semantic_hash": ""
+  },
+  "resources/views/components/contact-action.blade.php": {
+    "mtime": 1797008321.8426266,
+    "seen": 1797019437.0398407,
+    "ast_hash": "9b7b2c702045f91e86a433dcbd4099ea",
+    "semantic_hash": ""
+  },
+  "resources/views/components/faq-list.blade.php": {
+    "mtime": 1797008711.7172036,
+    "seen": 1797019437.0398474,
+    "ast_hash": "31d75f017fb12ac015aac381bdd314f0",
+    "semantic_hash": ""
+  },
+  "resources/views/components/favicons.blade.php": {
+    "mtime": 1797011059.2893918,
+    "seen": 1797019437.0398538,
+    "ast_hash": "8b4f04cbfbd580ca121811a3c81e718e",
+    "semantic_hash": ""
+  },
+  "resources/views/components/footer.blade.php": {
+    "mtime": 1797448739.74674,
+    "seen": 1797449093.7822278,
+    "ast_hash": "2721beb1a5b3c833dc6129360bd72133",
+    "semantic_hash": ""
+  },
+  "resources/views/components/form-input.blade.php": {
+    "mtime": 1797008322.080627,
+    "seen": 1797019437.0398667,
+    "ast_hash": "ec4faa271b4dd76b659fea7901d347cd",
+    "semantic_hash": ""
+  },
+  "resources/views/components/google-map-embed.blade.php": {
+    "mtime": 1797016756.908161,
+    "seen": 1797019437.0398731,
+    "ast_hash": "0a5beaa3cbf4c7597236dbb77da6d44f",
+    "semantic_hash": ""
+  },
+  "resources/views/components/google-reviews-content.blade.php": {
+    "mtime": 1797448832.914916,
+    "seen": 1797449093.7822428,
+    "ast_hash": "d64b105ff695317a711c74eb9efaa8e3",
+    "semantic_hash": ""
+  },
+  "resources/views/components/header.blade.php": {
+    "mtime": 1797448739.7167401,
+    "seen": 1797449093.7822468,
+    "ast_hash": "0f3d695cf0490bef05509eaa099bdb96",
+    "semantic_hash": ""
+  },
+  "resources/views/components/location-block.blade.php": {
+    "mtime": 1797191539.4841313,
+    "seen": 1797191661.5885828,
+    "ast_hash": "384e9739424b5f10b6630a18d77f97d5",
+    "semantic_hash": ""
+  },
+  "resources/views/components/mobile-contact-bar.blade.php": {
+    "mtime": 1797008698.2461836,
+    "seen": 1797019437.039899,
+    "ast_hash": "3e062e7af91e26e118cc3e697f6103b6",
+    "semantic_hash": ""
+  },
+  "resources/views/components/navigation.blade.php": {
+    "mtime": 1797448748.2307563,
+    "seen": 1797449093.7822642,
+    "ast_hash": "77095d59e759772789dedd4492812c8e",
+    "semantic_hash": ""
+  },
+  "resources/views/components/section.blade.php": {
+    "mtime": 1797015851.8664556,
+    "seen": 1797019437.0399122,
+    "ast_hash": "a6bf3dba99f7fcfaab9b57765d9fda1c",
+    "semantic_hash": ""
+  },
+  "resources/views/components/seo-head.blade.php": {
+    "mtime": 1797192415.273207,
+    "seen": 1797192541.4685144,
+    "ast_hash": "f79d452158e98381310ad36b72f358f9",
+    "semantic_hash": ""
+  },
+  "resources/views/errors/404.blade.php": {
+    "mtime": 1797008339.8016531,
+    "seen": 1797019437.039925,
+    "ast_hash": "33e4753f46f9a996f0a1ab35a244ff61",
+    "semantic_hash": ""
+  },
+  "resources/views/errors/500.blade.php": {
+    "mtime": 1797008339.8206532,
+    "seen": 1797019437.0399315,
+    "ast_hash": "c0ca564411f20270b4d09652ad9c5a78",
+    "semantic_hash": ""
+  },
+  "resources/views/errors/layout.blade.php": {
+    "mtime": 1797192415.5242069,
+    "seen": 1797192541.4685237,
+    "ast_hash": "2d22a2690e49ca1d3e6e54d907cdfeb3",
+    "semantic_hash": ""
+  },
+  "resources/views/layouts/admin.blade.php": {
+    "mtime": 1797259505.9687886,
+    "seen": 1797259533.4914637,
+    "ast_hash": "73ae6487099730d66a0891c6dfe34c73",
+    "semantic_hash": ""
+  },
+  "resources/views/layouts/app.blade.php": {
+    "mtime": 1797448956.831149,
+    "seen": 1797449093.782329,
+    "ast_hash": "19b0719c1112405bf13c9ad0f8ed5fc6",
+    "semantic_hash": ""
+  },
+  "resources/views/public/about.blade.php": {
+    "mtime": 1797448832.6189153,
+    "seen": 1797449093.7823353,
+    "ast_hash": "8eff178dbca261f43de38ea08ee240df",
+    "semantic_hash": ""
+  },
+  "resources/views/public/blog/index.blade.php": {
+    "mtime": 1797448832.7709157,
+    "seen": 1797449093.7823415,
+    "ast_hash": "d7675820186f6a19d8d36348a1850fb0",
+    "semantic_hash": ""
+  },
+  "resources/views/public/blog/show.blade.php": {
+    "mtime": 1797448832.8319159,
+    "seen": 1797449093.7823448,
+    "ast_hash": "462ac5c0861105ec7d53f18573142e6a",
+    "semantic_hash": ""
+  },
+  "resources/views/public/home.blade.php": {
+    "mtime": 1797448832.5839155,
+    "seen": 1797449093.782352,
+    "ast_hash": "cdeeada4e1835c125d947e8667cabb8e",
+    "semantic_hash": ""
+  },
+  "resources/views/public/products.blade.php": {
+    "mtime": 1797448832.6819155,
+    "seen": 1797449093.7823558,
+    "ast_hash": "fef059309f93168aa3ae7b2c04207c02",
+    "semantic_hash": ""
+  },
+  "resources/views/public/services.blade.php": {
+    "mtime": 1797448832.7279155,
+    "seen": 1797449093.7823586,
+    "ast_hash": "8715802763577efb2ff35ca23437d3dd",
+    "semantic_hash": ""
+  },
+  "routes/console.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0399969,
+    "ast_hash": "3c6ce2e6d16444282b24a9aa63885563",
+    "semantic_hash": ""
+  },
+  "routes/web.php": {
+    "mtime": 1797016705.3231242,
+    "seen": 1797019437.0400035,
+    "ast_hash": "73c4165c8a4985e96a0b1f5163501114",
+    "semantic_hash": ""
+  },
+  "tests/Feature/AdminCmsTest.php": {
+    "mtime": 1797087301.8289683,
+    "seen": 1797087340.6760542,
+    "ast_hash": "12535cf1aea24b3ffcf64f5c65caf119",
+    "semantic_hash": ""
+  },
+  "tests/Feature/BrandAssetsTest.php": {
+    "mtime": 1797011095.5594072,
+    "seen": 1797019437.0400167,
+    "ast_hash": "8b87e26d51d270ec8d4303ddba69fbce",
+    "semantic_hash": ""
+  },
+  "tests/Feature/ExampleTest.php": {
+    "mtime": 1797009489.9862366,
+    "seen": 1797019437.040037,
+    "ast_hash": "908e8480462ad5d93f0743350df2dd1f",
+    "semantic_hash": ""
+  },
+  "tests/Feature/GoogleMapsAndReviewsTest.php": {
+    "mtime": 1797257486.8941314,
+    "seen": 1797257524.6126432,
+    "ast_hash": "03991902f99e87c49edd3cd97feec185",
+    "semantic_hash": ""
+  },
+  "tests/Feature/ProductCatalogueTest.php": {
+    "mtime": 1797015411.1320865,
+    "seen": 1797019437.0400436,
+    "ast_hash": "bcd6d6b46f35c18224923ccb6e88ffb4",
+    "semantic_hash": ""
+  },
+  "tests/Feature/ProductionHardeningTest.php": {
+    "mtime": 1797221252.9506083,
+    "seen": 1797221266.2305017,
+    "ast_hash": "ff3f233331c93b2c6b5ffe72f4a08eb1",
+    "semantic_hash": ""
+  },
+  "tests/Feature/PublicWebsiteTest.php": {
+    "mtime": 1797222975.1232514,
+    "seen": 1797222995.1717906,
+    "ast_hash": "ff92e9ebd0138c968167de5f44b42fd3",
+    "semantic_hash": ""
+  },
+  "tests/Feature/SeoTest.php": {
+    "mtime": 1797086094.188422,
+    "seen": 1797086198.4842737,
+    "ast_hash": "deed2791a658199579aff725535e2009",
+    "semantic_hash": ""
+  },
+  "tests/TestCase.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0400531,
+    "ast_hash": "7e567dc27e68d5b57bae16af07f68907",
+    "semantic_hash": ""
+  },
+  "tests/Unit/ExampleTest.php": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0400555,
+    "ast_hash": "3f679e9508c834f0ad95943455fcd836",
+    "semantic_hash": ""
+  },
+  "vite.config.js": {
+    "mtime": 1797009346.8540676,
+    "seen": 1797019437.040058,
+    "ast_hash": "729dcceb0b813bb4d8f17f08c7673423",
+    "semantic_hash": ""
+  },
+  "ADMIN_GUIDE.md": {
+    "mtime": 1797009531.703286,
+    "seen": 1797019437.0400605,
+    "ast_hash": "6fbd160733d75209bf41cc795875cb31",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.040063,
+    "ast_hash": "4b049823bd463671a9cbbe6d0fd9a302",
+    "semantic_hash": ""
+  },
+  "BACKUP_RECOVERY_GUIDE.md": {
+    "mtime": 1797010550.9871747,
+    "seen": 1797019437.0400653,
+    "ast_hash": "897786a7c13212b5fc49b1e8c6337f54",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.040068,
+    "ast_hash": "4b049823bd463671a9cbbe6d0fd9a302",
+    "semantic_hash": ""
+  },
+  "DEPLOYMENT_GUIDE.md": {
+    "mtime": 1797010550.5991745,
+    "seen": 1797019437.04007,
+    "ast_hash": "8758fea1db7de3357a576ec95f599c28",
+    "semantic_hash": ""
+  },
+  "GOOGLE_MAPS_INTEGRATION.md": {
+    "mtime": 1797016860.2522345,
+    "seen": 1797019437.0400727,
+    "ast_hash": "2d5af0c320f5fd76469aa6041b0b33a5",
+    "semantic_hash": ""
+  },
+  "IMAGE_ASSETS.md": {
+    "mtime": 1797019396.8445294,
+    "seen": 1797019437.0400753,
+    "ast_hash": "73b65a02a7cac00432b58d0bb321da09",
+    "semantic_hash": ""
+  },
+  "LOCAL_SEO_PLAYBOOK.md": {
+    "mtime": 1797009994.0298316,
+    "seen": 1797019437.0400777,
+    "ast_hash": "4e2d71bed3143ddd34825c7217d6e641",
+    "semantic_hash": ""
+  },
+  "PERFORMANCE_REPORT.md": {
+    "mtime": 1797010550.7401745,
+    "seen": 1797019437.04008,
+    "ast_hash": "24f142661a6b9169205b9a87a1ba6e8f",
+    "semantic_hash": ""
+  },
+  "PRODUCTION_LAUNCH_CHECKLIST.md": {
+    "mtime": 1797010551.3941748,
+    "seen": 1797019437.0400827,
+    "ast_hash": "8f788a896284d4b45c7f837e84ae2d85",
+    "semantic_hash": ""
+  },
+  "PRODUCT_CATALOGUE_GUIDE.md": {
+    "mtime": 1797020425.3050508,
+    "seen": 1797054354.0290718,
+    "ast_hash": "43f9d5cb7415d783dbca07c7492ce140",
+    "semantic_hash": ""
+  },
+  "PROJECT_CONTEXT.md": {
+    "mtime": 1797187506.1424382,
+    "seen": 1797187942.777661,
+    "ast_hash": "44cb5c5491dc626587207c78f493f590",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1790776605.0,
+    "seen": 1797019437.0400903,
+    "ast_hash": "d2661a31fed7f254f5b7d3b6fe19330a",
+    "semantic_hash": ""
+  },
+  "SEARCH_CONSOLE_SETUP.md": {
+    "mtime": 1797009994.335832,
+    "seen": 1797019437.040093,
+    "ast_hash": "0b6a9ae0065b128b5d30433edd61fdfc",
+    "semantic_hash": ""
+  },
+  "SECURITY_CHECKLIST.md": {
+    "mtime": 1797010550.6551745,
+    "seen": 1797019437.0400953,
+    "ast_hash": "bc89773c35997eed4620552c587b112d",
+    "semantic_hash": ""
+  },
+  "SEO_KEYWORD_MAP.md": {
+    "mtime": 1797009993.8618314,
+    "seen": 1797019437.0400977,
+    "ast_hash": "316442897a39c7d23005b77438ea2ad1",
+    "semantic_hash": ""
+  },
+  "SEO_MAINTENANCE_GUIDE.md": {
+    "mtime": 1797009994.5768323,
+    "seen": 1797019437.0401006,
+    "ast_hash": "97fc465a9c72183c99bc9c1679124a77",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/aarav-enterprises-logo-compact.png": {
+    "mtime": 1797011019.8883748,
+    "seen": 1797019437.0401032,
+    "ast_hash": "2accef726272c22c8dbeebdf15076c9e",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/aarav-enterprises-logo.png": {
+    "mtime": 1797011019.859375,
+    "seen": 1797019437.0401056,
+    "ast_hash": "d00f5e17fa2e027cb25a07f6cbb88e3e",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/apple-touch-icon.png": {
+    "mtime": 1797011022.2493758,
+    "seen": 1797019437.040108,
+    "ast_hash": "d8bcde37011fc7f356b72ffb173263f2",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/favicon-16x16.png": {
+    "mtime": 1797011022.225376,
+    "seen": 1797019437.0401106,
+    "ast_hash": "cc08e23cc3fd1a3700fef01418d0f42d",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/favicon-32x32.png": {
+    "mtime": 1797011022.2266781,
+    "seen": 1797019437.0401132,
+    "ast_hash": "fe639d76b691309254f1f9ea61e02839",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/favicon-48x48.png": {
+    "mtime": 1797011022.227376,
+    "seen": 1797019437.0401156,
+    "ast_hash": "8fbdd4a11ba6f8abf27423510aaefad2",
+    "semantic_hash": ""
+  },
+  "public/assets/images/hero/aarav-ro-purifier-hero-640.webp": {
+    "mtime": 1797019246.2023065,
+    "seen": 1797019437.040118,
+    "ast_hash": "321b56d0e3fae6b2fae5aea605bfb9c4",
+    "semantic_hash": ""
+  },
+  "public/assets/images/hero/aarav-ro-purifier-hero-mobile.webp": {
+    "mtime": 1797019246.577307,
+    "seen": 1797019437.0401206,
+    "ast_hash": "c8e2b021a9d6edd9db4752eac303e601",
+    "semantic_hash": ""
+  },
+  "public/assets/images/hero/aarav-ro-purifier-hero.webp": {
+    "mtime": 1797019246.0523064,
+    "seen": 1797019437.0401232,
+    "ast_hash": "6dc5a5d5d58e4b3f497794218365c415",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/domestic-ro-water-purifier-640.webp": {
+    "mtime": 1797017347.7525814,
+    "seen": 1797019437.0401254,
+    "ast_hash": "3c8bb0399e07d0694224665c6657ad7b",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/domestic-ro-water-purifier.webp": {
+    "mtime": 1797017347.5995812,
+    "seen": 1797019437.0401282,
+    "ast_hash": "ba74dcfb8ce9ded0cdc07d4fb6325793",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/ro-purifier-repair-technician-640.webp": {
+    "mtime": 1797017348.4795818,
+    "seen": 1797019437.0401309,
+    "ast_hash": "6f649f85f286919aeb4c1eaad1dbc741",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/ro-purifier-repair-technician.webp": {
+    "mtime": 1797017348.2695816,
+    "seen": 1797019437.0401335,
+    "ast_hash": "7661b791fc72638d8419ab453330ea7d",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/ro-servicing-process-640.webp": {
+    "mtime": 1797017349.0875823,
+    "seen": 1797019437.0401359,
+    "ast_hash": "fe95ead388134ebe7db97754093af986",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/ro-servicing-process.webp": {
+    "mtime": 1797017348.914582,
+    "seen": 1797019437.0401385,
+    "ast_hash": "e764ea5a4862916e4525710d60745e66",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/water-filtration-equipment-640.webp": {
+    "mtime": 1797017349.6845827,
+    "seen": 1797019437.040141,
+    "ast_hash": "8ee449f015967ad46cab107986f6fd70",
+    "semantic_hash": ""
+  },
+  "public/assets/images/services/water-filtration-equipment.webp": {
+    "mtime": 1797017349.5215826,
+    "seen": 1797019437.040144,
+    "ast_hash": "bf323a74072b8b1d9af7fb38d6efdccf",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/aarav-ro-purifier-hero-original.jpg": {
+    "mtime": 1797019245.3958957,
+    "seen": 1797019437.040146,
+    "ast_hash": "99b2e2da92bcf9825d7e49d39ccfe5d9",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/domestic-ro-water-purifier-original.jpg": {
+    "mtime": 1797017256.013516,
+    "seen": 1797019437.0401487,
+    "ast_hash": "826b52e94df07f82ec33fe75377a924f",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/ro-purifier-repair-technician-original.jpg": {
+    "mtime": 1797017236.7315023,
+    "seen": 1797019437.0401514,
+    "ast_hash": "385e6f17cbf30319695212545115700c",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/ro-servicing-process-original.jpg": {
+    "mtime": 1797017235.7685015,
+    "seen": 1797019437.0401537,
+    "ast_hash": "5c30e469458085989e1ab9413cf6b3b9",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/water-filtration-equipment-original.jpg": {
+    "mtime": 1797017239.2315042,
+    "seen": 1797019437.04016,
+    "ast_hash": "a0f7cc93013838c786b3fe6b17a2a201",
+    "semantic_hash": ""
+  },
+  "resources/brand/aarav-enterprises-logo-original.png": {
+    "mtime": 1797011019.4199762,
+    "seen": 1797019437.0401626,
+    "ast_hash": "6b5dd776f912a20e62e61510e110f701",
+    "semantic_hash": ""
+  },
+  "app/Console/Commands/SeedDemoProductsCommand.php": {
+    "mtime": 1797314153.890044,
+    "seen": 1797314231.959403,
+    "ast_hash": "e6076110b63ea2d02c1e2d043bc7430c",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_12_000010_add_is_demo_to_products_table.php": {
+    "mtime": 1797019957.3513587,
+    "seen": 1797020317.205658,
+    "ast_hash": "272c25937114bd0c5a63e646a212252b",
+    "semantic_hash": ""
+  },
+  "database/seeders/DemoProductCatalogueSeeder.php": {
+    "mtime": 1797314075.4355295,
+    "seen": 1797314231.960282,
+    "ast_hash": "8031d3f233dad8973c2447c41c08e0ed",
+    "semantic_hash": ""
+  },
+  "tests/Feature/DemoProductCatalogueTest.php": {
+    "mtime": 1797314153.9610453,
+    "seen": 1797314231.9610705,
+    "ast_hash": "366aa038fa42b9fb2891339d228aa9f7",
+    "semantic_hash": ""
+  },
+  "DEMO_PRODUCT_ASSETS.md": {
+    "mtime": 1797020237.8107736,
+    "seen": 1797020317.2058704,
+    "ast_hash": "fe744bbd6e870dc9ae5b4da97a834869",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-compact-480.webp": {
+    "mtime": 1797019999.8354216,
+    "seen": 1797020317.2059436,
+    "ast_hash": "ece757c54bd88e67d2bf409d34cbd812",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-compact.webp": {
+    "mtime": 1797019999.7354214,
+    "seen": 1797020317.2059467,
+    "ast_hash": "881a9d3f8fa3d7e1f41ad90931132f20",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-countertop-480.webp": {
+    "mtime": 1797020001.2264235,
+    "seen": 1797020317.2059495,
+    "ast_hash": "1e0467d2d11623248bc552cca935d11d",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-countertop.webp": {
+    "mtime": 1797020001.1124234,
+    "seen": 1797020317.205952,
+    "ast_hash": "80d938936a80b97ff70e456ea5756789",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-dark-glass-480.webp": {
+    "mtime": 1797019999.4374208,
+    "seen": 1797020317.205955,
+    "ast_hash": "bf14df4acd58cdf2450a55ad7965b28d",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-dark-glass.webp": {
+    "mtime": 1797019999.3314207,
+    "seen": 1797020317.205958,
+    "ast_hash": "192a49c8d06662c0e12d7feece855721",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-silver-480.webp": {
+    "mtime": 1797020000.2674222,
+    "seen": 1797020317.2059608,
+    "ast_hash": "c1dbba6c8a3ab2240623cde32296173d",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-silver.webp": {
+    "mtime": 1797020000.162422,
+    "seen": 1797020317.2059639,
+    "ast_hash": "8381141766e178322e4d7f47cca22cc3",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-undersink-480.webp": {
+    "mtime": 1797020000.7384229,
+    "seen": 1797020317.2059667,
+    "ast_hash": "7046191ad937a5832dbe508e93ae8735",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-undersink.webp": {
+    "mtime": 1797020000.6234226,
+    "seen": 1797020317.2059693,
+    "ast_hash": "5a1441c6555f9ae9779cd4bfb15627ca",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-white-480.webp": {
+    "mtime": 1797019998.9934204,
+    "seen": 1797020317.2059722,
+    "ast_hash": "eb38868ef730bb3e32828f35edf23117",
+    "semantic_hash": ""
+  },
+  "public/assets/images/products/demo/ro-purifier-white.webp": {
+    "mtime": 1797019998.8944201,
+    "seen": 1797020317.205975,
+    "ast_hash": "ddd5fe0ad9208210238e63332d4a59ca",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-compact-original.jpg": {
+    "mtime": 1797019999.438746,
+    "seen": 1797020317.2060113,
+    "ast_hash": "f01b9e9d41282e3efee02548abb3dba5",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-countertop-original.jpg": {
+    "mtime": 1797020000.7396204,
+    "seen": 1797020317.2060144,
+    "ast_hash": "b5538a172660699fe774b4b6a52cd60b",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-dark-glass-original.jpg": {
+    "mtime": 1797019998.9954708,
+    "seen": 1797020317.2060173,
+    "ast_hash": "7eb0ddce9d9b7f06b637263262678581",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-silver-original.jpg": {
+    "mtime": 1797019999.8372912,
+    "seen": 1797020317.20602,
+    "ast_hash": "08f115f2dbb472e1d1faf8699faf00db",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-undersink-original.jpg": {
+    "mtime": 1797020000.2689104,
+    "seen": 1797020317.206048,
+    "ast_hash": "88cb35ad67bd6ed25da7397b1b09fa0a",
+    "semantic_hash": ""
+  },
+  "resources/assets/images/originals/products/demo/ro-purifier-white-original.jpg": {
+    "mtime": 1797019998.5082378,
+    "seen": 1797020317.2060585,
+    "ast_hash": "fbf0336712d6373599f0bd2459fdfee2",
+    "semantic_hash": ""
+  },
+  "app/Console/Commands/PopulatePageSeoCommand.php": {
+    "mtime": 1797085861.5802033,
+    "seen": 1797086198.4840355,
+    "ast_hash": "2e779ef8a17a4ac0aa8d08e923775eb1",
+    "semantic_hash": ""
+  },
+  "database/migrations/2026_12_12_000011_add_intent_and_location_to_page_seos_table.php": {
+    "mtime": 1797085801.5466216,
+    "seen": 1797086198.4841766,
+    "ast_hash": "1578f927958f4a743810e36e259c57da",
+    "semantic_hash": ""
+  },
+  "database/seeders/PageSeoSeeder.php": {
+    "mtime": 1797085861.561203,
+    "seen": 1797086198.4841826,
+    "ast_hash": "9081145f9932a0ee730e776fdfc8de71",
+    "semantic_hash": ""
+  },
+  "SEO_KEYWORD_RESEARCH.md": {
+    "mtime": 1797086075.2084336,
+    "seen": 1797086198.4843085,
+    "ast_hash": "277070aae3057b0d47afd8ecd82f983c",
+    "semantic_hash": ""
+  },
+  "app/Console/Commands/SeedBlogsCommand.php": {
+    "mtime": 1797087086.0106692,
+    "seen": 1797087340.675617,
+    "ast_hash": "42b1d29c10ec0ed360caec1e77a52335",
+    "semantic_hash": ""
+  },
+  "database/seeders/BlogSeeder.php": {
+    "mtime": 1797314075.5055308,
+    "seen": 1797314231.9602616,
+    "ast_hash": "c1897285a8a8697edbe0e5ea7d5f6aa7",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/ro-clean-drinking-water-tap.webp": {
+    "mtime": 1797087019.459307,
+    "seen": 1797087340.6763065,
+    "ast_hash": "b67d69f4e5dffce3c867bbe190fd7dff",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/ro-filtration-cartridges-membrane.webp": {
+    "mtime": 1797087018.949266,
+    "seen": 1797087340.676309,
+    "ast_hash": "5b2dcf35773bd74fa3a5dec5dd20bcb2",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/ro-kitchen-purifier-placement.webp": {
+    "mtime": 1797087018.7502499,
+    "seen": 1797087340.6763115,
+    "ast_hash": "9d4d24ed4c20d5437e85328ad7aaed35",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/ro-purifier-servicing-inspection.webp": {
+    "mtime": 1797087018.564235,
+    "seen": 1797087340.6763144,
+    "ast_hash": "a9770b147ca78fa0518f839f38791033",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/ro-purifier-troubleshooting-check.webp": {
+    "mtime": 1797087019.3022943,
+    "seen": 1797087340.676317,
+    "ast_hash": "1e0c6474f3d98d4368525444f17c161c",
+    "semantic_hash": ""
+  },
+  "resources/media/blogs/undersink-ro-kitchen-cabinet.webp": {
+    "mtime": 1797087019.113279,
+    "seen": 1797087340.6763191,
+    "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
+    "semantic_hash": ""
+  },
+  "api/index.php": {
+    "mtime": 1797219523.5391407,
+    "seen": 1797219571.1657512,
+    "ast_hash": "676e321b545008aafb0c6c425c9ea90a",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1797219523.6491387,
+    "seen": 1797219571.1659865,
+    "ast_hash": "0d0310c2eb454db85e011b50d25c7602",
+    "semantic_hash": ""
+  },
+  "app/Support/SafeDb.php": {
+    "mtime": 1797221170.2238538,
+    "seen": 1797221266.2303748,
+    "ast_hash": "96eb7df6cfbf953df1507cf388eb34b9",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-clean-drinking-water-tap.webp": {
+    "mtime": 1797244987.4001045,
+    "seen": 1797245036.1098685,
+    "ast_hash": "b67d69f4e5dffce3c867bbe190fd7dff",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-filtration-cartridges-membrane.webp": {
+    "mtime": 1797244987.4001787,
+    "seen": 1797245036.109871,
+    "ast_hash": "5b2dcf35773bd74fa3a5dec5dd20bcb2",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-kitchen-purifier-placement.webp": {
+    "mtime": 1797244987.4002612,
+    "seen": 1797245036.109873,
+    "ast_hash": "9d4d24ed4c20d5437e85328ad7aaed35",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-servicing-inspection.webp": {
+    "mtime": 1797244987.4003174,
+    "seen": 1797245036.1098762,
+    "ast_hash": "a9770b147ca78fa0518f839f38791033",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/ro-purifier-troubleshooting-check.webp": {
+    "mtime": 1797244987.400393,
+    "seen": 1797245036.1098788,
+    "ast_hash": "1e0c6474f3d98d4368525444f17c161c",
+    "semantic_hash": ""
+  },
+  "public/assets/images/blogs/undersink-ro-kitchen-cabinet.webp": {
+    "mtime": 1797244987.40046,
+    "seen": 1797245036.1098812,
+    "ast_hash": "a6a9ba421c1c0440042d04c3984465d2",
+    "semantic_hash": ""
+  },
+  "resources/js/motionEngine.js": {
+    "mtime": 1797449854.3508356,
+    "seen": 1797449899.875481,
+    "ast_hash": "ed39d7ec968621dabbcc983d5acf35eb",
+    "semantic_hash": ""
+  },
+  "animations.md": {
+    "mtime": 1797448349.9789982,
+    "seen": 1797449093.7825327,
+    "ast_hash": "61632e540bf8ddede149e56d52a970bb",
+    "semantic_hash": ""
+  }
+}

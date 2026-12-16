@@ -1,13 +1,39 @@
 /**
- * Aarav Enterprises — Minimal Vanilla JS Foundation
- * Handles accessible mobile navigation disclosure without third-party dependencies.
+ * Aarav Enterprises — Minimal Vanilla JS Foundation & Motion Engine
+ * Handles accessible mobile navigation, curtain transitions, GSAP scroll
+ * animations, cursor physics, reviews, and modals.
  */
 
-document.documentElement.classList.add('has-js');
+import {
+    attachCursorEffects,
+    initCurtainNavigation,
+    initGlobalControls,
+    initHeaderNavPill,
+    initHeroEntrance,
+    initHeroScrollHide,
+    refreshScrollTriggers,
+    runInitialLaunchCurtain,
+    setupScrollMotion,
+} from './motionEngine';
+
+const root = document.documentElement;
+root.classList.add('has-js');
+try {
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (window.sessionStorage.getItem('aarav_curtain_reveal')) {
+        root.classList.add('curtain-preload-cover');
+    } else if (reduced || window.sessionStorage.getItem('aarav_launched') === '1') {
+        root.classList.add('launch-already-done');
+    }
+} catch {
+    // Ignore storage access failures in strict privacy contexts
+}
 
 document.addEventListener('DOMContentLoaded', () => {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const toggle = document.querySelector('[data-nav-toggle]');
     const nav = document.querySelector('[data-nav-menu]');
+    let closeMobileNav = null;
 
     if (toggle && nav) {
         const setOpen = (isOpen) => {
@@ -15,6 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
             nav.classList.toggle('is-open', isOpen);
             document.body.classList.toggle('is-nav-open', isOpen);
         };
+        closeMobileNav = () => setOpen(false);
 
         toggle.addEventListener('click', () => {
             const expanded = toggle.getAttribute('aria-expanded') === 'true';
@@ -74,8 +101,12 @@ document.addEventListener('DOMContentLoaded', () => {
             let visible = false;
 
             if (heroStage) {
+                const nextSection = heroStage.nextElementSibling;
                 const triggerRect = (heroActions || heroStage).getBoundingClientRect();
-                visible = scrolledY > 24 && triggerRect.bottom <= headerHeight + 24;
+                const coveredByNext = nextSection
+                    ? nextSection.getBoundingClientRect().top <= triggerRect.bottom - 12
+                    : false;
+                visible = scrolledY > 24 && (triggerRect.bottom <= headerHeight + 24 || coveredByNext);
             } else {
                 visible = scrolledY > 140;
             }
@@ -89,9 +120,18 @@ document.addEventListener('DOMContentLoaded', () => {
         window.addEventListener('resize', updateMobileBar, { passive: true });
     }
 
-    // Progressive Scroll Reveal for Below-the-Fold Sections
-    const revealTargets = Array.from(document.querySelectorAll('[data-reveal]'));
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Initialize Animation Architecture (from animations.md)
+    runInitialLaunchCurtain(prefersReducedMotion);
+    initCurtainNavigation(prefersReducedMotion, closeMobileNav);
+    initGlobalControls(prefersReducedMotion);
+    initHeaderNavPill();
+    initHeroEntrance(prefersReducedMotion);
+    initHeroScrollHide(prefersReducedMotion);
+    setupScrollMotion(prefersReducedMotion);
+    attachCursorEffects(document, prefersReducedMotion);
+
+    // Progressive Scroll Reveal Fallback for any standalone [data-reveal] elements
+    const revealTargets = Array.from(document.querySelectorAll('[data-reveal]:not([data-motion])'));
 
     if (revealTargets.length > 0 && 'IntersectionObserver' in window && !prefersReducedMotion) {
         const viewportH = window.innerHeight || 800;
@@ -222,6 +262,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     if (html.trim() !== '') {
                         reviewsSlot.innerHTML = html;
                         initReviewsAutoScroll(reviewsSlot);
+                        attachCursorEffects(reviewsSlot, prefersReducedMotion);
+                        refreshScrollTriggers();
                     }
                 })
                 .catch(() => {

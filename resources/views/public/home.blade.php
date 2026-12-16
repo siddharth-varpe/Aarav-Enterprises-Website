@@ -111,19 +111,19 @@
 
     {{-- CHAPTER 1: BUSINESS INTRODUCTION (EDITORIAL SPLIT) --}}
     <x-section surface="white" id="introduction">
-        <div class="editorial-lead-grid" data-reveal>
-            <div class="stack stack--sm">
+        <div class="editorial-lead-grid">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Who We Are</span>
                 <h2>Focused RO Purifier Sales &amp; Technical Care Under One Identity</h2>
                 <div class="editorial-rule" aria-hidden="true"></div>
             </div>
 
-            <div class="stack">
+            <div class="stack" data-motion="slide-right">
                 <p class="text-lead">
                     Aarav Enterprises operates from Rahatani, Pune with a straightforward focus: helping households and workspaces enquire about RO water purifiers, repairs, and regular servicing without friction.
                 </p>
                 <div class="cluster" style="padding-top: var(--space-2);">
-                    <x-button-secondary :href="route('public.about')">About Aarav Enterprises</x-button-secondary>
+                    <x-button-secondary :href="route('public.about')" data-curtain data-curtain-label="About Us">About Aarav Enterprises</x-button-secondary>
                 </div>
             </div>
         </div>
@@ -131,12 +131,12 @@
 
     {{-- CHAPTER 2: FEATURED PRODUCTS SHOWROOM --}}
     <x-section surface="ice" id="featured-products">
-        <div class="section-head-split" data-reveal>
+        <div class="section-head-split" data-motion="drop-in">
             <div class="stack stack--sm">
                 <span class="eyebrow">RO Water Purifiers</span>
                 <h2>Explore RO Purifier Options</h2>
             </div>
-            <a href="{{ route('public.products') }}" class="section-head-link">
+            <a href="{{ route('public.products') }}" class="section-head-link" data-curtain data-curtain-label="RO Water Purifiers">
                 <span>Catalogue</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14" />
@@ -148,14 +148,18 @@
         @if ($featuredProducts->count() > 0)
             @php
                 $showroomCount = $featuredProducts->count();
+                $cardMotions = ['converge-bl', 'converge-bottom', 'converge-br', 'fan-up'];
             @endphp
 
-            <div class="home-showroom-wrap" data-reveal>
+            <div class="home-showroom-wrap">
                 <div class="product-grid home-showroom-grid home-showroom-grid--count-{{ $showroomCount }}">
                     @foreach ($featuredProducts as $item)
-                        @php $itemPricing = $item->resolvedPricing(); @endphp
+                        @php
+                            $itemPricing = $item->resolvedPricing();
+                            $cardMotion = $cardMotions[$loop->index % count($cardMotions)];
+                        @endphp
 
-                        <article class="product-card {{ $item->is_featured ? 'product-card--featured' : '' }}" id="home-product-{{ $item->slug }}">
+                        <article class="product-card {{ $item->is_featured ? 'product-card--featured' : '' }}" id="home-product-{{ $item->slug }}" data-motion="{{ $cardMotion }}">
                             <div class="product-card__media home-showroom-card__media">
                                 @if ($item->mainThumbUrl())
                                     <img
@@ -215,6 +219,8 @@
                                     <a
                                         href="{{ route('public.products') . '#product-' . $item->slug }}"
                                         class="btn btn--secondary btn--sm"
+                                        data-curtain
+                                        data-curtain-label="{{ $item->name }}"
                                     >
                                         View Details
                                     </a>
@@ -234,8 +240,9 @@
                 </div>
             </div>
         @else
-            <div class="showroom-category-split" data-reveal>
-                <div class="showroom-category-split__media">
+            <div class="showroom-category-split">
+                <div class="showroom-category-split__media curtain-img-box" data-motion="curtain">
+                    <span class="img-veil" aria-hidden="true"></span>
                     <img
                         src="{{ asset('assets/images/products/domestic-ro-water-purifier.webp') }}"
                         srcset="{{ asset('assets/images/products/domestic-ro-water-purifier-640.webp') }} 640w, {{ asset('assets/images/products/domestic-ro-water-purifier.webp') }} 1152w"
@@ -249,7 +256,7 @@
                     >
                 </div>
 
-                <div class="showroom-category-split__panel surface-dark stack">
+                <div class="showroom-category-split__panel surface-dark stack" data-motion="slide-right">
                     <span class="eyebrow">RO Purifier Sales</span>
                     <h3>Discuss Current RO Water Purifier Options</h3>
                     <p class="text-body">
@@ -261,7 +268,7 @@
                         <li>Confirm current pricing directly with the owner</li>
                     </ul>
                     <div class="contact-actions" style="margin-top: auto;">
-                        <x-button-primary :href="route('public.products')">Explore Products</x-button-primary>
+                        <x-button-primary :href="route('public.products')" data-curtain data-curtain-label="RO Water Purifiers">Explore Products</x-button-primary>
                         <x-contact-action
                             channel="whatsapp"
                             label="Product Enquiry"
@@ -275,9 +282,9 @@
 
     {{-- CHAPTER 3: IMAGE-LED RO REPAIR & SERVICING SHOWCASE --}}
     <x-section surface="navy" id="services-overview">
-        <div class="service-stage" data-reveal>
+        <div class="service-stage">
             <div class="service-stage__content stack stack--lg">
-                <div class="service-stage__header stack stack--sm">
+                <div class="service-stage__header stack stack--sm" data-motion="slide-left">
                     <span class="eyebrow">Technical Service Enquiries</span>
                     <h2>RO Water Purifier Repair &amp; Routine Servicing</h2>
                     <p class="text-lead">
@@ -286,7 +293,7 @@
                 </div>
 
                 <div class="service-stage__items">
-                    <article class="service-stage__item">
+                    <article class="service-stage__item" data-motion="fan-right">
                         <span class="service-stage__index">01</span>
                         <div class="stack stack--sm">
                             <h3>RO Purifier Repair</h3>
@@ -296,7 +303,7 @@
                         </div>
                     </article>
 
-                    <article class="service-stage__item">
+                    <article class="service-stage__item" data-motion="fan-up">
                         <span class="service-stage__index">02</span>
                         <div class="stack stack--sm">
                             <h3>RO Purifier Servicing</h3>
@@ -307,8 +314,8 @@
                     </article>
                 </div>
 
-                <div class="cluster service-stage__actions">
-                    <x-button-secondary :href="route('public.services')" :inverse="true">Explore Services</x-button-secondary>
+                <div class="cluster service-stage__actions" data-motion="fan-up">
+                    <x-button-secondary :href="route('public.services')" :inverse="true" data-curtain data-curtain-label="Repair & Services">Explore Services</x-button-secondary>
                     <x-contact-action
                         channel="whatsapp"
                         label="Request Service Info"
@@ -317,8 +324,9 @@
                 </div>
             </div>
 
-            <div class="service-stage__mosaic">
-                <figure class="service-stage__primary-photo">
+            <div class="service-stage__mosaic" data-parallax>
+                <figure class="service-stage__primary-photo curtain-img-box" data-motion="curtain">
+                    <span class="img-veil" aria-hidden="true"></span>
                     <img
                         src="{{ asset('assets/images/services/ro-purifier-repair-technician.webp') }}"
                         srcset="{{ asset('assets/images/services/ro-purifier-repair-technician-640.webp') }} 640w, {{ asset('assets/images/services/ro-purifier-repair-technician.webp') }} 1152w"
@@ -333,7 +341,8 @@
                 </figure>
 
                 <div class="service-stage__secondary-col">
-                    <figure class="service-stage__sub-photo">
+                    <figure class="service-stage__sub-photo curtain-img-box" data-motion="curtain">
+                        <span class="img-veil" aria-hidden="true"></span>
                         <img
                             src="{{ asset('assets/images/services/ro-servicing-process.webp') }}"
                             srcset="{{ asset('assets/images/services/ro-servicing-process-640.webp') }} 640w, {{ asset('assets/images/services/ro-servicing-process.webp') }} 1152w"
@@ -347,7 +356,8 @@
                         >
                     </figure>
 
-                    <figure class="service-stage__sub-photo">
+                    <figure class="service-stage__sub-photo curtain-img-box" data-motion="curtain">
+                        <span class="img-veil" aria-hidden="true"></span>
                         <img
                             src="{{ asset('assets/images/services/water-filtration-equipment.webp') }}"
                             srcset="{{ asset('assets/images/services/water-filtration-equipment-640.webp') }} 640w, {{ asset('assets/images/services/water-filtration-equipment.webp') }} 1152w"
@@ -367,8 +377,8 @@
 
     {{-- CHAPTER 4: WHY AARAV ENTERPRISES (ARCHITECTURAL TRUST MATRIX) --}}
     <x-section surface="white" id="why-aarav">
-        <div class="trust-matrix" data-reveal>
-            <div class="trust-matrix__lead stack">
+        <div class="trust-matrix">
+            <div class="trust-matrix__lead stack" data-motion="slide-left">
                 <span class="eyebrow">Business Focus</span>
                 <h2>Why Aarav Enterprises</h2>
                 <p class="text-body">
@@ -383,34 +393,34 @@
                     </span>
                     <div class="stack stack--sm">
                         <span class="text-small"><strong>Sai Sagar Colony, Rahatani, Pune 411017</strong></span>
-                        <a href="{{ route('public.about') }}" class="text-small">Learn more about Aarav Enterprises &rarr;</a>
+                        <a href="{{ route('public.about') }}" class="text-small" data-curtain data-curtain-label="About Us">Learn more about Aarav Enterprises &rarr;</a>
                     </div>
                 </div>
             </div>
 
             <div class="trust-matrix__grid">
-                <article class="trust-tile">
+                <article class="trust-tile tilt-card" data-motion="converge-bl">
                     <span class="trust-tile__index">01</span>
                     <h3>Dedicated RO Purifier Business</h3>
                     <p class="text-body">
                         Focused specifically on RO water purifier sales, repair, and maintenance enquiries.
                     </p>
                 </article>
-                <article class="trust-tile">
+                <article class="trust-tile tilt-card" data-motion="converge-tr">
                     <span class="trust-tile__index">02</span>
                     <h3>Accessible Direct Communication</h3>
                     <p class="text-body">
                         Direct phone, WhatsApp, and email access without complicated enquiry portals.
                     </p>
                 </article>
-                <article class="trust-tile">
+                <article class="trust-tile tilt-card" data-motion="converge-bl">
                     <span class="trust-tile__index">03</span>
                     <h3>Sales &amp; Service Together</h3>
                     <p class="text-body">
                         One consistent local identity whether purchasing a unit or arranging purifier care.
                     </p>
                 </article>
-                <article class="trust-tile">
+                <article class="trust-tile tilt-card" data-motion="converge-br">
                     <span class="trust-tile__index">04</span>
                     <h3>Rahatani Local Presence</h3>
                     <p class="text-body">
@@ -428,8 +438,8 @@
         eyebrow="Simple Enquiry Flow"
         heading="How the Enquiry Process Works"
     >
-        <ol class="process-track" data-reveal>
-            <li class="process-node">
+        <ol class="process-track">
+            <li class="process-node spotlight-card" data-motion="converge-bl">
                 <div class="process-node__head">
                     <span class="process-node__num">01</span>
                     <svg class="process-node__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
@@ -441,7 +451,7 @@
                     Call {{ config('business.contact.phone_display') }} or WhatsApp us to start.
                 </p>
             </li>
-            <li class="process-node">
+            <li class="process-node spotlight-card" data-motion="converge-bottom">
                 <div class="process-node__head">
                     <span class="process-node__num">02</span>
                     <svg class="process-node__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
@@ -453,7 +463,7 @@
                     Tell us if you need a purifier, repair, or servicing.
                 </p>
             </li>
-            <li class="process-node">
+            <li class="process-node spotlight-card" data-motion="converge-br">
                 <div class="process-node__head">
                     <span class="process-node__num">03</span>
                     <svg class="process-node__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
@@ -476,7 +486,7 @@
         id="find-aarav"
     >
         <div class="find-aarav-grid">
-            <div class="find-aarav__info stack" data-reveal>
+            <div class="find-aarav__info stack" data-motion="slide-left">
                 <p class="text-lead">
                     Looking for RO water purifier sales and services? Connect with Aarav Enterprises in Rahatani, Pune.
                 </p>
@@ -530,7 +540,7 @@
                 </div>
             </div>
 
-            <div class="find-aarav__map">
+            <div class="find-aarav__map" data-motion="slide-right">
                 <x-google-map-embed
                     :embed-url="$googleMaps['embed_url']"
                     :profile-url="$googleMaps['profile_url']"
@@ -548,7 +558,7 @@
         heading="Trusted by Our Customers"
         id="customer-reviews"
     >
-        <div class="stack stack--lg" data-reveal>
+        <div class="stack stack--lg" data-motion="fan-up">
             <p class="text-lead">
                 See what customers are saying about {{ config('business.name') }} on Google.
             </p>
@@ -581,19 +591,21 @@
 
     {{-- CHAPTER 8: FAQ --}}
     <x-section surface="white" id="faq">
-        <div class="faq-layout" data-reveal>
-            <div class="stack stack--sm">
+        <div class="faq-layout">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Common Questions</span>
                 <h2>Frequently Asked Questions</h2>
             </div>
 
-            <x-faq-list :items="$faqs" />
+            <div data-motion="fan-up">
+                <x-faq-list :items="$faqs" />
+            </div>
         </div>
     </x-section>
 
     {{-- FINAL CTA BAND --}}
     <x-section surface="navy-deep">
-        <div class="cta-banner" data-reveal>
+        <div class="cta-banner" data-motion="unfold-3d">
             <div class="stack">
                 <span class="eyebrow">Get in Touch</span>
                 <h2>Looking for an RO Water Purifier or Service?</h2>

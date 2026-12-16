@@ -36,25 +36,28 @@
 
     {{-- SECTION 2: BRAND NARRATIVE & SERVICING VISUAL SPLIT --}}
     <x-section surface="ice">
-        <div class="editorial-story" data-reveal>
+        <div class="editorial-story">
             <figure class="editorial-story__media">
-                <img
-                    src="{{ asset('assets/images/services/ro-servicing-process.webp') }}"
-                    srcset="{{ asset('assets/images/services/ro-servicing-process-640.webp') }} 640w, {{ asset('assets/images/services/ro-servicing-process.webp') }} 1152w"
-                    sizes="(min-width: 48rem) 44vw, 92vw"
-                    alt="Technician handling clean domestic RO water filtration cartridge housing during routine servicing"
-                    width="1152"
-                    height="864"
-                    loading="lazy"
-                    decoding="async"
-                    class="editorial-story__img"
-                >
+                <div class="curtain-img-box" data-motion="curtain">
+                    <span class="img-veil" aria-hidden="true"></span>
+                    <img
+                        src="{{ asset('assets/images/services/ro-servicing-process.webp') }}"
+                        srcset="{{ asset('assets/images/services/ro-servicing-process-640.webp') }} 640w, {{ asset('assets/images/services/ro-servicing-process.webp') }} 1152w"
+                        sizes="(min-width: 48rem) 44vw, 92vw"
+                        alt="Technician handling clean domestic RO water filtration cartridge housing during routine servicing"
+                        width="1152"
+                        height="864"
+                        loading="lazy"
+                        decoding="async"
+                        class="editorial-story__img"
+                    >
+                </div>
                 <figcaption class="editorial-story__caption text-small">
                     Direct customer assistance from Rahatani across nearby Pune neighbourhoods
                 </figcaption>
             </figure>
 
-            <div class="editorial-story__body stack">
+            <div class="editorial-story__body stack" data-motion="slide-right">
                 <div class="editorial-story__header stack stack--sm">
                     <span class="eyebrow">Business Overview</span>
                     <h2>Serving RO Purifier Customers in Rahatani</h2>
@@ -78,8 +81,8 @@
 
     {{-- SECTION 3: VERIFIED PROFILE LEDGER & CORE OPERATIONS --}}
     <x-section surface="white" id="business-profile">
-        <div class="profile-grid" data-reveal>
-            <div class="stack">
+        <div class="profile-grid">
+            <div class="stack" data-motion="slide-left">
                 <span class="eyebrow">Verified Details</span>
                 <h2>Business Profile</h2>
                 <dl class="profile-list">
@@ -119,7 +122,7 @@
                 <h2>What We Do</h2>
 
                 <div class="stack">
-                    <article class="feature-row">
+                    <article class="feature-row tilt-card" data-motion="fan-right">
                         <div class="stack stack--sm">
                             <span class="eyebrow">01 / Sales</span>
                             <h3>RO Water Purifier Sales</h3>
@@ -128,11 +131,11 @@
                             </p>
                         </div>
                         <div class="feature-row__action">
-                            <x-button-primary :href="route('public.products')">View RO Products</x-button-primary>
+                            <x-button-primary :href="route('public.products')" data-curtain data-curtain-label="RO Water Purifiers">View RO Products</x-button-primary>
                         </div>
                     </article>
 
-                    <article class="feature-row">
+                    <article class="feature-row tilt-card" data-motion="fan-up">
                         <div class="stack stack--sm">
                             <span class="eyebrow">02 / Services</span>
                             <h3>RO Purifier Repair &amp; Services</h3>
@@ -141,7 +144,7 @@
                             </p>
                         </div>
                         <div class="feature-row__action">
-                            <x-button-secondary :href="route('public.services')">View RO Services</x-button-secondary>
+                            <x-button-secondary :href="route('public.services')" data-curtain data-curtain-label="Repair & Services">View RO Services</x-button-secondary>
                         </div>
                     </article>
                 </div>
@@ -151,17 +154,17 @@
 
     {{-- SECTION 4: BUSINESS APPROACH --}}
     <x-section surface="ice">
-        <div class="editorial-split" data-reveal>
-            <div class="stack stack--sm">
+        <div class="editorial-split">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Our Approach</span>
                 <h2>Straightforward Product &amp; Service Enquiries</h2>
             </div>
-            <div class="stack">
+            <div class="stack" data-motion="slide-right">
                 <p class="text-body">
                     When you contact Aarav Enterprises, our focus is on understanding your requirement clearly - whether you are enquiring about an RO water purifier or need support for an existing purifier.
                 </p>
                 <p class="text-body">
-                    Direct phone and WhatsApp communication allows you to ask questions, explain your situation, and confirm arrangements without guesswork. You can also explore customer guides in our <a href="{{ route('public.blog.index') }}">RO Knowledge Centre</a>.
+                    Direct phone and WhatsApp communication allows you to ask questions, explain your situation, and confirm arrangements without guesswork. You can also explore customer guides in our <a href="{{ route('public.blog.index') }}" data-curtain data-curtain-label="Knowledge Centre">RO Knowledge Centre</a>.
                 </p>
             </div>
         </div>
@@ -174,14 +177,14 @@
         eyebrow="Address & Directions"
         heading="Business Location"
     >
-        <div data-reveal>
+        <div data-motion="converge-bottom">
             <x-location-block />
         </div>
     </x-section>
 
     {{-- SECTION 6: CONTACT CTA --}}
     <x-section surface="navy-deep">
-        <div class="cta-banner" data-reveal>
+        <div class="cta-banner" data-motion="unfold-3d">
             <div class="stack">
                 <span class="eyebrow">Direct Contact</span>
                 <h2>Have a Question About RO Purifier Sales or Service?</h2>

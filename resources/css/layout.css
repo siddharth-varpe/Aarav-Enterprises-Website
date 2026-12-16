@@ -53,6 +53,7 @@
     padding-block: var(--space-8);
     background-color: var(--color-pure-white);
     border-top: 1px solid transparent;
+    overflow-x: clip;
 }
 
 .section--compact {

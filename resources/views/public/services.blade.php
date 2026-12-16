@@ -77,19 +77,22 @@
                                     ? asset($service['image_sm']) . ' ' . ($service['image_sm_width'] ?? 560) . 'w, ' . asset($service['image']) . ' ' . ($service['image_width'] ?? 960) . 'w'
                                     : null;
                             @endphp
-                            <img
-                                src="{{ asset($service['image']) }}"
-                                @if ($srcset)
-                                    srcset="{{ $srcset }}"
-                                    sizes="(min-width: 48rem) 42vw, 92vw"
-                                @endif
-                                alt="{{ $service['image_alt'] ?? $service['name'] }}"
-                                width="{{ $service['image_width'] ?? 960 }}"
-                                height="{{ $service['image_height'] ?? 720 }}"
-                                loading="lazy"
-                                decoding="async"
-                                class="media-frame__img {{ $service['image_modifier'] ?? '' }}"
-                            >
+                            <div class="curtain-img-box" data-motion="curtain">
+                                <span class="img-veil" aria-hidden="true"></span>
+                                <img
+                                    src="{{ asset($service['image']) }}"
+                                    @if ($srcset)
+                                        srcset="{{ $srcset }}"
+                                        sizes="(min-width: 48rem) 42vw, 92vw"
+                                    @endif
+                                    alt="{{ $service['image_alt'] ?? $service['name'] }}"
+                                    width="{{ $service['image_width'] ?? 960 }}"
+                                    height="{{ $service['image_height'] ?? 720 }}"
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="media-frame__img {{ $service['image_modifier'] ?? '' }}"
+                                >
+                            </div>
                         @else
                             <div class="service-entry__motif" aria-hidden="true">
                                 <svg viewBox="0 0 280 120" fill="none">
@@ -104,7 +107,7 @@
                         @endif
                     </div>
 
-                    <div class="service-entry__body stack">
+                    <div class="service-entry__body stack" data-motion="{{ $loop->even ? 'slide-left' : 'slide-right' }}">
                         <h3>{{ $service['name'] }}</h3>
                         <p class="text-body">{{ $service['description'] }}</p>
 
@@ -135,21 +138,21 @@
         heading="How Service Enquiries Work"
     >
         <ol class="step-grid">
-            <li class="step-card">
+            <li class="step-card spotlight-card" data-motion="converge-bl">
                 <span class="step-card__num">Step 01</span>
                 <h3>Contact Us</h3>
                 <p class="text-small">
                     Call {{ config('business.contact.phone_display') }} or message on WhatsApp.
                 </p>
             </li>
-            <li class="step-card">
+            <li class="step-card spotlight-card" data-motion="converge-bottom">
                 <span class="step-card__num">Step 02</span>
                 <h3>Share the Issue</h3>
                 <p class="text-small">
                     Describe your RO purifier repair or servicing need.
                 </p>
             </li>
-            <li class="step-card">
+            <li class="step-card spotlight-card" data-motion="converge-br">
                 <span class="step-card__num">Step 03</span>
                 <h3>Confirm Service</h3>
                 <p class="text-small">
@@ -167,14 +170,14 @@
     >
         <div class="stack stack--lg">
             <div class="editorial-split">
-                <div class="stack stack--sm">
+                <div class="stack stack--sm" data-motion="slide-left">
                     <h3>Base Location: Rahatani, Pune, Maharashtra</h3>
                     <p class="text-body">
                         Aarav Enterprises operates from Dwarka Sai, Shatantai Apartment, Sai Sagar Colony, Rahatani, Pune 411017.
                     </p>
                 </div>
 
-                <div class="card card--ice">
+                <div class="card card--ice tilt-card" data-motion="slide-right">
                     @if (count($nearbyAreas) > 0)
                         <span class="eyebrow">Confirmed Service Localities</span>
                         <ul class="schema-list">
@@ -185,14 +188,15 @@
                     @else
                         <span class="eyebrow">Locality Coverage</span>
                         <p class="text-body">
-                            Please share your locality when calling or messaging on WhatsApp so we can confirm service availability for your area. Looking for a new unit? <a href="{{ route('public.products') }}">Explore RO Products</a> or read our <a href="{{ route('public.blog.index') }}">Knowledge Centre</a>.
+                            Please share your locality when calling or messaging on WhatsApp so we can confirm service availability for your area. Looking for a new unit? <a href="{{ route('public.products') }}" data-curtain data-curtain-label="RO Water Purifiers">Explore RO Products</a> or read our <a href="{{ route('public.blog.index') }}" data-curtain data-curtain-label="Knowledge Centre">Knowledge Centre</a>.
                         </p>
                     @endif
                 </div>
             </div>
 
             <div class="service-equipment-banner">
-                <figure class="service-equipment-banner__media">
+                <figure class="service-equipment-banner__media curtain-img-box" data-motion="curtain">
+                    <span class="img-veil" aria-hidden="true"></span>
                     <img
                         src="{{ asset('assets/images/services/water-filtration-equipment.webp') }}"
                         srcset="{{ asset('assets/images/services/water-filtration-equipment-640.webp') }} 640w, {{ asset('assets/images/services/water-filtration-equipment.webp') }} 1152w"
@@ -205,7 +209,7 @@
                         class="media-frame__img"
                     >
                 </figure>
-                <div class="stack stack--sm">
+                <div class="stack stack--sm" data-motion="slide-right">
                     <span class="eyebrow">Component Familiarity</span>
                     <h3>Prepared for Common RO Purifier Enquiries</h3>
                     <p class="text-body">
@@ -214,14 +218,16 @@
                 </div>
             </div>
 
-            <x-location-block />
+            <div data-motion="converge-bottom">
+                <x-location-block />
+            </div>
         </div>
     </x-section>
 
     {{-- SECTION 5: FAQ --}}
     <x-section surface="ice">
         <div class="faq-layout">
-            <div class="stack stack--sm">
+            <div class="stack stack--sm" data-motion="slide-left">
                 <span class="eyebrow">Service Questions</span>
                 <h2>Service Enquiry FAQs</h2>
                 <p class="text-body">
@@ -229,13 +235,15 @@
                 </p>
             </div>
 
-            <x-faq-list :items="$faqs" />
+            <div data-motion="fan-up">
+                <x-faq-list :items="$faqs" />
+            </div>
         </div>
     </x-section>
 
     {{-- SECTION 6: CONTACT SECTION --}}
     <x-section surface="navy-deep">
-        <div class="cta-banner">
+        <div class="cta-banner" data-motion="unfold-3d">
             <div class="stack">
                 <span class="eyebrow">Need RO Service?</span>
                 <h2>Speak Directly With Aarav Enterprises</h2>

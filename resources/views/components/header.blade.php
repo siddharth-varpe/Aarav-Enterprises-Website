@@ -42,6 +42,8 @@
             :href="$homeUrl"
             surface="light"
             :aria-label="$businessName . ' - Home'"
+            data-curtain
+            data-curtain-label="Home"
         />
 
         <div class="site-header__mobile-actions">

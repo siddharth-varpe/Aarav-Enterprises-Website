@@ -16,7 +16,7 @@
         : '#';
 @endphp
 
-<article class="article-card">
+<article {{ $attributes->merge(['class' => 'article-card reflect-card']) }}>
     <div class="article-card__media">
         @if ($featuredImage)
             <img
@@ -44,7 +44,7 @@
         @endif
 
         <h3 class="article-card__title">
-            <a href="{{ $articleUrl }}" class="article-card__link">{{ $title }}</a>
+            <a href="{{ $articleUrl }}" class="article-card__link" data-curtain data-curtain-label="Knowledge Centre">{{ $title }}</a>
         </h3>
 
         @if ($excerpt)
