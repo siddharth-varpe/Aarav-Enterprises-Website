@@ -12,6 +12,7 @@ use App\Services\BlogImageService;
 use App\Services\MarkdownSanitizerService;
 use App\Services\SeoService;
 use App\Services\StructuredDataService;
+use App\Support\SafeDb;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -36,10 +37,11 @@ class BlogController extends Controller
         $blogs = Blog::query()
             ->with(['category', 'author'])
             ->when($search !== '', function ($query) use ($search) {
-                $query->where(function ($sub) use ($search) {
-                    $sub->where('title', 'like', "%{$search}%")
-                        ->orWhere('slug', 'like', "%{$search}%")
-                        ->orWhere('focus_keyword', 'like', "%{$search}%");
+                $like = SafeDb::likeOperator();
+                $query->where(function ($sub) use ($search, $like) {
+                    $sub->where('title', $like, "%{$search}%")
+                        ->orWhere('slug', $like, "%{$search}%")
+                        ->orWhere('focus_keyword', $like, "%{$search}%");
                 });
             })
             ->when(in_array($status, [Blog::STATUS_DRAFT, Blog::STATUS_PUBLISHED], true), fn ($q) => $q->where('status', $status))

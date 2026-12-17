@@ -7,6 +7,7 @@ use App\Http\Requests\Admin\StoreProductCategoryRequest;
 use App\Http\Requests\Admin\UpdateProductCategoryRequest;
 use App\Models\ProductCategory;
 use App\Services\ProductImageService;
+use App\Support\SafeDb;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -25,9 +26,10 @@ class ProductCategoryController extends Controller
         $categories = ProductCategory::query()
             ->withCount('products')
             ->when($search !== '', function ($query) use ($search) {
-                $query->where(function ($sub) use ($search) {
-                    $sub->where('name', 'like', "%{$search}%")
-                        ->orWhere('slug', 'like', "%{$search}%");
+                $like = SafeDb::likeOperator();
+                $query->where(function ($sub) use ($search, $like) {
+                    $sub->where('name', $like, "%{$search}%")
+                        ->orWhere('slug', $like, "%{$search}%");
                 });
             })
             ->when($activeFilter === '1', fn ($q) => $q->where('is_active', true))

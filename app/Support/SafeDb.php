@@ -4,11 +4,16 @@ namespace App\Support;
 
 use Illuminate\Database\QueryException;
 use Illuminate\Database\SQLiteDatabaseDoesNotExistException;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use PDOException;
 
 class SafeDb
 {
+    public static function likeOperator(): string
+    {
+        return DB::connection()->getDriverName() === 'pgsql' ? 'ilike' : 'like';
+    }
     /**
      * Execute a database query on public-facing routes and return a safe default
      * when the database connection or schema is unavailable.

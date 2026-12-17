@@ -10,6 +10,7 @@ use App\Models\ProductCategory;
 use App\Models\ProductImage;
 use App\Services\MarkdownSanitizerService;
 use App\Services\ProductImageService;
+use App\Support\SafeDb;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -41,11 +42,12 @@ class ProductController extends Controller
         $products = Product::query()
             ->with(['category'])
             ->when($search !== '', function ($query) use ($search) {
-                $query->where(function ($sub) use ($search) {
-                    $sub->where('name', 'like', "%{$search}%")
-                        ->orWhere('brand', 'like', "%{$search}%")
-                        ->orWhere('model_number', 'like', "%{$search}%")
-                        ->orWhere('slug', 'like', "%{$search}%");
+                $like = SafeDb::likeOperator();
+                $query->where(function ($sub) use ($search, $like) {
+                    $sub->where('name', $like, "%{$search}%")
+                        ->orWhere('brand', $like, "%{$search}%")
+                        ->orWhere('model_number', $like, "%{$search}%")
+                        ->orWhere('slug', $like, "%{$search}%");
                 });
             })
             ->when(in_array($status, [Product::STATUS_DRAFT, Product::STATUS_PUBLISHED], true), fn ($q) => $q->where('status', $status))

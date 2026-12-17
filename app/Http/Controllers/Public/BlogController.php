@@ -45,10 +45,11 @@ class BlogController extends Controller
                 ->with(['category', 'author'])
                 ->when($activeCategory, fn ($q) => $q->where('category_id', $activeCategory->id))
                 ->when($searchQuery !== '', function ($query) use ($searchQuery) {
-                    $query->where(function ($sub) use ($searchQuery) {
-                        $sub->where('title', 'like', "%{$searchQuery}%")
-                            ->orWhere('excerpt', 'like', "%{$searchQuery}%")
-                            ->orWhere('body', 'like', "%{$searchQuery}%");
+                    $like = SafeDb::likeOperator();
+                    $query->where(function ($sub) use ($searchQuery, $like) {
+                        $sub->where('title', $like, "%{$searchQuery}%")
+                            ->orWhere('excerpt', $like, "%{$searchQuery}%")
+                            ->orWhere('body', $like, "%{$searchQuery}%");
                     });
                 })
                 ->when($featuredModel, fn ($q) => $q->where('id', '!=', $featuredModel->id))

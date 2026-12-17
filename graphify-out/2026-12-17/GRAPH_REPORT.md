@@ -1,7 +1,7 @@
 # Graph Report - Aarav-Enterprises_website  (2026-12-17)
 
 ## Corpus Check
-- 166 files · ~290,673 words
+- 166 files · ~290,683 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 31 file(s) not represented in the graph (top: (none) 18, .css 8, .ico 2)
 

@@ -73,13 +73,14 @@ class ProductController extends Controller
             }
 
             if ($search !== '') {
-                $query->where(function ($sub) use ($search) {
-                    $sub->where('name', 'like', "%{$search}%")
-                        ->orWhere('brand', 'like', "%{$search}%")
-                        ->orWhere('model_number', 'like', "%{$search}%")
-                        ->orWhere('short_description', 'like', "%{$search}%")
-                        ->orWhereHas('category', function ($catQ) use ($search) {
-                            $catQ->where('is_active', true)->where('name', 'like', "%{$search}%");
+                $like = SafeDb::likeOperator();
+                $query->where(function ($sub) use ($search, $like) {
+                    $sub->where('name', $like, "%{$search}%")
+                        ->orWhere('brand', $like, "%{$search}%")
+                        ->orWhere('model_number', $like, "%{$search}%")
+                        ->orWhere('short_description', $like, "%{$search}%")
+                        ->orWhereHas('category', function ($catQ) use ($search, $like) {
+                            $catQ->where('is_active', true)->where('name', $like, "%{$search}%");
                         });
                 });
             }
