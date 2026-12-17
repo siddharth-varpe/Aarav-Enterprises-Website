@@ -11,6 +11,7 @@ use App\Http\Controllers\Public\AboutController;
 use App\Http\Controllers\Public\BlogController as PublicBlogController;
 use App\Http\Controllers\Public\GoogleReviewsController;
 use App\Http\Controllers\Public\HomeController;
+use App\Http\Controllers\Public\MediaController;
 use App\Http\Controllers\Public\ProductController;
 use App\Http\Controllers\Public\RobotsController;
 use App\Http\Controllers\Public\ServiceController;
@@ -30,6 +31,7 @@ Route::get('/services', [ServiceController::class, 'index'])->name('public.servi
 Route::get('/blog', [PublicBlogController::class, 'index'])->name('public.blog.index');
 Route::get('/blog/{slug}', [PublicBlogController::class, 'show'])->name('public.blog.show');
 Route::get('/google-reviews/fragment', [GoogleReviewsController::class, 'fragment'])->name('public.google-reviews.fragment');
+Route::get('/storage/{path}', [MediaController::class, 'show'])->where('path', '.*')->name('public.storage.asset');
 Route::get('/sitemap.xml', SitemapController::class)->name('public.sitemap');
 Route::get('/robots.txt', RobotsController::class)->name('public.robots');
 

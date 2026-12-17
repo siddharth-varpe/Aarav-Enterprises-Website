@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\MediaAsset;
 use App\Models\Product;
 use App\Models\ProductCategory;
 use App\Models\ProductImage;
@@ -88,6 +89,11 @@ class ProductImageService
             throw new InvalidArgumentException('Failed to store uploaded image.');
         }
 
+        $rawBytes = @file_get_contents($realPath);
+        if (is_string($rawBytes) && $rawBytes !== '') {
+            MediaAsset::storeBytes($storedPath, $mime, $rawBytes);
+        }
+
         return [
             'path' => $storedPath,
             'thumb_path' => null,
@@ -137,6 +143,7 @@ class ProductImageService
         }
 
         Storage::disk('public')->delete($path);
+        MediaAsset::removePath($path);
     }
 
     private function canConvertToWebp(): bool
@@ -192,6 +199,7 @@ class ProductImageService
 
         $path = $directory . '/' . Str::uuid()->toString() . '.webp';
         Storage::disk('public')->put($path, $webpBytes);
+        MediaAsset::storeBytes($path, 'image/webp', $webpBytes);
 
         return $path;
     }

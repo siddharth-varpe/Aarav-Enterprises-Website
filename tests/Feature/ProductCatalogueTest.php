@@ -418,4 +418,29 @@ class ProductCatalogueTest extends TestCase
         $this->assertStringNotContainsString("'hide' =&gt;", $createHtml);
         $this->assertStringNotContainsString("'hide' =>", $createHtml);
     }
+
+    public function test_uploaded_product_images_are_served_from_database_media_fallback_when_ephemeral_disk_misses(): void
+    {
+        \Illuminate\Support\Facades\Storage::fake('public');
+
+        $this->actingAs($this->admin)->post(route('admin.products.store'), [
+            'name' => 'Database Backed Photo Unit',
+            'slug' => 'db-backed-photo-unit',
+            'main_image' => $this->fakePngUpload('db-photo.png'),
+            'price_display_mode' => Product::PRICE_CONTACT,
+            'availability_status' => Product::AVAIL_AVAILABLE,
+            'status' => Product::STATUS_PUBLISHED,
+            'submit_action' => 'publish',
+        ])->assertRedirect();
+
+        $product = Product::query()->where('slug', 'db-backed-photo-unit')->firstOrFail();
+        $this->assertNotNull($product->main_image_path);
+
+        // Simulate ephemeral serverless filesystem clearing /tmp/storage across requests
+        \Illuminate\Support\Facades\Storage::disk('public')->delete($product->main_image_path);
+
+        $response = $this->get('/storage/' . $product->main_image_path);
+        $response->assertStatus(200);
+        $this->assertStringStartsWith('image/', (string) $response->headers->get('Content-Type'));
+    }
 }

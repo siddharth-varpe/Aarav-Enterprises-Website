@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Models\Blog;
+use App\Models\MediaAsset;
 use App\Models\PageSeo;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
@@ -57,6 +58,11 @@ class BlogImageService
             throw new InvalidArgumentException('Failed to store uploaded image.');
         }
 
+        $rawBytes = @file_get_contents($realPath);
+        if (is_string($rawBytes) && $rawBytes !== '') {
+            MediaAsset::storeBytes($storedPath, $mime, $rawBytes);
+        }
+
         return $storedPath;
     }
 
@@ -91,6 +97,7 @@ class BlogImageService
         }
 
         Storage::disk('public')->delete($path);
+        MediaAsset::removePath($path);
     }
 
     private function canConvertToWebp(): bool
@@ -136,6 +143,7 @@ class BlogImageService
 
         $path = $directory . '/' . Str::uuid()->toString() . '.webp';
         Storage::disk('public')->put($path, $webpBytes);
+        MediaAsset::storeBytes($path, 'image/webp', $webpBytes);
 
         return $path;
     }

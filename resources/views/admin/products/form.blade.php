@@ -131,7 +131,7 @@
                 <section class="admin-panel stack">
                     <span class="eyebrow">Section 2</span>
                     <h2 class="h3">Product Photographs</h2>
-                    <p class="text-small">Upload authentic owner-supplied product photographs (JPG, PNG, or WebP, max 5 MB each). Aspect ratios are preserved cleanly without distortion.</p>
+                    <p class="text-small">Upload authentic owner-supplied product photographs (JPG, PNG, or WebP; large photos are automatically optimized before upload). Aspect ratios are preserved cleanly without distortion.</p>
 
                     <div class="stack">
                         <strong class="text-small">Main Product Photograph</strong>

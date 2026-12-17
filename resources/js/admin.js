@@ -61,16 +61,90 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Image Upload Preview
+    // 4. Image Upload Preview & Client-Side Compression (Prevents Vercel 4.5MB Payload Failures)
+    const optimizeImageFile = (file, maxWidth = 1400, quality = 0.84) =>
+        new Promise((resolve) => {
+            if (!file || !file.type || !file.type.startsWith('image/')) {
+                resolve(file);
+                return;
+            }
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                const img = new Image();
+                img.onload = () => {
+                    const needsResize = img.naturalWidth > maxWidth;
+                    if (!needsResize && file.size <= 350 * 1024) {
+                        resolve(file);
+                        return;
+                    }
+                    const targetW = needsResize ? maxWidth : img.naturalWidth;
+                    const targetH = Math.max(1, Math.round((img.naturalHeight / Math.max(1, img.naturalWidth)) * targetW));
+                    const canvas = document.createElement('canvas');
+                    canvas.width = targetW;
+                    canvas.height = targetH;
+                    const ctx = canvas.getContext('2d');
+                    if (!ctx) {
+                        resolve(file);
+                        return;
+                    }
+                    ctx.drawImage(img, 0, 0, targetW, targetH);
+                    const tryEncode = (mimeType, ext) =>
+                        new Promise((res) => {
+                            canvas.toBlob(
+                                (blob) => {
+                                    if (!blob || (blob.size >= file.size && !needsResize)) {
+                                        res(null);
+                                        return;
+                                    }
+                                    const baseName = file.name.replace(/\.[^.]+$/, '') || 'upload';
+                                    res(new File([blob], `${baseName}.${ext}`, { type: mimeType, lastModified: Date.now() }));
+                                },
+                                mimeType,
+                                quality
+                            );
+                        });
+
+                    tryEncode('image/webp', 'webp').then((webpFile) => {
+                        if (webpFile) {
+                            resolve(webpFile);
+                            return;
+                        }
+                        tryEncode('image/jpeg', 'jpg').then((jpgFile) => {
+                            resolve(jpgFile || file);
+                        });
+                    });
+                };
+                img.onerror = () => resolve(file);
+                img.src = ev.target.result;
+            };
+            reader.onerror = () => resolve(file);
+            reader.readAsDataURL(file);
+        });
+
+    let activeImageOptimizations = 0;
+
     document.querySelectorAll('[data-image-input]').forEach((fileInput) => {
         const previewId = fileInput.getAttribute('data-image-input');
         const previewBox = previewId ? document.getElementById(previewId) : null;
-        if (!previewBox) return;
 
-        fileInput.addEventListener('change', () => {
-            const file = fileInput.files && fileInput.files[0];
-            if (!file) return;
+        fileInput.addEventListener('change', async () => {
+            const rawFile = fileInput.files && fileInput.files[0];
+            if (!rawFile) return;
 
+            activeImageOptimizations += 1;
+            let finalFile = rawFile;
+            try {
+                finalFile = await optimizeImageFile(rawFile);
+                if (finalFile !== rawFile && typeof DataTransfer !== 'undefined') {
+                    const dt = new DataTransfer();
+                    dt.items.add(finalFile);
+                    fileInput.files = dt.files;
+                }
+            } finally {
+                activeImageOptimizations = Math.max(0, activeImageOptimizations - 1);
+            }
+
+            if (!previewBox) return;
             const reader = new FileReader();
             reader.onload = (e) => {
                 previewBox.innerHTML = '';
@@ -80,7 +154,48 @@ document.addEventListener('DOMContentLoaded', () => {
                 previewBox.appendChild(img);
                 previewBox.hidden = false;
             };
-            reader.readAsDataURL(file);
+            reader.readAsDataURL(finalFile);
+        });
+    });
+
+    document.querySelectorAll('[data-multi-image-input]').forEach((fileInput) => {
+        const previewId = fileInput.getAttribute('data-multi-image-input');
+        const previewBox = previewId ? document.getElementById(previewId) : null;
+
+        fileInput.addEventListener('change', async () => {
+            const rawFiles = Array.from(fileInput.files || []).slice(0, 8);
+            if (rawFiles.length === 0) return;
+
+            activeImageOptimizations += 1;
+            let finalFiles = rawFiles;
+            try {
+                finalFiles = await Promise.all(rawFiles.map((f) => optimizeImageFile(f)));
+                if (typeof DataTransfer !== 'undefined') {
+                    const dt = new DataTransfer();
+                    finalFiles.forEach((f) => dt.items.add(f));
+                    fileInput.files = dt.files;
+                }
+            } finally {
+                activeImageOptimizations = Math.max(0, activeImageOptimizations - 1);
+            }
+
+            if (!previewBox) return;
+            previewBox.innerHTML = '';
+            finalFiles.forEach((file) => {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const item = document.createElement('div');
+                    item.className = 'gallery-admin-item stack stack--sm';
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.alt = 'Additional photograph preview';
+                    img.className = 'gallery-admin-item__img';
+                    item.appendChild(img);
+                    previewBox.appendChild(item);
+                };
+                reader.readAsDataURL(file);
+            });
+            previewBox.hidden = false;
         });
     });
 
@@ -273,7 +388,12 @@ document.addEventListener('DOMContentLoaded', () => {
         syncNoindexWrap();
     }
 
-    // 8. Unsaved Changes Warning on Admin Editor Forms
+    // 8. Unsaved Changes Warning, Error Focus Scroll & Safe Submit State
+    const errorNotice = document.querySelector('#admin-main .notice--error');
+    if (errorNotice) {
+        errorNotice.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
     const guardedForm = document.querySelector('[data-unsaved-guard]');
     if (guardedForm) {
         let isDirty = false;
@@ -283,8 +403,26 @@ document.addEventListener('DOMContentLoaded', () => {
             isDirty = true;
         });
 
-        guardedForm.addEventListener('submit', () => {
+        guardedForm.addEventListener('submit', (event) => {
+            if (activeImageOptimizations > 0) {
+                event.preventDefault();
+                window.setTimeout(() => {
+                    if (activeImageOptimizations === 0 && !isSubmitting) {
+                        guardedForm.requestSubmit(event.submitter || undefined);
+                    }
+                }, 120);
+                return;
+            }
+
             isSubmitting = true;
+            const submitter = event.submitter;
+            if (submitter && submitter.tagName === 'BUTTON') {
+                window.setTimeout(() => {
+                    submitter.dataset.originalText = submitter.textContent;
+                    submitter.textContent = 'Saving...';
+                    submitter.disabled = true;
+                }, 0);
+            }
         });
 
         window.addEventListener('beforeunload', (event) => {
